@@ -1,8 +1,8 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Life Engine 0.9.113</title><style>
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Life Engine 0.9.114</title><style>
 :root{--bg:#11151a;--card:#1b222a;--line:#34404c;--text:#edf2f7;--muted:#9fb0c0;--accent:#d2a85a;--good:#79c58b;--bad:#e08080;--warn:#e3b866}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px system-ui,-apple-system,sans-serif}.app{max-width:1120px;margin:auto;padding:16px}.top{position:sticky;top:0;background:#11151aee;backdrop-filter:blur(10px);padding:10px 0;z-index:3}h1{font-size:23px;margin:0}h2{font-size:18px;margin:0 0 10px}.sub,.muted{color:var(--muted)}.badge{display:inline-block;border:1px solid var(--accent);color:var(--accent);padding:3px 8px;border-radius:999px;font-size:12px;margin-top:6px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}.stats{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}.stat{background:#141a20;border:1px solid var(--line);border-radius:10px;padding:10px}.stat small{display:block;color:var(--muted);font-size:11px}.stat b{font-size:18px}.buttons{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid #647382;background:#26313b;color:white;border-radius:10px;padding:11px 14px;font-weight:700}.btn.primary{background:#8b672d;border-color:#b88b42}.btn:disabled{opacity:.45}.bar{height:9px;background:#0c1014;border-radius:99px;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;background:var(--accent);width:0}.row{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #2d3741;padding:8px 0}.row:first-child{border-top:0}.row>span{flex:1;min-width:0}.row>b{margin-left:12px;white-space:nowrap}.pass{color:var(--good)}.bad{color:var(--bad)}.warn{color:var(--warn)}.tier{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.tier div{border:1px solid var(--line);border-radius:10px;padding:10px}table{width:100%;border-collapse:collapse}table th,table td{padding:8px;border-bottom:1px solid #2d3741;text-align:right;white-space:nowrap}table th:first-child,table td:first-child{text-align:left}.question{font-size:18px;font-weight:700;line-height:1.35}.log{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;max-height:300px;overflow:auto;background:#0c1014;border-radius:10px;padding:10px}.scroll{overflow:auto}.callout{border-left:3px solid var(--accent);padding-left:10px}.miniGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}@media(max-width:720px){.stats,.miniGrid{grid-template-columns:repeat(2,1fr)}.tier{grid-template-columns:repeat(2,1fr)}.row{display:block}}
-#people111{overflow-wrap:anywhere}#people111 label{display:block;margin:14px 0}#people111 input,#people111 select,#people111 button{background:#253443;color:#fff;padding:10px;border:1px solid #546675;border-radius:9px;font:inherit;max-width:100%;min-height:44px}#people111 label>*{display:block;width:100%;margin-top:6px}#people111 p{line-height:1.45}#record111 b{color:#ebc477}#people111 button{cursor:pointer;margin:3px 0}#people111 summary{font-weight:bold;padding:12px 0}#count111{margin:9px 0}</style></head><body><div class="app"><div class="top"><h1>Life Engine</h1><div class="sub">Block 8 Prototype <b>0.9.113 — Households, work and personal finances</b></div><span class="badge">1926 · Independent simulation</span></div>
+#people111{overflow-wrap:anywhere}#people111 label{display:block;margin:14px 0}#people111 input,#people111 select,#people111 button{background:#253443;color:#fff;padding:10px;border:1px solid #546675;border-radius:9px;font:inherit;max-width:100%;min-height:44px}#people111 label>*{display:block;width:100%;margin-top:6px}#people111 p{line-height:1.45}#record111 b{color:#ebc477}#people111 button{cursor:pointer;margin:3px 0}#people111 summary{font-weight:bold;padding:12px 0}#count111{margin:9px 0}</style></head><body><div class="app"><div class="top"><h1>Life Engine</h1><div class="sub">Block 8 Prototype <b>0.9.114 — Housing, family support and debt</b></div><span class="badge">1926 · Independent simulation</span></div>
 <section class="card" id="people111">
-<h2>People</h2><p id="overview113"></p><details><summary>How this trial works</summary><p>Monthly amounts and job offers are simulated. Host households are modeled placements where family records are missing. Shared rent does not combine personal accounts. A person can live outside town and still have a home. Debt tracks unpaid bills. Deceased accounts freeze at the last monthly close. The ZIP includes lifetime totals and the latest twelve monthly statements.</p></details>
+<h2>People</h2><p id="overview113"></p><details><summary>How this trial works</summary><p>Monthly amounts and job offers are simulated. Host households are modeled placements where family records are missing. Shared rent does not combine personal accounts. A person can live outside town and still have a home. Bills and loan principal are tracked separately. Mortgage payments are modeled monthly obligations. Unavailable caregivers can prompt an alternate placement. Caregiver records describe social relationships, not biological parentage. Ownership equity and interest are outside this trial. Deceased accounts freeze at the last monthly close. The ZIP includes lifetime totals and the latest twelve monthly statements.</p></details>
 <p class="muted">Explore the starting population or run five years to follow families and work. Each trace starts in 1926 and replaces the current simulation. In a multi-world run the last world is shown.</p>
 <button class="btn" onclick="runDiagnostic(1,1931)">Run 5 years</button>
 <div style="background:#121a22;padding:14px;border-radius:12px;margin:14px 0"><h3>Validation report</h3><p>One ZIP for the full population. Multi-world traces include summaries of every world and detailed records for the last world.</p><button onclick="prepare112()">Prepare validation ZIP</button><p role="status" id="zipStatus112">Run a trace first.</p><a hidden id="save112" style="color:#ffd482;font-size:18px" download>Save ZIP</a></div><label>Find a person <input id="find111" type="search" placeholder="Name or NPC ID" oninput="browse111(true)"></label>
@@ -127,7 +127,7 @@ function candidates(p,y,r){
  if(!set.size){t.emptyPool++;return null}
  if(ACTIVE_SELECTION_MODE==='corrected'){
    let pool=[];
-   for(let id of set){let q=W.people.get(id);if(q&&q.alive&&!q.partner&&q.id!==p.id&&y-q.birth>=18&&Math.abs(q.birth-p.birth)<=25)pool.push(q)}
+   for(let id of set){let q=W.people.get(id);if(q&&q.alive&&!q.partner&&!kin114(p,q)&&q.id!==p.id&&y-q.birth>=18&&Math.abs(q.birth-p.birth)<=25)pool.push(q)}
    if(!pool.length){t.sampleFailed++;t.noCompatible=(t.noCompatible||0)+1;return null}
    // Select one candidate, not a guaranteed partnership. All downstream decisions are unchanged.
    let q=pool[Math.floor(r()*pool.length)];t.found++;t.correctedPoolSum=(t.correctedPoolSum||0)+pool.length;return q;
@@ -136,7 +136,7 @@ function candidates(p,y,r){
  for(let tries=0;tries<32;tries++){
   let q=W.people.get(arr[Math.floor(r()*arr.length)]);
   if(!q||!q.alive){reasons.dead++;continue}
-  if(!set.has(q.id)||q.partner){reasons.partnered++;continue}
+  if(!set.has(q.id)||q.partner||kin114(p,q)){reasons.partnered++;continue}
   if(y-q.birth<18||Math.abs(q.birth-p.birth)>25){reasons.age++;continue}
   t.found++;return q;
  }
@@ -416,6 +416,122 @@ function processPropagation998(e,p){
 
 // v0.9.105: Life-course events occur only on processed simulation dates.
 // Existing adults get reconstructed baseline *status*, not fabricated dated schooling.
+function kin114(p,q){
+ if(!p||!q)return false;
+ const ids=x=>[...(x.parents111||[]),...(x.guardians114||[])];
+ const a=ids(p),b=ids(q);
+ return a.includes(q.id)||b.includes(p.id)||a.some(k=>b.includes(k)||ids(W.people.get(k)).includes(q.id))||b.some(k=>ids(W.people.get(k)).includes(p.id))
+}
+function note114(p,day,kind,detail,amount=0){
+ W.personal113.distress.push({person:p.id,day,kind,detail,amount})
+}
+function support114(adults,day){
+ const m=W.personal113;
+ for(const p of adults){
+ const a=p.home113;
+ a.before114=a.cash;a.flow114=0;a.net114??=0;a.loans114??=0
+ }
+ function move(from,to,n){
+ if(!from||from.cash<n||!Number.isSafeInteger(n)||n<=0)throw Error('Invalid support amount');
+ from.cash-=n;from.flow114-=n;from.net114-=n;
+ if(to){to.cash+=n;to.flow114+=n;to.net114+=n}
+ }
+ for(const l of m.loans){
+ if(!l.remaining||day<l.due)continue;
+ const p=W.people.get(l.person),q=W.people.get(l.creditor);
+ if(!p.alive||q&&!q.alive)continue;
+ const a=p.home113,n=Math.min(l.remaining,l.payment,Math.max(0,a.cash-a.rent-2300));
+ if(n){move(a,q?.home113,n);l.remaining-=n;l.paid+=n;a.loans114-=n;
+ m.help.push({day,person:p.id,other:l.creditor,kind:'Repayment',decision:l.remaining?'Partial':'Settled',amount:n,ref:l.id})}
+ }
+ for(const p of adults){
+ const a=p.home113,r=rng('help114',p.id,day);
+ if(a.cash+a.saved>=1900+(a.share||0)||r()>.50)continue;
+ const q=[...(p.parents111||[]),...(p.guardians114||[]),p.partner,...(p.kids111||[]),...(p.wards114||[]),a.host].map(id=>W.people.get(id)).find(x=>x?.alive&&x!==p&&dateAge(x,day)>=18);
+ const offer=q&&r()<q.home113.welcome*.4,ask=offer||r()>.26*a.independent;
+ if(!ask){note114(p,day,'Assistance','Did not request help');continue}
+ const bank=!q,other=q?.id||'Local bank',b=q?.home113;
+ const n=Math.min(3500,1900+(a.share||0)-a.cash,bank?3000:Math.max(0,b.cash-5500));
+ const loan=bank||r()>.55,accepted=n>0&&r()<(bank?(p.career104.status==='employed'?.42:.06):b.welcome)&&(!loan||a.loans114<5000);
+ const agreed=accepted&&(!loan||r()>a.independent*.4);
+ const row={day,person:p.id,other,kind:bank?'Personal loan':offer?'Offer':'Request',decision:!accepted?'Refused':!agreed?'Terms declined':loan?'Loan':'Gift',amount:agreed?n:0,ref:''};
+ if(agreed){
+ if(bank){a.cash+=n;a.flow114+=n;a.net114+=n}else move(b,a,n);
+ if(loan){
+ row.ref='L'+(m.loans.length+1);a.loans114+=n;
+ m.loans.push({id:row.ref,person:p.id,creditor:other,issued:day,due:new Date(Date.parse(day)+28*86400000).toISOString().slice(0,10),principal:n,payment:Math.ceil(n/6),paid:0,remaining:n})
+ }}
+ m.help.push(row)
+ }
+}
+function address114(p,day,opening,groups,assign){
+ const a=p.home113,r=rng('dwelling114',p.id,day),m=W.personal113,old=a.contract114;
+ const funds=a.cash+a.saved,age=dateAge(p,day),prior=a.home;
+ const available=q=>q?.alive&&q.inTown===p.inTown&&q.home113?.home.startsWith('H-')&&groups.get(q.home113.home)?.includes(q);
+ const partner=W.people.get(p.partner),parent=[...(p.parents111||[]),...(p.guardians114||[]),a.host].map(id=>W.people.get(id)).find(available);
+ let lost=false,voluntary=false;
+ if(old&&old.type!=='Homeless'&&old.type!=='Owned'&&a.rentDebt>0){
+ old.missed++;
+ if(old.missed===1)note114(p,day,'Warning',old.id,a.rentDebt);
+ if(old.missed===2){
+ old.plan=r()<.65&&r()<.55+.25*p.stability;
+ note114(p,day,old.plan?'Payment plan':'No agreement',old.id,a.rentDebt)
+ }
+ if(old.missed>=2&&r()<.12)voluntary=true;
+ if(!voluntary&&old.missed>=(old.plan?6:4)&&r()<.46){
+ lost=true;note114(p,day,old.type==='Mortgage'?'Foreclosure':'Eviction',old.id,a.rentDebt)
+ }
+ }else if(old?.missed){old.missed=0;old.plan=false;note114(p,day,'Arrears cured',old.id)}
+ let type='',home='H-'+p.id,role='Independent',cost=a.rent,condition='';
+ const needs=lost||voluntary||a.role==='Homeless'||a.role==='Homeless dependent';
+ if(voluntary)note114(p,day,'Voluntary move',old.id);
+ const stay=old&&!needs&&(old.type!=='Temporary'||old.expires>day)&&((old.role==='Independent')||(available(partner)&&prior===partner.home113.home)||(parent&&prior===parent.home113.home));
+ if(stay&&!(old.role!=='Independent'&&funds>3*a.rent&&r()<.035*a.independent)){
+ assign(p,prior,old.role);return
+ }
+ if(available(partner)&&partner.home113.home!==prior&&r()<.58*(1-a.independent*.6)){
+ type='Shared residence';role='Partner household';home=partner.home113.home
+ }else if(parent&&(needs||age<30&&r()>a.independent||funds<a.rent*2)){
+ const b=parent.home113,yes=r()<.2+.75*b.welcome,contribute=r()<.55,ok=yes&&(!contribute||r()>.2*a.independent);
+ m.help.push({day,person:p.id,other:parent.id,kind:'Housing request',decision:!yes?'Refused':!ok?'Terms declined':contribute?'Share costs':'Rent free',amount:0});
+ if(ok){home=b.home;role=p.parents111?.includes(parent.id)?'Parental home':'Host household';type='Family accommodation';condition=contribute?'Contribute':'Rent free'}
+ }
+ if(!type){
+ if(needs&&funds<a.rent*2||old?.type==='Temporary'&&funds<a.rent*2){
+ if(funds>=650&&r()<.64){type='Temporary';cost=650}
+ else{type='Homeless';home='U-'+p.id;role='Homeless';cost=0}
+ }else if(opening&&age>=40&&funds>20*a.rent&&r()<.35){type='Owned';cost=0}
+ else if(funds>12*a.rent&&r()<.45){type='Mortgage';cost=Math.round(a.rent*.85)}
+ else if(funds<3*a.rent&&r()<.65){type='Boarding';cost=Math.round(a.rent*.6)}
+ else type='Rent'
+ }
+ if(old&&old.type!=='Temporary'&&old.type===type&&prior===home&&!lost&&!voluntary){assign(p,home,role);return}
+ if(old)old.end=day;
+ if(type==='Homeless'||old?.type==='Homeless')note114(p,day,type==='Homeless'?'Housing lost':'Rehoused',type);
+ a.contract114={id:'A'+(m.agreements.length+1),person:p.id,start:day,expires:type==='Temporary'?new Date(Date.parse(day)+85*86400000).toISOString().slice(0,10):'',end:'',home,role,type,condition,cost:role==='Independent'?cost:0,missed:0};
+ m.agreements.push(a.contract114);a.rentDebt=0;assign(p,home,role)
+}
+function charge114(p,day,medical,paid){
+ const a=p.home113,c=a.contract114,book=a.book114??=[],m=W.personal113;
+ function add(kind,creditor,n,ref=''){
+ if(!n)return;
+ let x=book.find(t=>t.kind===kind&&t.ref===ref);
+ if(!x){x={person:p.id,kind,creditor,ref,first:day,due:day,billed:0,paid:0,balance:0};book.push(x);m.bills.push(x)}
+ if(!x.balance)x.due=day;
+ x.billed+=n;x.balance+=n;return x
+ }
+ const shelter=add(c.type,c.type==='Mortgage'?'Mortgage bank '+c.home:'Housing provider '+c.home,a.housing114,c.id);
+ const food=add('Food and essentials','Local merchants',1900);
+ const care=add('Dependent care','Care provider',a.share-a.housing114);
+ const health=add('Medical','Clinic',medical);
+ for(const t of new Set([food,shelter,care,health,...book])){
+ if(!t||!paid)continue;
+ const n=Math.min(t.balance,paid);t.balance-=n;t.paid+=n;paid-=n
+ }
+ a.rentDebt=shelter?.balance||0;
+ if(paid||book.reduce((v,x)=>v+x.balance,0)!==a.debt)m.errors++
+}
+
 function wallet113(p){
  if(p.home113)return p.home113;
  const r=rng('resources113',p.id),adult=p.birth+18<=START,wealth=p.financial;
@@ -425,13 +541,19 @@ function wallet113(p){
  home:'',role:'Pending',intent:'Pending',moves:[],choices:[]}
 }
 function setup113(){
- W.personal113={month:1927*12,ledger:[],houses:[],errors:0,periods:0};
+ W.personal113={help:[],loans:[],distress:[],agreements:[],bills:[],kin:[],month:1927*12,ledger:[],houses:[],errors:0,periods:0};
  const all=[...W.people.values()];
  for(const p of all){
  const a=wallet113(p),age=START-p.birth;
  if(age<30){
  const candidates=all.filter(q=>q.inTown===p.inTown&&p.birth-q.birth>=20&&p.birth-q.birth<=44);
- if(candidates.length)a.host=candidates[hash('host113',p.id)%candidates.length].id
+ if(candidates.length){
+ const g=candidates[hash('host113',p.id)%candidates.length];a.host=g.id;
+ if(age<18||a.independent<.7){
+ p.guardians114=[g.id];(g.wards114??=[]).push(p.id);
+ W.personal113.kin.push({person:p.id,guardian:g.id,basis:'Reconstructed caregiver',start:'1926-12-31'})
+ }
+ }
  }
  }
  month113('1926-12-31',true)
@@ -478,24 +600,25 @@ function month113(day,opening=false){
  for(const p of adults){
  const a=wallet113(p),c=initializeCareer104(p,day);
  if(!c.careerHistory108)careerAdvance108(p,c,day,rng('opening113',p.id),c.status,c.status,'initial');
- const r=rng('housing113',p.id,day);
- const partner=W.people.get(p.partner),host=[...(p.parents111||[]),a.host].map(id=>W.people.get(id)).find(x=>available(x,p)&&x.home113?.home.startsWith('H-')&&x.home113.welcome>.16);
- const funds=a.cash+a.saved,canMove=funds>=a.rent*2;
- const needsHelp=a.rentDebt>=2*a.rent||a.role==='Homeless'&&!canMove;
- const stay=host&&a.home===host.home113.home;
- if(available(partner,p)&&partner.home113?.home.startsWith('H-')&&groups.get(partner.home113.home)?.includes(partner)&&Math.min(a.independent,partner.home113.independent)<.64&&(a.home===partner.home113.home||r()<.32)){
- assign(p,partner.home113.home,'Partner household')
- }else if(host&&((needsHelp&&!canMove)||stay&&(!canMove||r()>.025*a.independent)||age(p)<28&&!a.home&&r()>a.independent||!canMove&&r()<.28)){
- assign(p,host.home113.home,p.parents111?.includes(host.id)?'Parental home':'Host household')
- }else if(needsHelp&&!canMove&&(a.role==='Homeless'||r()<.24)){
- assign(p,'U-'+p.id,'Homeless')
- }else assign(p,'H-'+p.id,'Independent')
+ address114(p,day,opening,groups,assign);
  if(a.choices.length&&a.choices.at(-1).day===day)continue;
  if(c.status==='outside working age'||opening&&c.status!=='employed'||!opening&&+day.slice(5,7)%3===0&& !['employed','retired'].includes(c.status))choose113(p,day)
  else if(['employed','retired'].includes(c.status))a.intent=c.status;
  }
  for(const p of alive)if(age(p)<18){
- const a=wallet113(p),host=[...(p.parents111||[]),a.host].map(k=>W.people.get(k)).find(q=>available(q,p));
+ const a=wallet113(p);
+ let host=[...(p.parents111||[]),a.host,a.backup114].map(k=>W.people.get(k)).find(q=>available(q,p));
+ if(!host){
+ const eligible=adults.filter(q=>available(q,p)&&age(q)>=25&&q.home113.welcome>.55&&q.home113.home.startsWith('H-')&&q.home113.debt===0&&p.birth-q.birth>=18);
+ if(eligible.length){
+ host=eligible[hash('placement',p.id,day)%eligible.length];a.backup114=host.id;
+ if(!(p.guardians114||[]).includes(host.id)){
+ (p.guardians114??=[]).push(host.id);(host.wards114??=[]).push(p.id);
+ m.kin.push({person:p.id,guardian:host.id,basis:'Modeled alternate caregiver',start:day})
+ }
+ note114(p,day,'Alternate care',host.id)
+ }
+ }
  a.intent='Dependent';
  assign(p,host?host.home113.home:'Care-'+p.id,host?(host.home113.role==='Homeless'?'Homeless dependent':'Dependent'):'Care unverified')
  }
@@ -503,21 +626,21 @@ function month113(day,opening=false){
  m.houses=[];let totals=0;
  for(const [home,members] of groups){
  const payers=members.filter(p=>age(p)>=18),head=payers[0],kids=members.length-payers.length;
- const rent=home.startsWith('H-')?head.home113.rent:0;
- const sharing=payers.filter((p,i)=>!i||p.home113.pool>.36);
+ const rent=home.startsWith('H-')?head.home113.contract114.cost:0;
+ const sharing=payers.filter((p,i)=>!i||p.home113.contract114.condition==='Contribute'||!p.home113.contract114.condition&&p.home113.pool>.36);
  const bill=rent+(payers.length?kids*850:0);
  let allocated=0;
  for(const [i,p] of sharing.entries()){
- const a=p.home113;a.share=Math.floor(bill/sharing.length)+(i<bill%sharing.length?1:0);allocated+=a.share
+ const a=p.home113;a.housing114=Math.floor(rent/sharing.length)+(i<rent%sharing.length?1:0);a.share=a.housing114+Math.floor((bill-rent)/sharing.length)+(i<(bill-rent)%sharing.length?1:0);allocated+=a.share
  }
- for(const p of payers)if(!sharing.includes(p))p.home113.share=0;
+ for(const p of payers)if(!sharing.includes(p))p.home113.share=p.home113.housing114=0;
  if(bill!==allocated)m.errors++;
  m.houses.push({day,home,members:members.map(p=>p.id).join('|'),adults:payers.length,dependents:kids,rent,dependentCosts:bill-rent,allocated,inTown:members[0].inTown});
  totals+=members.length
  }
  if(totals!==alive.length)m.errors++;
  if(opening)return;
- m.periods++;
+ m.periods++;support114(adults,day);
  for(const p of adults){
  const a=p.home113,c=p.career104,r=rng('pay113',p.id,day);
  let earned=0;
@@ -526,16 +649,19 @@ function month113(day,opening=false){
  const worked=Math.max(0,Math.min(end,s.end?Date.parse(s.end):end)-Math.max(start,Date.parse(s.start)))/86400000;
  earned+=Math.round(worked/days*(5100+hash('rate113',s.employerId)%3500+900*s.currentLevel))
  }
- const due=earned+a.owed,received=r()<.025?0:due,openingCash=a.cash,openingSavings=a.saved,openingDebt=a.debt,openingWages=a.owed;
+ const due=earned+a.owed,received=r()<.025?0:due,openingCash=a.before114,openingSavings=a.saved,openingDebt=a.debt,openingWages=a.owed;
  a.earned+=earned;a.received+=received;a.owed=due-received;a.cash+=received+a.income;a.nonWage+=a.income;
- const costs=1900+a.share;
+ const medical=r()<.018?500+Math.floor(r()*4000):0;
+ const costs=1900+a.share+medical;
  const draw=Math.min(a.saved,Math.max(0,costs+a.debt-a.cash));a.cash+=draw;a.saved-=draw;
- const installment=Math.min(a.debt,Math.max(0,Math.floor((a.cash-costs)*.45)));
+ const installment=Math.min(a.debt,Math.max(0,Math.floor((a.cash-costs)*(a.contract114.plan?.25:.45))));
  const paid=Math.min(a.cash,costs+installment);a.cash-=paid;a.debt+=costs-paid;a.paid+=paid;a.billed+=costs;
- a.rentDebt=Math.min(a.debt,Math.max(0,a.rentDebt+(a.home.startsWith('H-')?Math.min(a.share,a.rent):0)-Math.max(0,paid-1900)));
+ charge114(p,day,medical,paid);
+ if(!openingDebt&&a.debt)note114(p,day,'Unpaid bills began',a.contract114.id,a.debt);
+ if(openingDebt&&!a.debt)note114(p,day,'Bills cleared',a.contract114.id);
  const deposit=Math.floor(Math.max(0,a.cash-2*costs)*.2);a.saved+=deposit;a.cash-=deposit;
- if(a.cash+a.saved!==a.opening+a.received+a.nonWage-a.paid||a.owed!==a.earned-a.received||a.debt!==a.billed-a.paid)m.errors++;
- m.ledger.push({day,person:p.id,home:a.home,openingCash,openingSavings,openingDebt,openingWages,earned,received,otherIncome:a.income,billed:costs,share:a.share,paid,cash:a.cash,savings:a.saved,debt:a.debt,owed:a.owed})
+ if(a.cash+a.saved!==a.opening+a.net114+a.received+a.nonWage-a.paid||a.owed!==a.earned-a.received||a.debt!==a.billed-a.paid)m.errors++;
+ m.ledger.push({day,person:p.id,home:a.home,openingCash,openingSavings,openingDebt,openingWages,earned,received,otherIncome:a.income,transfers:a.flow114,loanBalance:a.loans114,medical,housing:a.housing114,billed:costs,share:a.share,paid,cash:a.cash,savings:a.saved,debt:a.debt,owed:a.owed})
  }
  if(m.periods>12)m.ledger=m.ledger.slice(m.ledger.findIndex(x=>x.day.slice(0,7)>String(+day.slice(0,4)-1)+day.slice(4,7)))
 }
@@ -1090,12 +1216,12 @@ function closePregnancy(mother,record,status,date){if(!record)return;record.stat
 function calendarBirthAudit(){let d=W.diag.preg972.records,byMother=new Map(),sameYear=0,chronologyFaults=0,yearPairs=[];for(let pr of d){if(pr.status!=='LIVE_BIRTH')continue;let key=pr.mother+'|'+pr.actual.slice(0,4);let a=byMother.get(key)||[];a.push(pr);byMother.set(key,a);if(pr.actual<pr.conception)chronologyFaults++;}for(let [key,a] of byMother){if(a.length>1){sameYear+=a.length-1;yearPairs.push(key+': '+a.map(x=>x.actual).join(', '))}}return{sameYear,chronologyFaults,yearPairs}}
 function renderChrono976(){let el=document.getElementById('chrono976');if(!el||!W)return;let a=W.chrono976;el.innerHTML=`<b>Event date ordering:</b> ${a.orderErrors===0?'PASS':'FAIL ('+a.orderErrors+')'} · <b>last event:</b> ${a.lastDay||'—'}<br><b>Encounter invalidated after death:</b> ${fmt(a.encounterAfterDeath)} · <b>encounter invalidated after separation:</b> ${fmt(a.encounterAfterSeparation)} · <b>pregnancies closed on maternal death:</b> ${fmt(a.pregnancyDeathClosures)} · <b>births with deceased father:</b> ${fmt(a.fatherDeathBirths)}<br><b>Event types processed:</b> ${Object.entries(a.byType).sort().map(([k,v])=>k+': '+fmt(v)).join(' · ')}<p><b>Scope:</b> lifecycle events now receive dated queue positions; demographic decisions still use annual evaluation. This is a chronology bridge, not yet fully daily behavioral simulation.</p>`;}
 function renderPregnancyAudit(){renderChrono976();let a87=document.getElementById('audit987results');if(a87){let c=W.chrono976.byType||{},v=W.diag.audit985||{};a87.innerHTML='<b>Dated encounters processed:</b> '+fmt(c.DATED_ENCOUNTER||0)+' · <b>Reproductive evaluations:</b> '+fmt(W.diag.encounterEvaluations)+' · <b>Pregnancy-capable exposures:</b> '+fmt(W.diag.conceptionExposure)+' · <b>Conceptions:</b> '+fmt(W.diag.conceptions)+'<p>Integrity watch: encounter counts are not unique active days; same-day repeats are allowed. Conception now uses a single maternal-cycle threshold with diminishing exposure increments; this is a simplified 28-day cycle, not historically calibrated biology.</p>';}let d=W.diag.preg972,cal=calendarBirthAudit(),rec=d.records,delivered=rec.filter(x=>x.status==='LIVE_BIRTH'),ongoing=rec.filter(x=>x.status==='ONGOING');document.getElementById('pregAudit').innerHTML=`Recorded pregnancies: <b>${fmt(d.conceived)}</b> · live births linked: <b>${fmt(delivered.length)}</b> · biological losses: <b>${fmt(d.loss)}</b> · NPC-ended pregnancies: <b>${fmt(d.ended)}</b> · blocked deliveries: <b>${fmt(d.blocked)}</b> · ongoing at cutoff: <b>${fmt(ongoing.length)}</b> · overlapping conceptions prevented: <b>${fmt(d.overlapPrevented)}</b> · invalid gestation records: <b>${fmt(d.invalid)}</b> · observed same-mother same-year additional births: <b>${fmt(cal.sameYear)}</b> · birth-before-conception errors: <b>${fmt(cal.chronologyFaults)}</b>.<p class="muted">Births use dated queue placement within their year. Other lifecycle events remain annual; this is not yet a fully day-resolution world simulation.</p>`;document.getElementById('pregSamples').innerHTML='<table style="min-width:780px"><thead><tr><th>Pregnancy</th><th>Conceived</th><th>Expected full term</th><th>Outcome</th><th>Outcome date</th><th>Gestation (days)</th></tr></thead><tbody>'+rec.slice(0,24).map(x=>`<tr><td>${x.id}</td><td>${x.conception}</td><td>${x.due}</td><td>${x.status}</td><td>${x.actual||'—'}</td><td>${x.gestationDays??'—'}</td></tr>`).join('')+'</tbody></table>'}
-function process(e){let p=W.people.get(e.p);if(!p||!p.alive){if(e.type==='BIRTH')W.diag.birthBlocked++;return}W.processed++;markChronology(e);if(['DEATH','ADULT','RELATIONSHIP_OPPORTUNITY','SEXUAL_LIFE_TICK','RELATIONSHIP_REVIEW'].includes(e.type)){let x=W.audit968.processed[p.id]||(W.audit968.processed[p.id]={});x[e.type]=(x[e.type]||0)+1;}audit964Process(e,p);let r=rng('event',e.y,e.type,e.p,e.k);if(e.type==='EDUCATION_YEAR_106'){processEducation106(e,p);return}if(e.type==='LIFE_CIRCUMSTANCE_102'){processLife102(e,p);return}if(e.type==='FEEDBACK_DECISION_999'){processFeedback999(e,p);return}if(e.type==='CONSEQUENCE_FOLLOWUP_998'){processPropagation998(e,p);return}if(e.type==='DECISION_ATTEMPT_997'){processConsequence997(e,p);return}if(e.type==='KNOWLEDGE_DECISION'){processDecision996(e,p);return}if(e.type==='PREGNANCY_OBSERVATION'||e.type==='PREGNANCY_DISCLOSURE'){processKnowledge995(e,p);return}if(e.type==='RELATIONSHIP_DAY'){processRelationshipDay992(e,p);return}if(e.type==='CHILDHOOD_TRACE'){auditMark(p,'childhood');return}if(e.type==='AGE17_TRACE'){W.diag.age17.aliveAt17++;let set=W.index[p.sex==='female'?'eligibleFemale':'eligibleMale'];if(set.has(p.id))W.diag.age17.eligibleAt17++;return}if(e.type==='RARE17_PARENT_OPPORTUNITY'){W.diag.age17.rareAttempts++;if(r()<.00006){let arr=p.sex==='female'?W.index.male:W.index.female,q=null;for(let tries=0;tries<48;tries++){let z=W.people.get(arr[Math.floor(r()*arr.length)]);if(z&&z.alive&&z.id!==p.id&&e.y-z.birth>=17&&e.y-z.birth<=20){q=z;break}}if(q){let mother=p.sex==='female'?p:q,father=p.sex==='male'?p:q;W.diag.birthScheduled++;E(e.y).scheduled++;W.diag.age17.birthScheduledAt17++;schedule(e.y,'BIRTH',mother.id,{father:father.id,rare17:true})}}return}if(e.type==='DEATH'){p.deathDay=e.day;if(p.career104?.activeEmployment110)closeEmployment110(p,p.career104,e.day,'Death');p.deathYear=e.y;if(p._activePregnancy?.status==='ONGOING'){closePregnancy(p,p._activePregnancy,'MATERNAL_DEATH',new Date(e.day+'T00:00:00Z'));W.chrono976.pregnancyDeathClosures++;}p.alive=false;W.deaths++;E(e.y).deaths++;W.diag.lifeSum+=e.y-p.birth;W.diag.lifeN++;W.index.alive.delete(p.id);W.index.town.delete(p.id);W.index[p.sex==='female'?'eligibleFemale':'eligibleMale'].delete(p.id);if(p.partner){let q=W.people.get(p.partner);if(q&&q.alive){family111(p,q,e.day,'Partnership ended by death');q.partner=null;if(e.y-q.birth>=18){W.index[q.sex==='female'?'eligibleFemale':'eligibleMale'].add(q.id);nextRelationshipOpportunity(q,e.y,'widowed')}}p.partner=null}ev(e.y,'DEATH',[p.id],`${p.name} dies.`);updateExtrema(e.y);return}if(e.type==='ADULT'){const c=initializeCareer104(p,e.day);if(c.status==='outside working age')choose113(p,e.day,true);auditMark(p,'adult');auditMark(p,'eligible');if(!p.partner)W.index[p.sex==='female'?'eligibleFemale':'eligibleMale'].add(p.id);ev(e.y,'ADULTHOOD',[p.id],`${p.name} reaches adulthood.`);return}if(e.type==='RELATIONSHIP_REVIEW'){let q=W.people.get(e.data?.partner);if(!q||!q.alive||p.partner!==q.id||q.partner!==p.id)return;let duration=e.y-(p.relationshipStart||e.y),quality=p.relationshipQuality??.5;let strain=(2-p.stability-q.stability)/2;let dissolution=Math.max(.006,Math.min(.23,(.075*strain+.025*(1-quality))*(duration<5?1.4:duration<15?.85:.6)));if(r()<dissolution){family111(p,q,e.day,'Partnership ended');p.partner=null;q.partner=null;p.relationshipQuality=null;q.relationshipQuality=null;W.index[p.sex==='female'?'eligibleFemale':'eligibleMale'].add(p.id);W.index[q.sex==='female'?'eligibleFemale':'eligibleMale'].add(q.id);nextRelationshipOpportunity(p,e.y,'separation');nextRelationshipOpportunity(q,e.y,'separation');ev(e.y,'RELATIONSHIP_END',[p.id,q.id],`${p.name} and ${q.name} end their relationship.`)}else{let change=(r()-.5)*.09;let updated=Math.min(1,Math.max(.05,quality+change));p.relationshipQuality=updated;q.relationshipQuality=updated;nextRelationshipReview(p,q,e.y)}return}if(e.type==='RELATIONSHIP_OPPORTUNITY'){if(p.nextRelYear===e.y)p.nextRelYear=undefined;a965Mark(p,e.y,'opp');auditMark(p,'relOpp');W.diag.relOpp++;E(e.y).relOpp++;let age=dateAge(p,e.day);if(age>=18&&!p.partner&&age<=87){let z=W.trace979,k=p.origin==='BORN'?'BORN':'INITIAL',g=z.byOrigin[k]||(z.byOrigin[k]={opps:0,candidates:0,formed:0,declined:0});g.opps++;let q=candidates(p,e.y,r);if(q)g.candidates++;if(q){a965Mark(p,e.y,'candidate');auditMark(p,'candidate');auditMark(q,'candidate');W.diag.candidateFound++;E(e.y).candidate++}let ageFit=age<23?.62:age<40?1:age<55?.72:age<70?.42:.25,formChance=.42*p.relationshipDrive*ageFit;if(q&&r()<formChance){W.trace979.formed++;g.formed++;a965Mark(p,e.y,'formed');lifeNote(p,e.y,'relationship formed with '+q.name);lifeNote(q,e.y,'relationship formed with '+p.name);formFamily(p,q,e.y,e.day)}else{if(q){W.trace979.declined++;g.declined++}let scheduled=nextRelationshipOpportunity(p,e.y,'ongoing-social-life');if(scheduled){a965Mark(p,e.y,'retry');W.audit964.unpartneredRetry++}else{a965Mark(p,e.y,'noRetry');W.audit964.unpartneredNoRetry++}}}return}if(e.type==='SEXUAL_LIFE_TICK'){if(p.sex==='female'){let a=W.diag.audit987b;for(let k of Object.keys(a.byDay)){if(k.startsWith(p.id+'|')&&Number(k.slice(-10,-6))<e.y-1)delete a.byDay[k]}for(let k of Object.keys(a.byCycle)){if(k.startsWith(p.id+'|')){let v=Number(k.slice(p.id.length+1));let current=Math.floor((Date.UTC(e.y,0,1)/86400000+(hash('cycle-phase-988',p.id)%(24+(hash('cycle-length-988',p.id)%12))))/(24+(hash('cycle-length-988',p.id)%12)));if(v<current-16)delete a.byCycle[k]}}}a965Mark(p,e.y,'ticks');audit971Tick(p,e.y);let age=dateAge(p,e.day);if(p.sex==='female'&&age>=18&&age<=60){let d=W.diag.audit986,k=a985Band(age);d.ticks[k]=(d.ticks[k]||0)+1}if(age<18||age>60){if(age<60)schedule(e.y+1,'SEXUAL_LIFE_TICK',p.id);return;}auditMark(p,'sexActive');let q=null,isPartner=false;if(p.partner){let z=W.people.get(p.partner);if(z&&z.alive){q=z;isPartner=true}}if(!q&&p.sexualActivity>0&&r()<.34*p.sexualDrive){let arr=p.sex==='female'?W.index.male:W.index.female;for(let tries=0;tries<40;tries++){let z=W.people.get(arr[Math.floor(r()*arr.length)]);if(z&&z.alive&&z.id!==p.id&&e.y-z.birth>=18&&e.y-z.birth<=65&&Math.abs(z.birth-p.birth)<=30){q=z;break}}}let encounters=0;if(q&&isPartner&&p.id>q.id){q=null;}if(q){lifeNote(p,e.y,'sexual-life partner context '+q.name+(isPartner?' (ongoing)':' (outside relationship)'));auditMark(q,'sexActive');W.diag.sexualPair++;let mother=p.sex==='female'?p:q,father=p.sex==='male'?p:q,tm=mother;audit983Mark('pairs',tm,e.y,null,isPartner);traceMother(tm,e.y,'pairs');repro970(tm).pairs++;let rb=reproductiveBehavior(mother,father,e.y,isPartner),bb=behaviorBucket(rb.key);bb.contexts++;repro970(mother).contexts++;audit971Context(mother,e.y);W.diag.sexualDecision.considered++;let sb=sexualBehavior(p,q,e.y,isPartner,r);if(!sb.occurs){lifeNote(p,e.y,'no sexual encounter');bb.noEncounter++;audit971NoEncounter(mother,e.y);W.diag.sexualDecision.noEncounter++}else{encounters=sb.encounters;a965Mark(p,e.y,'encounters',encounters);lifeNote(p,e.y,encounters+' sexual encounter(s)');auditMark(p,'encounter');auditMark(q,'encounter');bb.encounters+=encounters;W.diag.sexualDecision.encounterContexts++}for(let n=0;n<encounters;n++){
+function process(e){let p=W.people.get(e.p);if(!p||!p.alive){if(e.type==='BIRTH')W.diag.birthBlocked++;return}W.processed++;markChronology(e);if(['DEATH','ADULT','RELATIONSHIP_OPPORTUNITY','SEXUAL_LIFE_TICK','RELATIONSHIP_REVIEW'].includes(e.type)){let x=W.audit968.processed[p.id]||(W.audit968.processed[p.id]={});x[e.type]=(x[e.type]||0)+1;}audit964Process(e,p);let r=rng('event',e.y,e.type,e.p,e.k);if(e.type==='EDUCATION_YEAR_106'){processEducation106(e,p);return}if(e.type==='LIFE_CIRCUMSTANCE_102'){processLife102(e,p);return}if(e.type==='FEEDBACK_DECISION_999'){processFeedback999(e,p);return}if(e.type==='CONSEQUENCE_FOLLOWUP_998'){processPropagation998(e,p);return}if(e.type==='DECISION_ATTEMPT_997'){processConsequence997(e,p);return}if(e.type==='KNOWLEDGE_DECISION'){processDecision996(e,p);return}if(e.type==='PREGNANCY_OBSERVATION'||e.type==='PREGNANCY_DISCLOSURE'){processKnowledge995(e,p);return}if(e.type==='RELATIONSHIP_DAY'){processRelationshipDay992(e,p);return}if(e.type==='CHILDHOOD_TRACE'){auditMark(p,'childhood');return}if(e.type==='AGE17_TRACE'){W.diag.age17.aliveAt17++;let set=W.index[p.sex==='female'?'eligibleFemale':'eligibleMale'];if(set.has(p.id))W.diag.age17.eligibleAt17++;return}if(e.type==='RARE17_PARENT_OPPORTUNITY'){W.diag.age17.rareAttempts++;if(r()<.00006){let arr=p.sex==='female'?W.index.male:W.index.female,q=null;for(let tries=0;tries<48;tries++){let z=W.people.get(arr[Math.floor(r()*arr.length)]);if(z&&z.alive&&z.id!==p.id&&e.y-z.birth>=17&&e.y-z.birth<=20){q=z;break}}if(q){let mother=p.sex==='female'?p:q,father=p.sex==='male'?p:q;W.diag.birthScheduled++;E(e.y).scheduled++;W.diag.age17.birthScheduledAt17++;schedule(e.y,'BIRTH',mother.id,{father:father.id,rare17:true})}}return}if(e.type==='DEATH'){p.deathDay=e.day;if(p.home113?.contract114)p.home113.contract114.end=e.day;if(p.career104?.activeEmployment110)closeEmployment110(p,p.career104,e.day,'Death');p.deathYear=e.y;if(p._activePregnancy?.status==='ONGOING'){closePregnancy(p,p._activePregnancy,'MATERNAL_DEATH',new Date(e.day+'T00:00:00Z'));W.chrono976.pregnancyDeathClosures++;}p.alive=false;W.deaths++;E(e.y).deaths++;W.diag.lifeSum+=e.y-p.birth;W.diag.lifeN++;W.index.alive.delete(p.id);W.index.town.delete(p.id);W.index[p.sex==='female'?'eligibleFemale':'eligibleMale'].delete(p.id);if(p.partner){let q=W.people.get(p.partner);if(q&&q.alive){family111(p,q,e.day,'Partnership ended by death');q.partner=null;if(e.y-q.birth>=18){W.index[q.sex==='female'?'eligibleFemale':'eligibleMale'].add(q.id);nextRelationshipOpportunity(q,e.y,'widowed')}}p.partner=null}ev(e.y,'DEATH',[p.id],`${p.name} dies.`);updateExtrema(e.y);return}if(e.type==='ADULT'){const c=initializeCareer104(p,e.day);if(c.status==='outside working age')choose113(p,e.day,true);auditMark(p,'adult');auditMark(p,'eligible');if(!p.partner)W.index[p.sex==='female'?'eligibleFemale':'eligibleMale'].add(p.id);ev(e.y,'ADULTHOOD',[p.id],`${p.name} reaches adulthood.`);return}if(e.type==='RELATIONSHIP_REVIEW'){let q=W.people.get(e.data?.partner);if(!q||!q.alive||p.partner!==q.id||q.partner!==p.id)return;let duration=e.y-(p.relationshipStart||e.y),quality=p.relationshipQuality??.5;let strain=(2-p.stability-q.stability)/2;let dissolution=Math.max(.006,Math.min(.23,(.075*strain+.025*(1-quality))*(duration<5?1.4:duration<15?.85:.6)));if(r()<dissolution){family111(p,q,e.day,'Partnership ended');p.partner=null;q.partner=null;p.relationshipQuality=null;q.relationshipQuality=null;W.index[p.sex==='female'?'eligibleFemale':'eligibleMale'].add(p.id);W.index[q.sex==='female'?'eligibleFemale':'eligibleMale'].add(q.id);nextRelationshipOpportunity(p,e.y,'separation');nextRelationshipOpportunity(q,e.y,'separation');ev(e.y,'RELATIONSHIP_END',[p.id,q.id],`${p.name} and ${q.name} end their relationship.`)}else{let change=(r()-.5)*.09;let updated=Math.min(1,Math.max(.05,quality+change));p.relationshipQuality=updated;q.relationshipQuality=updated;nextRelationshipReview(p,q,e.y)}return}if(e.type==='RELATIONSHIP_OPPORTUNITY'){if(p.nextRelYear===e.y)p.nextRelYear=undefined;a965Mark(p,e.y,'opp');auditMark(p,'relOpp');W.diag.relOpp++;E(e.y).relOpp++;let age=dateAge(p,e.day);if(age>=18&&!p.partner&&age<=87){let z=W.trace979,k=p.origin==='BORN'?'BORN':'INITIAL',g=z.byOrigin[k]||(z.byOrigin[k]={opps:0,candidates:0,formed:0,declined:0});g.opps++;let q=candidates(p,e.y,r);if(q)g.candidates++;if(q){a965Mark(p,e.y,'candidate');auditMark(p,'candidate');auditMark(q,'candidate');W.diag.candidateFound++;E(e.y).candidate++}let ageFit=age<23?.62:age<40?1:age<55?.72:age<70?.42:.25,formChance=.42*p.relationshipDrive*ageFit;if(q&&r()<formChance){W.trace979.formed++;g.formed++;a965Mark(p,e.y,'formed');lifeNote(p,e.y,'relationship formed with '+q.name);lifeNote(q,e.y,'relationship formed with '+p.name);formFamily(p,q,e.y,e.day)}else{if(q){W.trace979.declined++;g.declined++}let scheduled=nextRelationshipOpportunity(p,e.y,'ongoing-social-life');if(scheduled){a965Mark(p,e.y,'retry');W.audit964.unpartneredRetry++}else{a965Mark(p,e.y,'noRetry');W.audit964.unpartneredNoRetry++}}}return}if(e.type==='SEXUAL_LIFE_TICK'){if(p.sex==='female'){let a=W.diag.audit987b;for(let k of Object.keys(a.byDay)){if(k.startsWith(p.id+'|')&&Number(k.slice(-10,-6))<e.y-1)delete a.byDay[k]}for(let k of Object.keys(a.byCycle)){if(k.startsWith(p.id+'|')){let v=Number(k.slice(p.id.length+1));let current=Math.floor((Date.UTC(e.y,0,1)/86400000+(hash('cycle-phase-988',p.id)%(24+(hash('cycle-length-988',p.id)%12))))/(24+(hash('cycle-length-988',p.id)%12)));if(v<current-16)delete a.byCycle[k]}}}a965Mark(p,e.y,'ticks');audit971Tick(p,e.y);let age=dateAge(p,e.day);if(p.sex==='female'&&age>=18&&age<=60){let d=W.diag.audit986,k=a985Band(age);d.ticks[k]=(d.ticks[k]||0)+1}if(age<18||age>60){if(age<60)schedule(e.y+1,'SEXUAL_LIFE_TICK',p.id);return;}auditMark(p,'sexActive');let q=null,isPartner=false;if(p.partner){let z=W.people.get(p.partner);if(z&&z.alive){q=z;isPartner=true}}if(!q&&p.sexualActivity>0&&r()<.34*p.sexualDrive){let arr=p.sex==='female'?W.index.male:W.index.female;for(let tries=0;tries<40;tries++){let z=W.people.get(arr[Math.floor(r()*arr.length)]);if(z&&z.alive&&z.id!==p.id&&e.y-z.birth>=18&&e.y-z.birth<=65&&Math.abs(z.birth-p.birth)<=30){q=z;break}}}let encounters=0;if(q&&isPartner&&p.id>q.id){q=null;}if(q){lifeNote(p,e.y,'sexual-life partner context '+q.name+(isPartner?' (ongoing)':' (outside relationship)'));auditMark(q,'sexActive');W.diag.sexualPair++;let mother=p.sex==='female'?p:q,father=p.sex==='male'?p:q,tm=mother;audit983Mark('pairs',tm,e.y,null,isPartner);traceMother(tm,e.y,'pairs');repro970(tm).pairs++;let rb=reproductiveBehavior(mother,father,e.y,isPartner),bb=behaviorBucket(rb.key);bb.contexts++;repro970(mother).contexts++;audit971Context(mother,e.y);W.diag.sexualDecision.considered++;let sb=sexualBehavior(p,q,e.y,isPartner,r);if(!sb.occurs){lifeNote(p,e.y,'no sexual encounter');bb.noEncounter++;audit971NoEncounter(mother,e.y);W.diag.sexualDecision.noEncounter++}else{encounters=sb.encounters;a965Mark(p,e.y,'encounters',encounters);lifeNote(p,e.y,encounters+' sexual encounter(s)');auditMark(p,'encounter');auditMark(q,'encounter');bb.encounters+=encounters;W.diag.sexualDecision.encounterContexts++}for(let n=0;n<encounters;n++){
  let dr=rng('encounter-date',p.id,q.id,e.y,n),days=Math.round((Date.UTC(e.y+1,0,1)-Date.UTC(e.y,0,1))/86400000);
  let offset=Math.floor(((n+dr())/Math.max(1,encounters))*days),day=isoDay(new Date(Date.UTC(e.y,0,1)+offset*86400000));
  let extra=isPartner&&rng('same-day-extra',p.id,q.id,e.y,n)()<.12?1+(rng('same-day-third',p.id,q.id,e.y,n)()<.12?1:0):0;
  for(let ordinal=0;ordinal<=extra;ordinal++)schedule(e.y,'DATED_ENCOUNTER',mother.id,{father:father.id,initiator:p.id,isPartner,eventDay:day,ordinal:n*3+ordinal,relationshipId:isPartner?mother.relationshipId:null});
- }}if(age<60)schedule(e.y+1,'SEXUAL_LIFE_TICK',p.id);return}if(e.type==='DATED_ENCOUNTER'){let mother=p,father=W.people.get(e.data.father),initiator=W.people.get(e.data.initiator);let a87b=W.diag.audit987b,dk=mother.id+'|'+e.data.father+'|'+e.day,dayN=(a87b.byDay[dk]||0)+1;a87b.byDay[dk]=dayN;if(dayN===2)a87b.multipleDay++;a87b.maxPerDay=Math.max(a87b.maxPerDay,dayN);if(!father||!father.alive||!initiator||!initiator.alive){W.chrono976.encounterAfterDeath++;return;}if(dateAge(mother,e.day)<18||dateAge(father,e.day)<18)return;if(e.data.isPartner&&((e.data.relationshipId&&mother.relationshipId!==e.data.relationshipId)||(mother.relationshipStartDay&&e.day<mother.relationshipStartDay))){W.diag.audit988s.encountersBeforeRelationship++;return;}if(e.data.isPartner&&(mother.partner!==father.id||father.partner!==mother.id)){W.chrono976.encounterAfterSeparation++;return;}if(e.data.isPartner&&mother.relationshipStart===e.y)a87b.firstYearEncounters++;audit989Stage('encounter',mother,e.day,e.data.isPartner,null);
+ }}if(age<60)schedule(e.y+1,'SEXUAL_LIFE_TICK',p.id);return}if(e.type==='DATED_ENCOUNTER'){let mother=p,father=W.people.get(e.data.father),initiator=W.people.get(e.data.initiator);let a87b=W.diag.audit987b,dk=mother.id+'|'+e.data.father+'|'+e.day,dayN=(a87b.byDay[dk]||0)+1;a87b.byDay[dk]=dayN;if(dayN===2)a87b.multipleDay++;a87b.maxPerDay=Math.max(a87b.maxPerDay,dayN);if(!father||!father.alive||!initiator||!initiator.alive){W.chrono976.encounterAfterDeath++;return;}if(kin114(mother,father))return;if(dateAge(mother,e.day)<18||dateAge(father,e.day)<18)return;if(e.data.isPartner&&((e.data.relationshipId&&mother.relationshipId!==e.data.relationshipId)||(mother.relationshipStartDay&&e.day<mother.relationshipStartDay))){W.diag.audit988s.encountersBeforeRelationship++;return;}if(e.data.isPartner&&(mother.partner!==father.id||father.partner!==mother.id)){W.chrono976.encounterAfterSeparation++;return;}if(e.data.isPartner&&mother.relationshipStart===e.y)a87b.firstYearEncounters++;audit989Stage('encounter',mother,e.day,e.data.isPartner,null);
  if(e.data.isPartner&&mother.relationshipStartDay){let d=W.diag.audit988s;
  let diff=Math.floor((Date.parse(e.day+'T00:00:00Z')-Date.parse(mother.relationshipStartDay+'T00:00:00Z'))/86400000);
  if(diff>=0&&mother._lastEncounterRelationship988!==mother.relationshipId){mother._lastEncounterRelationship988=mother.relationshipId;d.firstEncounterDays.push(diff);if(diff<=7)d.firstEncounterSameWeek++;if(diff<=30)d.firstEncounterSameMonth++;if(diff<365)d.firstEncounterSameYear++}
@@ -1523,8 +1649,18 @@ async function auditZip112(progress){
  compare('Adult status gaps',[...P.values()].filter(p=>p.alive&&dateAge(p,W.year+'-12-31')>=18&&(!p.career104||p.career104.status==='outside working age')).length,0);
  function* accounts(){for(const p of P.values())if(p.home113)yield {person:p.id,...p.home113}}
  function* history(k){for(const p of P.values())yield* (p.home113?.[k]||[])}
- await csv('accounts','person opening cash saved earned received owed nonWage billed paid debt share intent home role host',accounts());
- await csv('statements','day person home openingCash openingSavings openingDebt openingWages earned received otherIncome billed share paid cash savings debt owed',m.ledger);
+ compare('Bill balances',m.bills.filter(x=>x.paid+x.balance!==x.billed||x.balance<0).length,0);
+ compare('Loan balances',m.loans.filter(x=>x.remaining+x.paid!==x.principal||x.remaining<0).length,0);
+ compare('Transfer reconciliation',[...P.values()].reduce((s,p)=>s+(p.home113?.net114||0),0),m.loans.reduce((s,x)=>s+(x.creditor==='Local bank'?x.remaining:0),0));
+ compare('Agreements per adult',m.agreements.filter(x=>!x.end&&P.get(x.person).alive).length,[...P.values()].filter(p=>p.alive&&dateAge(p,W.year+'-12-31')>=18).length);
+ await csv('caregivers','person guardian start basis',m.kin);
+ await csv('agreements','id person start end expires home role type condition cost missed',m.agreements);
+ await csv('obligations','person kind creditor ref first due billed paid balance',m.bills);
+ await csv('loans','id person creditor issued due principal payment paid remaining',m.loans);
+ await csv('assistance','day person other kind decision amount ref',m.help);
+ await csv('distress','day person kind detail amount',m.distress);
+ await csv('accounts','person opening cash saved earned received owed nonWage billed paid debt loans114 net114 share intent home role host',accounts());
+ await csv('statements','day person home openingCash openingSavings openingDebt openingWages earned received otherIncome transfers loanBalance medical housing billed share paid cash savings debt owed',m.ledger);
  await csv('households','day home members adults dependents rent dependentCosts allocated inTown',m.houses);
  await csv('residence-history','day person home role inTown',history('moves'));
  await csv('applications','day person decision reason cash savings debt housing probability offerChance result',history('choices'));
@@ -1543,7 +1679,7 @@ async function auditZip112(progress){
  const keys=new Set(['person','day','kind']);for(const x of records)for(const k in x)keys.add(k);
  await csv('circumstances',[...keys].join(' '),converted());
  await z.add('diagnostics.json',json({faults,checkpoints:W.checkpoints,continuity:W.continuity,careerAudit:W.audit107,chronology:W.chrono976,decisionCounts:W.circumstances102.byKind}));
- await z.add('manifest.json',json({engine:'Life Engine',version:'0.9.113',seed:CURRENT_SEED,selection:ACTIVE_SELECTION_MODE,start:1926,target:target112,year:W.year,world:runs.length,people:P.size,alive,births:born,deaths:dead,partnerships:W.relationships,processed:W.processed,review:checks.filter(x=>x.result==='REVIEW'),files,notes:['Detail covers the last world. worlds.csv covers every run.','Join by person ID within this seed. Relationship events appear once per participant.','Recent events are a rolling sample. Jobs show the last field held. Blank values are unavailable or inapplicable.','Amounts in cents. Standalone modeled pay and opening wealth. Statements cover the latest 12 months. Deceased accounts freeze at the last close. Unverified care has no assigned payer. This diagnostic archive cannot restore a save.']}));
+ await z.add('manifest.json',json({engine:'Life Engine',version:'0.9.114',seed:CURRENT_SEED,selection:ACTIVE_SELECTION_MODE,start:1926,target:target112,year:W.year,world:runs.length,people:P.size,alive,births:born,deaths:dead,partnerships:W.relationships,processed:W.processed,review:checks.filter(x=>x.result==='REVIEW'),files,notes:['Detail covers the last world. worlds.csv covers every run.','Join by person ID within this seed. Relationship events appear once per participant.','Recent events are a rolling sample. Jobs show the last field held. Blank values are unavailable or inapplicable.','Amounts in cents. Signed transfers include gifts, loan advances and repayments. Loans are separate from unpaid bills. Reconstructed caregivers are not birth records. Standalone modeled pay and opening wealth. Statements cover the latest 12 months. Deceased accounts freeze at the last close. Unverified care has no assigned payer. This diagnostic archive cannot restore a save.']}));
  return {blob:z.finish(),issues:checks.filter(x=>x.result==='REVIEW').length}
 }
 async function prepare112(){
@@ -1554,7 +1690,7 @@ async function prepare112(){
  try{
  const {blob,issues}=await auditZip112(name=>status.textContent='Preparing '+name);
  const a=document.getElementById('save112');a.href=url112=URL.createObjectURL(blob);
- a.download='life-engine-v09113-'+CURRENT_SEED+'-'+W.year+'.zip';a.hidden=false;
+ a.download='life-engine-v09114-'+CURRENT_SEED+'-'+W.year+'.zip';a.hidden=false;
  status.textContent=(issues?issues+' checks need review. ':'All export checks passed. ')+W.people.size+' people · '+Math.ceil(blob.size/1024)+' KB. Tap Save ZIP.'
  }catch(e){status.textContent='Export failed. '+e.message}finally{busy112=false}
 }
@@ -1607,8 +1743,15 @@ function show111(id){
  if(p.deathDay)add(p.deathDay,'Died');
  timeline.sort((a,b)=>a.day.localeCompare(b.day));
  const partner=p.alive&&W.people.get(p.partner)?.partner===id?p.partner:null;
- const relatives=[...new Set([...(aMembers111(p)),...(p.parents111||[]),...(p.kids111||[]),...(p.links111||[]).map(e=>e.other)])];
- const a=wallet113(p),money=n=>'$'+(n/100).toFixed(2);for(const t of a.moves)add(t.day,(t.inTown?"In town · ":"Away · ")+t.role+' · '+t.home);for(const t of a.choices)add(t.day,t.decision+' · '+t.reason+' · '+t.result);const facts=[
+ const relatives=[...new Set([...(aMembers111(p)),...(p.guardians114||[]),...(p.wards114||[]),...(p.parents111||[]),...(p.kids111||[]),...(p.links111||[]).map(e=>e.other)])];
+ const a=wallet113(p),money=n=>'$'+(n/100).toFixed(2);for(const t of a.moves)add(t.day,(t.inTown?"In town · ":"Away · ")+t.role+' · '+t.home);for(const t of a.choices)add(t.day,t.decision+' · '+t.reason+' · '+t.result);for(const x of W.personal113.distress)if(x.person===id)add(x.day,x.kind+' · '+x.detail+(x.amount?' · '+money(x.amount):''));
+ for(const x of W.personal113.help)if(x.person===id||x.other===id)add(x.day,x.kind+' · '+x.decision+' · '+(x.person===id?x.other:x.person)+(x.amount?' · '+money(x.amount):''));
+ for(const x of W.personal113.agreements)if(x.person===id)add(x.start,x.type+' · '+x.id+' '+x.condition);
+ timeline.sort((a,b)=>a.day.localeCompare(b.day));
+ const facts=[
+ ['Housing agreement',p.alive?a.contract114?.type||a.role:'Closed'],
+ ['Caregiver links',p.guardians114?.map(who).join(' / ')||'None assigned'],
+ ['Current housing arrears',money(a.rentDebt)],['Loan principal owed',money(a.loans114||0)],
  ['Identity',p.sex+' · '+p.origin+' · '+(p.alive?(p.inTown?'in town':'away'):'deceased')+' · age '+dateAge(p,p.deathDay||W.year+'-12-31')],
  ['Family background',p.parents111?.map(who).join(' / ')||'Parents unknown'],
  ['Childhood',p.origin==='BORN'?'Observed from birth':'Earlier childhood history incomplete'],
@@ -1619,7 +1762,7 @@ function show111(id){
  ['Social connections',(p.links111||[]).filter(e=>e.kind==='Partnership began').length+' partnerships observed · friendships unknown'],
  ['Life events',timeline.length+' dated entries below']
  ];
- record111data={version:'0.9.113',seed:CURRENT_SEED,year:W.year,id,name:p.name,facts,parents:p.parents111||[],children:p.kids111||[],partner,timeline};
+ record111data={version:'0.9.114',seed:CURRENT_SEED,year:W.year,id,name:p.name,facts,parents:p.parents111||[],children:p.kids111||[],partner,timeline};
  el111('record').innerHTML='<h2>'+p.name+' · '+id+'</h2>'+facts.map(([k,v])=>'<p><b>'+k+'</b><br>'+v+'</p>').join('')+(relatives.length?'<h3>Linked people</h3>'+relatives.map(link).join(''):'')+'<details open><summary>Personal history</summary>'+timeline.map(e=>'<p><b>'+e.day+'</b><br>'+e.description+'</p>').join('')+'</details><button class="btn" onclick="save111()">Export this person · JSON</button>'
 }
 function save111(){
