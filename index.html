@@ -1,11 +1,11 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Life Engine 0.9.133</title><style>
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Life Engine 0.9.134</title><style>
 :root{--bg:#11151a;--card:#1b222a;--line:#34404c;--text:#edf2f7;--muted:#9fb0c0;--accent:#d2a85a;--good:#79c58b;--bad:#e08080;--warn:#e3b866}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px system-ui,-apple-system,sans-serif}.app{max-width:1120px;margin:auto;padding:16px}.top{position:sticky;top:0;background:#11151aee;backdrop-filter:blur(10px);padding:10px 0;z-index:3}h1{font-size:23px;margin:0}h2{font-size:18px;margin:0 0 10px}.sub,.muted{color:var(--muted)}.badge{display:inline-block;border:1px solid var(--accent);color:var(--accent);padding:3px 8px;border-radius:999px;font-size:12px;margin-top:6px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}.stats{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}.stat{background:#141a20;border:1px solid var(--line);border-radius:10px;padding:10px}.stat small{display:block;color:var(--muted);font-size:11px}.stat b{font-size:18px}.buttons{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid #647382;background:#26313b;color:white;border-radius:10px;padding:11px 14px;font-weight:700}.btn.primary{background:#8b672d;border-color:#b88b42}.btn:disabled{opacity:.45}.bar{height:9px;background:#0c1014;border-radius:99px;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;background:var(--accent);width:0}.row{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #2d3741;padding:8px 0}.row:first-child{border-top:0}.row>span{flex:1;min-width:0}.row>b{margin-left:12px;white-space:nowrap}.pass{color:var(--good)}.bad{color:var(--bad)}.warn{color:var(--warn)}.tier{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.tier div{border:1px solid var(--line);border-radius:10px;padding:10px}table{width:100%;border-collapse:collapse}table th,table td{padding:8px;border-bottom:1px solid #2d3741;text-align:right;white-space:nowrap}table th:first-child,table td:first-child{text-align:left}.question{font-size:18px;font-weight:700;line-height:1.35}.log{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;max-height:300px;overflow:auto;background:#0c1014;border-radius:10px;padding:10px}.scroll{overflow:auto}.callout{border-left:3px solid var(--accent);padding-left:10px}.miniGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}@media(max-width:720px){.stats,.miniGrid{grid-template-columns:repeat(2,1fr)}.tier{grid-template-columns:repeat(2,1fr)}.row{display:block}}
-#people111{overflow-wrap:anywhere}#people111 label{display:block;margin:14px 0}#people111 input,#people111 select,#people111 button{background:#253443;color:#fff;padding:10px;border:1px solid #546675;border-radius:9px;font:inherit;max-width:100%;min-height:44px}#people111 label>*{display:block;width:100%;margin-top:6px}#people111 p{line-height:1.45}#record111 b{color:#ebc477}#people111 button{cursor:pointer;margin:3px 0}#people111 summary{font-weight:bold;padding:12px 0}#count111{margin:9px 0}</style></head><body><div class="app"><div class="top"><h1>Life Engine</h1><div class="sub">Block 8 Prototype <b>0.9.133 — Family histories and water access</b></div><span class="badge">1926 · Independent simulation</span></div>
+#people111{overflow-wrap:anywhere}#people111 label{display:block;margin:14px 0}#people111 input,#people111 select,#people111 button{background:#253443;color:#fff;padding:10px;border:1px solid #546675;border-radius:9px;font:inherit;max-width:100%;min-height:44px}#people111 label>*{display:block;width:100%;margin-top:6px}#people111 p{line-height:1.45}#record111 b{color:#ebc477}#people111 button{cursor:pointer;margin:3px 0}#people111 summary{font-weight:bold;padding:12px 0}#count111{margin:9px 0}</style></head><body><div class="app"><div class="top"><h1>Life Engine</h1><div class="sub">Block 8 Prototype <b>0.9.134 — Family decisions and household history</b></div><span class="badge">1926 · Independent simulation</span></div>
 <section class="card" id="people111">
 <h2>People</h2><div class="muted">Environmental Engine 0.1.0 · Synthetic weather</div><p id="sky118"></p><p id="capacity125"></p><p id="overview113"></p><details><summary>How this trial works</summary><p>Monthly amounts and job offers are simulated. Host households are modeled placements where family records are missing. Shared rent does not combine personal accounts. A person can live outside town and still have a home. Bills and loan principal are tracked separately. Savings for retirement earn a modeled 0.2% monthly. Credit refusals can leave unmet needs. Insolvency reviews cover selected older unsecured bills. Two modeled areas share regional weather. Housing status and nightly shelter are separate. Vehicles, tents and overnight access are provisional assumptions. Daily needs consume supplies carried between months. Monthly receipts are spread across days. Unpaid bills and missed consumption are tracked separately. Zero health ends life permanently. Daily physical outcomes are committed to the main timeline at monthly close. Hospital funds receive 1% of collected wages. Persistent demand can fund new capacity. The 12-month filing and 36-month discharge rules are simulation assumptions. Mortgage payments are modeled monthly obligations. Unavailable caregivers can prompt an alternate placement. Caregiver records describe social relationships, not biological parentage. Ownership equity and interest are outside this trial. Deceased accounts freeze at the last monthly close. The ZIP includes lifetime totals and the latest twelve monthly statements.</p></details>
 <p class="muted">Explore the starting population or run five years to follow families and work. Each trace starts in 1926 and replaces the current simulation. In a multi-world run the last world is shown.</p>
 <button class="btn primary" onclick="runDiagnostic(3,1931)">Compare 3 seeds · 5 years + prepare ZIP</button>
-<p id="progress132" role="status">Each seed runs separately. Keep this page open until Save ZIP appears.</p>
+<p id="progress132" role="status">Five matched one-year tests run first, then three five-year worlds. Keep this page open until Save ZIP appears.</p>
 <details><summary>Single-world test</summary><button class="btn" onclick="runDiagnostic(1,1931)">Run 1 seed · 5 years</button></details>
 <div style="background:#121a22;padding:14px;border-radius:12px;margin:14px 0"><h3>Validation report</h3><p>One ZIP for the full population. Multi-world traces include summaries of every world and detailed records for the last world.</p><button onclick="prepare112()">Prepare validation ZIP</button><p role="status" id="zipStatus112">Run a trace first.</p><a hidden id="save112" style="color:#ffd482;font-size:18px" download>Save ZIP</a></div><label>Find a person <input id="find111" type="search" placeholder="Name or NPC ID" oninput="browse111(true)"></label>
 <label>Show <select id="group111" onchange="browse111(true)"><option value="">Everyone</option><option value="living">Living in town</option><option value="parent">Parents with recorded children</option><option value="jobs">Multiple jobs over time</option><option value="ended">Employment ended</option><option value="decline">Declined to apply</option><option value="family">Living with parents or a host</option><option value="homeless">Homeless</option><option value="born">Born during simulation</option></select></label>
@@ -71,7 +71,7 @@ function ageBand(a){return a<20?'17–19':a<25?'20–24':a<30?'25–29':a<35?'30
 function reproAge970(m,y,stage){let b=ageBand(y-m.birth),g=repro970(m),a=g.age[b]||(g.age[b]={encounters:0,exposures:0,conceptions:0,births:0});if(a[stage]!==undefined)a[stage]++}
 function traceMother(m,y,stage){let a=y-m.birth;if(a<17||a>52)return;let A=traceBucket(W.diag.causalAge,ageBand(a)),C0=traceBucket(W.diag.causalCohort,cohort(m.birth));A[stage]++;C0[stage]++}
 const LIFE_STAGES=['people','childhood','adult','eligible','relOpp','candidate','relationship','sexActive','encounter','evaluation','exposure','conception','continued','parent'];function lifeBucket(obj,k){return obj[k]||(obj[k]=Object.fromEntries(LIFE_STAGES.map(x=>[x,0])))}function auditMark(p,stage){if(!p)return;p._lifeAudit??={};if(p._lifeAudit[stage])return;p._lifeAudit[stage]=true;lifeBucket(W.diag.lifecycleGen,String(p.generation||0))[stage]++;lifeBucket(W.diag.lifecycleCohort,cohort(p.birth))[stage]++}
-function reset(seed=CURRENT_SEED){CURRENT_SEED=seed;W={year:START,next:0,people:new Map(),queue:[],events:[],relationships:0,births:0,deaths:0,migrations:0,migIn:0,migOut:0,processed:0,continuity:0,peakQueue:0,knowledge995:{entries:[],invalid:0,observations:0,disclosures:0,decisionChecks:0},decisions996:{entries:[],invalid:0,skipped:0,byAction:{}},consequences997:{attempts:[],outcomes:[],invalid:0,byResult:{}},propagation998:{entries:[],invalid:0,followups:0,changed:0,byKind:{},history:new Map()},feedback999:{entries:[],invalid:0,scheduled:new Set(),paired:[]},significance101:{entries:[],byPerson:new Map(),eligible:0,deferred:0,threshold:.015},circumstances102:{events:[],byKind:{},changes:0,invalid:0,scheduled:0},anchor103:{counts:{},ineligible:0,missing:0,records:0},career104:{education:[],employment:[],transitions:0,unknown:0},career108:{events:[],byKind:{},invalid:0,paths:0},career109:{appointments:0,higherHires:0,internalPromotions:0,violations:0,examples:[]},employment110:{employers:new Map(),spells:[],events:[],faults:0,serial:0},life105:{schoolTransitions:0,retirements:0,returns:0,ageForced:0,violations:0},school106:{scheduled:0,processed:0,transitions:0,duplicates:0,ageFaults:0,datedFaults:0},audit107:{invalidDates:0,invalidTransitions:0,careerChecks:0,careerViolations:0,careerSamples:[],schoolSamples:[]},chrono976:{lastDay:null,orderErrors:0,byType:{},encounterAfterDeath:0,encounterAfterSeparation:0,pregnancyDeathClosures:0,fatherDeathBirths:0},age17Links:0,maxGeneration:0,minAlive:Infinity,minAliveYear:START,maxAlive:0,maxAliveYear:START,checkpoints:{},diag:blankDiag(),audit964:{sample:new Map(),opps:new Map(),schedules:{},processed:{},unpartneredNoRetry:0,unpartneredRetry:0,partneredNoRetry:0},audit967:{firstRel:{}},audit968:{scheduled:{},processed:{},sample:[]},audit965:{age:{},generation:{},origin:{}},trace979:{attempts:0,emptyPool:0,sampleFailed:0,found:0,formed:0,declined:0,notEligible:0,byOrigin:{},samples:[],eligibleScan:0,eligibleWithinAge:0,eligibleFoundMisses:0,deadSkipped:0,partneredSkipped:0,ageSkipped:0,unindexedSkipped:0},index:{female:[],male:[],eligibleFemale:new Set(),eligibleMale:new Set(),town:new Set(),alive:new Set()}};let r=rng('init');for(let i=0;i<848;i++){let birth=1848+Math.floor(r()*78);makePerson(birth,i<500?'FOUNDER':'PREEXISTING',r()<.5?'female':'male',0)};history133();setup113();snapshot(START);updateExtrema(START)}
+function reset(seed=CURRENT_SEED){CURRENT_SEED=seed;W={year:START,next:0,people:new Map(),queue:[],events:[],relationships:0,births:0,deaths:0,migrations:0,migIn:0,migOut:0,processed:0,continuity:0,peakQueue:0,knowledge995:{entries:[],invalid:0,observations:0,disclosures:0,decisionChecks:0},decisions996:{entries:[],invalid:0,skipped:0,byAction:{}},consequences997:{attempts:[],outcomes:[],invalid:0,byResult:{}},propagation998:{entries:[],invalid:0,followups:0,changed:0,byKind:{},history:new Map()},feedback999:{entries:[],invalid:0,scheduled:new Set(),paired:[]},significance101:{entries:[],byPerson:new Map(),eligible:0,deferred:0,threshold:.015},circumstances102:{events:[],byKind:{},changes:0,invalid:0,scheduled:0},anchor103:{counts:{},ineligible:0,missing:0,records:0},career104:{education:[],employment:[],transitions:0,unknown:0},career108:{events:[],byKind:{},invalid:0,paths:0},career109:{appointments:0,higherHires:0,internalPromotions:0,violations:0,examples:[]},employment110:{employers:new Map(),spells:[],events:[],faults:0,serial:0},life105:{schoolTransitions:0,retirements:0,returns:0,ageForced:0,violations:0},school106:{scheduled:0,processed:0,transitions:0,duplicates:0,ageFaults:0,datedFaults:0},audit107:{invalidDates:0,invalidTransitions:0,careerChecks:0,careerViolations:0,careerSamples:[],schoolSamples:[]},chrono976:{lastDay:null,orderErrors:0,byType:{},encounterAfterDeath:0,encounterAfterSeparation:0,pregnancyDeathClosures:0,fatherDeathBirths:0},age17Links:0,maxGeneration:0,minAlive:Infinity,minAliveYear:START,maxAlive:0,maxAliveYear:START,checkpoints:{},diag:blankDiag(),audit964:{sample:new Map(),opps:new Map(),schedules:{},processed:{},unpartneredNoRetry:0,unpartneredRetry:0,partneredNoRetry:0},audit967:{firstRel:{}},audit968:{scheduled:{},processed:{},sample:[]},audit965:{age:{},generation:{},origin:{}},trace979:{attempts:0,emptyPool:0,sampleFailed:0,found:0,formed:0,declined:0,notEligible:0,byOrigin:{},samples:[],eligibleScan:0,eligibleWithinAge:0,eligibleFoundMisses:0,deadSkipped:0,partneredSkipped:0,ageSkipped:0,unindexedSkipped:0},index:{female:[],male:[],eligibleFemale:new Set(),eligibleMale:new Set(),town:new Set(),alive:new Set()}};let r=rng('init');for(let i=0;i<848;i++){let birth=1848+Math.floor(r()*78);makePerson(birth,i<500?'FOUNDER':'PREEXISTING',r()<.5?'female':'male',0)};history133();past134();if(stage134<0)for(const p of W.people.values()){p.parents111=[];p.kids111=[]}setup113();snapshot(START);updateExtrema(START)}
 // 0.9.77: all event types now receive an explicit canonical calendar position.
 function lifecycleDate(y,type,person,data={}){
  if(data.eventDay)return data.eventDay;
@@ -235,7 +235,11 @@ function formFamily(p,q,y,day){W.diag.audit986.relationshipStarts++;for(const z 
 function updateExtrema(y){let a=W.index.alive.size;if(a<W.minAlive){W.minAlive=a;W.minAliveYear=y}if(a>W.maxAlive){W.maxAlive=a;W.maxAliveYear=y}}
 function parentCredit(p,y){if(p.children===0){W.diag.firstParentAgeSum+=y-p.birth;W.diag.firstParentAgeN++;C(p.birth).parents.add(p.id)}p.firstChildYear??=y;p.lastChildYear=y;W.diag.lastParentAgeSum+=y-p.birth;W.diag.lastParentAgeN++;C(p.birth).children++}
 function behaviorBucket(k){return W.diag.behavior[k]||(W.diag.behavior[k]={contexts:0,noEncounter:0,encounters:0,checks:0,exposures:0,conceptions:0})}
-function reproductiveBehavior(mother,father,y,isPartner){let desired=Math.round((mother.familyPreference+father.familyPreference)/2),sharedDrive=(mother.parenthoodDrive+father.parenthoodDrive)/2,existing=Math.max(mother.children,father.children),since=mother.lastChildYear==null?99:y-mother.lastChildYear,postpartum=since<2,key;if(postpartum)key='POSTPARTUM / SPACING';else if(desired<=0||sharedDrive<.24)key='AVOIDING — NO CHILDREN INTENDED';else if(existing>=desired)key='AVOIDING / FAMILY COMPLETE';else{let support=(mother.stability+father.stability+mother.financial+father.financial)/4;if(support<.38)key='DELAYING — CIRCUMSTANCES';else if(isPartner&&sharedDrive>=.62)key='TRYING / OPEN TO PREGNANCY';else key='ACCEPTING RISK / AMBIVALENT'}let exposure={
+function reproductiveBehavior(mother,father,y,isPartner){let desired=Math.round((mother.familyPreference+father.familyPreference)/2),sharedDrive=(mother.parenthoodDrive+father.parenthoodDrive)/2,current=Math.max(mother.children-(mother.open134||0),father.children-(father.open134||0)),existing=stage134<=0?current:Math.max(mother.children,father.children),since=mother.lastChildYear==null||stage134<=0&&mother.lastChildYear<START?99:y-mother.lastChildYear,postpartum=since<2,key;if(postpartum)key='POSTPARTUM / SPACING';else if(desired<=0||sharedDrive<.24)key='AVOIDING — NO CHILDREN INTENDED';else if(existing>=desired)key='AVOIDING / FAMILY COMPLETE';else{let support=(mother.stability+father.stability+mother.financial+father.financial)/4;if(support<.38)key='DELAYING — CIRCUMSTANCES';else if(isPartner&&sharedDrive>=.62)key='TRYING / OPEN TO PREGNANCY';else key='ACCEPTING RISK / AMBIVALENT'}const changed=key==='AVOIDING / FAMILY COMPLETE'&&current<desired;
+ const k=[y,mother.id,father.id,desired,existing,key,current].join('|');
+ if(!W.plans134.has(k))W.plans134.set(k,{year:y,mother:mother.id,father:father.id,desired,existing,current,decision:key,historicalThreshold:changed,evaluations:0});
+ W.plans134.get(k).evaluations++;
+ let exposure={
 'TRYING / OPEN TO PREGNANCY':1.00,
 'ACCEPTING RISK / AMBIVALENT':.72,
 'DELAYING — CIRCUMSTANCES':.25,
@@ -434,14 +438,62 @@ function close133(p,q){
  const y=near(q);return near(p).some(id=>y.includes(id))
 }
 function extended133(p){
+ if(stage134<0)return [];
  const par=x=>parents133(x).map(node133).filter(Boolean),kids=x=>(x.kids111||[]).map(node133).filter(Boolean);
  const sib=x=>par(x).flatMap(kids).filter(k=>k!==x);
  const aunts=par(p).flatMap(sib);
  return [...new Set([...sib(p),...par(p).flatMap(par),...aunts,...aunts.flatMap(kids),...sib(p).flatMap(kids),...kids(p).flatMap(kids)].filter(x=>x!==p&&W.people.has(x.id)).map(x=>x.id))]
 }
 function tie133(p,id){
- const r=rng('family quality',p.id,id),familiarity=r(),closeness=r(),estranged=r()<.12*(1-closeness);
+ const r=rng('family quality',p.id,id),familiarity=r(),closeness=r(),estranged=r()<.12*(1-closeness)&&!W.repair134?.has(p.id+'|'+id);
  return {familiarity,closeness,estranged,willingness:estranged?0:.12+.44*familiarity+.44*closeness}
+}
+let stage134=3,tests134=[];
+function housing134(p){return stage134>=2||p.origin==='BORN'?p.parents111||[]:[]}
+function past134(){
+ W.couples134=[];W.decisions134=[];W.address134=[];W.plans134=new Map();W.repair134=new Map();
+ const seen=new Set();
+ for(const child of W.people.values()){
+ child.open134=child.children;
+ if(child.children){child.firstChildYear=Math.min(...child.kids111.map(k=>W.people.get(k).birth));child.lastChildYear=child.last133}
+ const [a,b]=parents133(child).map(node133);
+ if(seen.has(a.id))continue;seen.add(a.id);
+ const roll=rng('past134',a.id,b.id);
+ const years=a.kids111.map(id=>W.people.get(id).birth);
+ const first=Math.min(...years),last=Math.max(...years),start=Math.max(a.birth+18,b.birth+18,first-1-Math.floor(roll()*4));
+ const married=roll()<.65,local=W.people.has(a.id)&&W.people.has(b.id);
+ const endDeath=Math.min(a.death133||Infinity,b.death133||Infinity);
+ const together=local&&roll()<(married?.64:.29);
+ const status=together?(married?'Married':'Continuing partnership'):endDeath<Infinity&&married&&roll()<.72?'Widowed':married?(roll()<.6?'Divorced':'Separated'):years.length===1?'Brief relationship':'Former partners';
+ const end=together?'':status==='Widowed'?endDeath:last+Math.floor(roll()*(Math.min(START,endDeath-1)-last+1));
+ const row={mother:a.id,father:b.id,start,first,last,children:years.length,married,status,end};
+ W.couples134.push(row);
+ for(const x of [a,b])if(W.people.has(x.id))x.coParent134=row;
+ if(together){
+ formFamily(a,b,START,'1926-12-31');
+ for(const x of [a,b]){x.relationshipStart=start;x.relationshipStartDay=start+'-12-31';x.links111.at(-1).day=x.relationshipStartDay}
+ }
+ }
+}
+function willingness134(giver,recipient,date,kind){
+ const tie=tie133(giver,recipient.id),a=giver.home113;
+ const duty=(giver.kids111||[]).includes(recipient.id)?.26:(recipient.kids111||[]).includes(giver.id)?.13:0;
+ const distance=giver.inTown!==recipient.inTown;
+ const load=Math.min(.24,(giver.load123||0)*.035),pressure=a.rentDebt>0?.16:0;
+ const chance=Math.max(.01,Math.min(.96,.05+.28*a.welcome+.20*tie.familiarity+.24*tie.closeness+duty-load-pressure-(distance?.25:0)-(tie.estranged?.43:0)));
+ const reason=tie.estranged?'Estranged':pressure?'Rent arrears':load>.1?'Prior commitments':distance?'Different area':duty?'Family obligation':'Personal relationship';
+ const row={date,kind,giver:giver.id,recipient:recipient.id,reason,duty,load,pressure,distance,estranged:tie.estranged,chance};
+ W.decisions134.push(row);return row
+}
+function repair134(row){
+ if(!row.estranged||!row.accepted)return;
+ const r=rng('repair',row.date,row.giver,row.recipient,row.kind);
+ if(r()>.23)return;
+ row.repair='Attempt declined';
+ if(r()<.35){
+ row.repair='Contact renewed';
+ for(const [a,b] of [[row.giver,row.recipient],[row.recipient,row.giver]])W.repair134.set(a+'|'+b,row.date)
+ }
 }
 function history133(){
  W.archive133=new Map();
@@ -503,9 +555,11 @@ function support114(adults,day){
  if(!ask){note114(p,day,'Assistance','Did not request help');continue}
  const bank=!q,other=q?.id||'Local bank',b=q?.home113;
  const n=Math.min(3500,1900+(a.share||0)-a.cash,bank?3000:Math.max(0,b.cash-5500));
- const loan=bank||r()>.55,accepted=n>0&&r()<(bank?(p.career104.status==='employed'?.42:.06):b.welcome)&&(!loan||a.loans114<5000);
+ const decision=!bank&&stage134===3?willingness134(q,p,day,'Money'):null;
+ const loan=bank||r()>(decision?.estranged?.12:.55),accepted=n>0&&r()<(bank?(p.career104.status==='employed'?.42:.06):(decision?.chance??b.welcome))&&(!loan||a.loans114<5000);
  const agreed=accepted&&(!loan||r()>a.independent*.4);
  const row={day,person:p.id,other,kind:bank?'Personal loan':offer?'Offer':'Request',decision:!accepted?'Refused':!agreed?'Terms declined':loan?'Loan':'Gift',amount:agreed?n:0,ref:''};
+ if(decision){decision.accepted=agreed;decision.terms=n<=0?'No surplus':row.decision;repair134(decision)}
  if(agreed){
  if(bank){a.cash+=n;a.flow114+=n;a.net114+=n}else move(b,a,n);
  if(loan){
@@ -519,7 +573,7 @@ function address114(p,day,opening,groups,assign){
  const a=p.home113,r=rng('dwelling114',p.id,day),m=W.personal113,old=a.contract114;
  const funds=a.cash+a.saved,age=dateAge(p,day),prior=a.home;
  const available=q=>q?.alive&&q.inTown===p.inTown&&q.home113?.home.startsWith('H-')&&groups.get(q.home113.home)?.includes(q);
- const partner=W.people.get(p.partner),parent=[...(p.parents111||[]),...(p.guardians114||[]),a.host].map(id=>W.people.get(id)).find(available);
+ const partner=W.people.get(p.partner),parent=[...housing134(p),...(p.guardians114||[]),a.host].map(id=>W.people.get(id)).find(available);
  let lost=false,voluntary=false;
  if(old&&old.type!=='Homeless'&&old.type!=='Owned'&&a.rentDebt>0){
  old.missed++;
@@ -552,7 +606,9 @@ function address114(p,day,opening,groups,assign){
  if(available(partner)&&partner.home113.home!==prior&&r()<.58*(1-a.independent*.6)){
  type='Shared residence';role='Partner household';home=partner.home113.home
  }else if(parent&&(needs||age<30&&r()>a.independent||funds<a.rent*2)){
- const b=parent.home113,yes=r()<.2+.75*b.welcome,contribute=r()<.55,ok=yes&&(!contribute||r()>.2*a.independent);
+ const decision=stage134===3?willingness134(parent,p,day,'Housing'):null;
+ const b=parent.home113,yes=r()<(decision?.chance??(.2+.75*b.welcome)),contribute=r()<(decision?.estranged?.85:.55),ok=yes&&(!contribute||r()>.2*a.independent);
+ if(decision){decision.accepted=ok;decision.terms=!yes?'Refused':!ok?'Terms declined':contribute?'Share costs':'Rent free';repair134(decision)}
  m.help.push({day,person:p.id,other:parent.id,kind:'Housing request',decision:!yes?'Refused':!ok?'Terms declined':contribute?'Share costs':'Rent free',amount:0});
  if(ok){home=b.home;role=p.parents111?.includes(parent.id)?'Parental home':'Host household';type='Family accommodation';condition=contribute?'Contribute':'Rent free'}
  }
@@ -948,7 +1004,7 @@ function family121(list,date,d,w,shelter){
  v.targets121=[];
  for(const q of kids){
  const draw=rng('care',date,v.p.id,q.p.id),bond=rng('bond',v.p.id,q.p.id)();
- const reluctant=duty<.31&&bond<.72,skip=reluctant&&draw()<.35+(.31-duty);
+ const estranged=stage134===3&&v.p.kids111?.includes(q.p.id)&&tie133(v.p,q.p.id).estranged;const reluctant=(duty<.31&&bond<.72)||(estranged&&duty<.55),skip=reluctant&&draw()<.35+(.31-duty);
  if(!skip&&!unable)v.targets121.push({q,rank:draw()+bond*(reluctant?1.5:.25)+(100-q.h.health)/100});
  if(unable||skip||reluctant)m.exceptions121.push({date,adult:v.p.id,child:q.p.id,duty,bond,decision:unable?'Incapacitated':skip?'Withheld':'Limited'});
  if(unable)q.helpers121.push(v)
@@ -1784,11 +1840,14 @@ function contact122(groups,date,d,m){
  const row={date,person,observer,via,travel,fatigue,bond:rec.bond,strain:rec.strain,contacts:rec.contacts,action:'Declined',units:0};
  m.events122.push(row);
  if(via==='Help request'&&ask.result!=='Delivered')ask.result='Reached';
- const willingness=.18*rec.bond-.14*rec.strain-.11*fatigue-.002*travel;
+ const relative=stage134===3&&u&&(kin(p).includes(u.p.id)||extended133(p).includes(u.p.id));
+ const familyChance=relative?willingness134(u.p,p,date,'Outreach'):null;
+ const willingness=(familyChance?(familyChance.chance-.55)*.65:0)+.18*rec.bond-.14*rec.strain-.11*fatigue-.002*travel;
  if(emergency&&!waiting)unresolved.set(observer,m.tick122);
  const call=waiting||emergency&&r()<.48+.32*u.a.traits.reliability;
- row.emergency=!!emergency;row.call=call;
+ row.emergency=!!emergency;row.call=call;if(familyChance){familyChance.accepted=false;familyChance.terms=call?'Emergency call':'Declined'}
  if(!call&&r()>Math.min(.97,willingness+.08+.41*u.a.welcome+.24*u.a.traits.reliability+(via==='Household'||via==='Family visit'?.21:0)+(severe?.1:0)))continue;
+ if(familyChance&&!call)familyChance.terms='Responded';
  if(!waiting){busy.add(observer);
  u.p.load123=fatigue+.12+travel/150;u.p.helpDay123=m.tick122;
  rec.strain+=.09;}
@@ -1845,6 +1904,7 @@ function contact122(groups,date,d,m){
  const reserve=floor+u.group122.reduce((s,k)=>s+(k.child&&k.first<=d?Math.max(0,floor-k.lines[i].closing):0),0);
  const n=Math.min(i===0?2:1,stock.closing-reserve,floor-target.closing);
  if(n<=0){row.action=target.closing>=floor?'Need already covered':'Insufficient surplus';continue}
+ if(familyChance&&dest===v){familyChance.accepted=true;familyChance.terms=i?'Water':'Food';repair134(familyChance)}
  assisted();row.before=stock.closing;row.recipient=dest.p.id;row.units=n;row.action=dest!==v?'Dependent care':i?'Water':'Food';
  if(requested){ask.result='Delivered';ask.delivered=(ask.delivered||0)+n}give121(u,dest,i,n,date,'Social support');row.after=stock.closing;
  if(dest!==v){dest.p.backup122=observer;dest.p.helpTick122=m.tick122}
@@ -2205,7 +2265,7 @@ function setup113(){
  if(age<30){
  const candidates=all.filter(q=>q.inTown===p.inTown&&p.birth-q.birth>=20&&p.birth-q.birth<=44);
  if(candidates.length){
- const parent=p.parents111.map(node133).find(x=>x.inTown===p.inTown&&!tie133(p,x.id).estranged);
+ const parent=housing134(p).map(node133).find(x=>x.inTown===p.inTown&&!tie133(p,x.id).estranged);
  const g=parent||candidates[hash('host113',p.id)%candidates.length];a.host=g.id;
  if(!parent&&(age<18||a.independent<.7)){
  p.guardians114=[g.id];(g.wards114??=[]).push(p.id);
@@ -2250,6 +2310,7 @@ function month113(day,opening=false){
  const available=(x,p)=>x?.alive&&x.inTown===p.inTown&&age(x)>=18;
  function assign(p,h,role){
  const a=wallet113(p);
+ if(opening||a.home!==h||a.role!==role)W.address134.push({date:day,person:p.id,prior:a.home,home:h,role,cash:a.cash,savings:a.saved,rentDebt:a.rentDebt,partner:p.partner,parents:housing134(p).join('|'),reason:opening?'Initial assignment':p.bereaved129?'Caregiver loss':h.startsWith('U-')?'Unhoused':role});
  if(a.home!==h||a.role!==role||a.town!==p.inTown){
  a.moves.push({person:p.id,day,home:h,role,inTown:p.inTown});a.home=h;a.role=role;a.town=p.inTown
  }
@@ -2265,7 +2326,7 @@ function month113(day,opening=false){
  }
  for(const p of alive)if(age(p)<18){
  const a=wallet113(p);
- let host=[...(p.parents111||[]),a.host,a.backup114].map(k=>W.people.get(k)).find(q=>available(q,p));
+ let host=[...housing134(p),a.host,a.backup114].map(k=>W.people.get(k)).find(q=>available(q,p));
  if(!host){
  const eligible=adults.filter(q=>available(q,p)&&age(q)>=25&&q.home113.welcome>.55&&q.home113.home.startsWith('H-')&&q.home113.debt===0&&p.birth-q.birth>=18);
  if(eligible.length){
@@ -2983,7 +3044,7 @@ function report132(seed){
  }
  for(const id of new Set([...p.parents111||[],...p.kids111||[],...extended133(p)]))ties.push({person:p.id,relative:id,...tie133(p,id)})
  }
- const data={lineage,ties,family,capacity,episodes,after:m.after132,team:m.team132,requests:m.requests126.filter(x=>x.dependent),coverage:m.cover129,care:m.days131};
+ const data={couples:W.couples134,assistance:W.decisions134,moves:W.address134,planning:[...W.plans134.values()],lineage,ties,family,capacity,episodes,after:m.after132,team:m.team132,requests:m.requests126.filter(x=>x.dependent),coverage:m.cover129,care:m.days131};
  for(const rows of Object.values(data))for(const row of rows)row.seed=seed;
  return data
 }
@@ -2992,9 +3053,25 @@ function compare130(){
  return {informal:c.filter(x=>x.state==='Informal adolescent care').length,independent:c.filter(x=>x.state==='Independent').length,teenCaregivers:c.filter(x=>x.state==='Adolescent caregiver').length,repeat30:m.episodes123.filter(x=>x.gap!==''&&x.gap<=30).length,lossCases:m.bereaved129.length,careDays:m.days131.length,notifications:m.alerts131.filter(x=>x.reached).length,requests:a.length,admissions:a.filter(x=>x.decision==='Admitted').length,transportFailures:a.filter(x=>x.decision==='Transport unavailable').length,noBeds:a.filter(x=>x.decision==='No bed').length,rests:r.length,uncoveredDays:c.filter(x=>!x.available).length,priorityErrors:a.filter(x=>x.score!==Math.round(x.healthPoints+x.dryPoints+x.foodPoints+x.fatiguePoints+x.waitPoints+x.criticalPoints)).length,restErrors:r.filter(x=>x.after>x.deadline||x.projected>x.limit||x.energy+x.effort>x.stamina).length,careErrors:c.filter(x=>x.available!==(x.days===0)).length}
 }
 let expected132=0, reports132=[];
-function complete132(){return expected132>0&&runs.length===expected132&&reports132.length===expected132&&runs.every((x,i)=>x.integrity&&x.seed===worldSeed(i)&&x.end===target112)&&CURRENT_SEED===runs.at(-1).seed}
+async function controlled134(){
+ let reference;
+ try{
+ for(stage134=-1;stage134<4;stage134++){
+ const seed=worldSeed(0);
+ progress132('Matched comparison '+(stage134+2)+' of 5 · 1927');
+ reset(seed);
+ const initial=JSON.stringify([...W.people.values()].map(p=>[p.id,p.birth,p.birthday,p.sex,p.inTown,p.partner,p.lineage133]));
+ reference??=initial;if(reference!==initial)throw Error('Starting populations differ');
+ await simulateTo(1927,performance.now()+120000);
+ if(stopRequested||!residencyDiag().ok)throw Error('Incomplete matched comparison');
+ const m=W.personal113;
+ tests134.push({seed,through:W.year,stage:['Historical kin unavailable','Historical kin available','Historical parity','Parent housing','Autonomous assistance'][stage134+1],matched:true,births:W.births,requests:m.referrals129.length,admissions:m.episodes123.length,uncovered:m.cover129.filter(x=>!x.available).length,residence:m.shelter118.Residence||0,outdoors:m.shelter118.Outdoors||0,complete:[...W.plans134.values()].filter(x=>x.historicalThreshold).reduce((s,x)=>s+x.evaluations,0)})
+ }
+ }finally{stage134=3}
+}
+function complete132(){return (expected132!==3||target112!==1931||tests134.length===5)&&expected132>0&&runs.length===expected132&&reports132.length===expected132&&runs.every((x,i)=>x.integrity&&x.seed===worldSeed(i)&&x.end===target112)&&CURRENT_SEED===runs.at(-1).seed}
 function progress132(t){document.getElementById('progress132').textContent=t}
-async function runDiagnostic(n,endYear=2426){if(running||busy112)return;clear112();expected132=n;reports132=[];target112=endYear;document.getElementById('zipStatus112').textContent='Trace in progress…';running=true;ACTIVE_SELECTION_MODE=document.getElementById('candidateMode').value;document.getElementById('modeResult').textContent='Running: '+(ACTIVE_SELECTION_MODE==='corrected'?'corrected living-candidate pool':'original 32-draw selection');stopRequested=false;runs=[];document.querySelectorAll('button').forEach(b=>b.disabled=true);let st=document.getElementById('status'),bar=document.getElementById('bar'),overall=performance.now();try{for(let i=0;i<n;i++){let seed=worldSeed(i),t0=performance.now();progress132("Running seed "+(i+1)+" of "+n+" · "+seed);reset(seed);st.innerHTML=`World <b>${i+1} of ${n}</b> · seed ${seed} · tracing 1926 → ${endYear}…`;bar.style.width=((i/n)*100).toFixed(1)+'%';await new Promise(r=>setTimeout(r,0));let error=null;try{await simulateTo(endYear,t0+120000)}catch(e){error=e.message}let ms=performance.now()-t0,rd=residencyDiag(),cp=W.checkpoints,sm=summarize();runs.push({...(!error?compare130():{}),world:i+1,seed,end:W.year,p1926:cp[1926]?.alive||848,p2026:cp[2026]?.alive??null,p2176:cp[2176]?.alive??null,p2426:cp[2426]?.alive??W.index.alive.size,births:W.births,deaths:W.deaths,relationships:W.relationships,avgKids:sm.avgKids,childlessPct:sm.childlessPct,life:sm.life,netMig:W.migIn-W.migOut,maxGen:W.maxGeneration,integrity:rd.ok&&!error,error,ms,diag:W.diag});if(error||!rd.ok)throw Error(error||'Integrity check failed');reports132.push(report132(seed));if(stopRequested)break}bar.style.width='100%';st.innerHTML=`Complete: <b>${runs.length} world${runs.length===1?'':'s'}</b> in ${((performance.now()-overall)/1000).toFixed(1)} seconds.`;render()}catch(e){progress132('Run interrupted · '+reports132.length+' of '+n+' complete · '+e.message)}finally{running=false;document.getElementById('zipStatus112').textContent=complete132()?'Ready to export.':'Incomplete run. Please rerun the comparison.';document.querySelectorAll('button').forEach(b=>b.disabled=false)}
+async function runDiagnostic(n,endYear=2426){if(running||busy112)return;clear112();expected132=n;reports132=[];target112=endYear;document.getElementById('zipStatus112').textContent='Trace in progress…';running=true;ACTIVE_SELECTION_MODE=document.getElementById('candidateMode').value;document.getElementById('modeResult').textContent='Running: '+(ACTIVE_SELECTION_MODE==='corrected'?'corrected living-candidate pool':'original 32-draw selection');stopRequested=false;runs=[];document.querySelectorAll('button').forEach(b=>b.disabled=true);let st=document.getElementById('status'),bar=document.getElementById('bar'),overall=performance.now();try{tests134=[];if(n===3&&endYear===1931)await controlled134();for(let i=0;i<n;i++){let seed=worldSeed(i),t0=performance.now();progress132("Running seed "+(i+1)+" of "+n+" · "+seed);reset(seed);st.innerHTML=`World <b>${i+1} of ${n}</b> · seed ${seed} · tracing 1926 → ${endYear}…`;bar.style.width=((i/n)*100).toFixed(1)+'%';await new Promise(r=>setTimeout(r,0));let error=null;try{await simulateTo(endYear,t0+120000)}catch(e){error=e.message}let ms=performance.now()-t0,rd=residencyDiag(),cp=W.checkpoints,sm=summarize();runs.push({...(!error?compare130():{}),world:i+1,seed,end:W.year,p1926:cp[1926]?.alive||848,p2026:cp[2026]?.alive??null,p2176:cp[2176]?.alive??null,p2426:cp[2426]?.alive??W.index.alive.size,births:W.births,deaths:W.deaths,relationships:W.relationships,avgKids:sm.avgKids,childlessPct:sm.childlessPct,life:sm.life,netMig:W.migIn-W.migOut,maxGen:W.maxGeneration,integrity:rd.ok&&!error,error,ms,diag:W.diag});if(error||!rd.ok)throw Error(error||'Integrity check failed');reports132.push(report132(seed));if(stopRequested)break}bar.style.width='100%';st.innerHTML=`Complete: <b>${runs.length} world${runs.length===1?'':'s'}</b> in ${((performance.now()-overall)/1000).toFixed(1)} seconds.`;render()}catch(e){progress132('Run interrupted · '+reports132.length+' of '+n+' complete · '+e.message)}finally{running=false;document.getElementById('zipStatus112').textContent=complete132()?'Ready to export.':'Incomplete run. Please rerun the comparison.';document.querySelectorAll('button').forEach(b=>b.disabled=false)}
 if(complete132()){progress132(n+' of '+n+' seeds complete · '+runs.map(x=>x.seed).join(' / '));if(n===3)await prepare112()}
 }
 function aggregateLifecycle(key){let out={};for(let rr of runs)for(let [k,v] of Object.entries(rr.diag[key]||{})){let o=lifeBucket(out,k);for(let st of LIFE_STAGES)o[st]+=v[st]||0}return out}function stageCell(v,prev){return fmt(v)+(prev==null?'':` <span class="muted">(${prev?fmt(v/prev*100,1):'0.0'}%)</span>`)}function lifecycleRows(obj,keys){return keys.map(k=>{let x=obj[k]||{},vals=LIFE_STAGES.map(st=>x[st]||0),cells=[`<td>${k}</td>`,`<td>${fmt(vals[0])}</td>`];for(let i=1;i<vals.length;i++)cells.push(`<td>${stageCell(vals[i],vals[i-1])}</td>`);return `<tr>${cells.join('')}</tr>`}).join('')}function missingStageDiagnostic(gen){let keys=Object.keys(gen).map(Number).sort((a,b)=>a-b),rows=[];for(let g of keys){let x=gen[String(g)],best=null;for(let i=2;i<LIFE_STAGES.length;i++){let prev=x[LIFE_STAGES[i-1]]||0,cur=x[LIFE_STAGES[i]]||0;if(prev>=5){let rate=cur/prev;if(!best||rate<best.rate)best={stage:LIFE_STAGES[i],prevStage:LIFE_STAGES[i-1],prev,cur,rate}}}rows.push(`<div class="row"><span>Generation ${g}</span><b>${best?`${best.prevStage} → ${best.stage}: ${fmt(best.cur)}/${fmt(best.prev)} (${fmt(best.rate*100,1)}%)`:'insufficient mature sample'}</b></div>`)}return rows.join('')}
@@ -3550,8 +3627,17 @@ async function auditZip112(progress){
  compare('Opening age and reciprocity '+report.seed,rows.filter(x=>!x.reciprocal||x.birth-x.parentBirth<19||x.birth-x.parentBirth>50||x.status==='Historical death'&&x.death<=x.birth).length,0);
  compare('Opening children '+report.seed,new Set(rows.map(x=>x.person)).size,848)
  }
+ for(const x of reports132){
+ compare('Co-parent chronology '+x.seed,x.couples.filter(c=>c.start>=c.first||c.first>c.last||c.end&&c.end<c.last).length,0);
+ compare('Historical children '+x.seed,x.couples.reduce((n,c)=>n+c.children,0),848)
+ }
+ if(tests134.length){compare('Matched population runs',tests134.length,5);await z.add('comparison-notes.txt','Each 1927 row adds one change to the preceding row. All use the first seed with matching people, ancestry, continuing partners and close-kin exclusions. First row removes initial parents and children as contacts. Second restores them. Third also counts prior children and spacing in planning. Fourth also allows parental housing placement. Fifth also applies the new assistance decisions. Complete counts planning evaluations crossing the family-size threshold because of prior children. Residence and outdoors are person-days. The three ordinary runs use all features through 1931. Historical dates are year estimates.');await csv('matched-comparison','seed through stage matched births requests admissions uncovered residence outdoors complete',tests134)}
  await csv('validation','test actual expected result',checks);
  for(const [name,key,fields] of [
+ ['historical-couples','couples','mother father start first last children married status end'],
+ ['family-assistance','assistance','date kind giver recipient duty load pressure distance estranged chance reason terms accepted repair'],
+ ['housing-transitions','moves','date person prior home role cash savings rentDebt partner parents reason'],
+ ['family-planning','planning','year mother father desired existing current decision historicalThreshold evaluations'],
  ['historical-parentage','lineage','person origin birth parent parentBirth sex status death reciprocal'],
  ['family-quality','ties','person relative familiarity closeness estranged willingness'],
  ['family-network','family','person parents siblings grandparents auntsUncles cousins'],
@@ -3577,7 +3663,7 @@ async function auditZip112(progress){
  const keys=new Set(['person','day','kind']);for(const x of records)for(const k in x)keys.add(k);
  await csv('circumstances',[...keys].join(' '),converted());
  await z.add('diagnostics.json',json({faults,checkpoints:W.checkpoints,continuity:W.continuity,careerAudit:W.audit107,chronology:W.chrono976,decisionCounts:W.circumstances102.byKind}));
- await z.add('manifest.json',json({engine:'Life Engine',version:'0.9.133',requestedSeeds:expected132,completedSeeds:runs.map(x=>x.seed),environment:EnvironmentalEngine.version,unhousedExposureRecoveryDays:m.recovered118,seed:CURRENT_SEED,selection:ACTIVE_SELECTION_MODE,start:1926,target:target112,year:W.year,world:runs.length,people:P.size,alive,births:born,deaths:dead,partnerships:W.relationships,processed:W.processed,review:checks.filter(x=>x.result==='REVIEW'),files,notes:['Detail covers the last world. worlds.csv covers every run.','Join by person ID within this seed. Relationship events appear once per participant.','Recent events are a rolling sample. Jobs show the last field held. Blank values are unavailable or inapplicable.','Amounts in cents. Extra payments include any emergency advance used for payment. Draw is a transfer from savings. Aid is modeled in kind. Stock quantities use modeled daily portions. Household totals summarize goods owned by members each December. Clothing counts garments and used counts retired items. Medical supplies are personal and condition-specific. Daily observations cover nine prior zero-health IDs plus James Carter. Weather and shelter are synthetic, with monthly membership held constant. Roommate supply loans track outstanding units and reverse transfers. Waste includes storage overflow. Monthly receipts are distributed over days. Stock rows cover last calendar year. Supply exceptions overlap stock. Food and water days are simulated consumption gaps. Medical purchases represent supply courses. Child provisions derive from dependent care. Aid requests use seeded priority draws. Conditions are simulation scores and do not determine mortality. Conditions history includes shortfalls and recovery months. Repeat filing and discharge intervals are provisional. Investment accrues to reserve. Escrow and reserve are held separately from cash and savings. Priorities cover the last year of constrained months or outstanding balances. Only creditor balances aged six months or longer qualify for review. Unmet needs are excluded from bills. Signed transfers include gifts, loan advances and repayments. Loans are separate from unpaid bills. Reconstructed caregivers are not birth records. Standalone modeled pay and opening wealth. Statements cover the latest 12 months. Deceased accounts freeze at the last close. Unverified care has no assigned payer. This diagnostic archive cannot restore a save.']}));
+ await z.add('manifest.json',json({engine:'Life Engine',version:'0.9.134',requestedSeeds:expected132,completedSeeds:runs.map(x=>x.seed),environment:EnvironmentalEngine.version,unhousedExposureRecoveryDays:m.recovered118,seed:CURRENT_SEED,selection:ACTIVE_SELECTION_MODE,start:1926,target:target112,year:W.year,world:runs.length,people:P.size,alive,births:born,deaths:dead,partnerships:W.relationships,processed:W.processed,review:checks.filter(x=>x.result==='REVIEW'),files,notes:['Detail covers the last world. worlds.csv covers every run.','Join by person ID within this seed. Relationship events appear once per participant.','Recent events are a rolling sample. Jobs show the last field held. Blank values are unavailable or inapplicable.','Amounts in cents. Extra payments include any emergency advance used for payment. Draw is a transfer from savings. Aid is modeled in kind. Stock quantities use modeled daily portions. Household totals summarize goods owned by members each December. Clothing counts garments and used counts retired items. Medical supplies are personal and condition-specific. Daily observations cover nine prior zero-health IDs plus James Carter. Weather and shelter are synthetic, with monthly membership held constant. Roommate supply loans track outstanding units and reverse transfers. Waste includes storage overflow. Monthly receipts are distributed over days. Stock rows cover last calendar year. Supply exceptions overlap stock. Food and water days are simulated consumption gaps. Medical purchases represent supply courses. Child provisions derive from dependent care. Aid requests use seeded priority draws. Conditions are simulation scores and do not determine mortality. Conditions history includes shortfalls and recovery months. Repeat filing and discharge intervals are provisional. Investment accrues to reserve. Escrow and reserve are held separately from cash and savings. Priorities cover the last year of constrained months or outstanding balances. Only creditor balances aged six months or longer qualify for review. Unmet needs are excluded from bills. Signed transfers include gifts, loan advances and repayments. Loans are separate from unpaid bills. Reconstructed caregivers are not birth records. Standalone modeled pay and opening wealth. Statements cover the latest 12 months. Deceased accounts freeze at the last close. Unverified care has no assigned payer. This diagnostic archive cannot restore a save.']}));
  return {blob:z.finish(),issues:checks.filter(x=>x.result==='REVIEW').length}
 }
 async function prepare112(){
@@ -3588,7 +3674,7 @@ async function prepare112(){
  try{
  const {blob,issues}=await auditZip112(name=>status.textContent='Preparing '+name);
  const a=document.getElementById('save112');a.href=url112=URL.createObjectURL(blob);
- a.download='life-engine-v09133-'+expected132+'-seeds-'+CURRENT_SEED+'-'+W.year+'.zip';a.hidden=false;
+ a.download='life-engine-v09134-'+expected132+'-seeds-'+CURRENT_SEED+'-'+W.year+'.zip';a.hidden=false;
  status.textContent=expected132+' of '+expected132+' seeds · '+(issues?issues+' checks need review. ':'All export checks passed. ')+W.people.size+' people · '+Math.ceil(blob.size/1024)+' KB. Tap Save ZIP.'
  }catch(e){status.textContent='Export failed. '+e.message}finally{busy112=false}
 }
@@ -3661,6 +3747,7 @@ function show111(id){
  ['Recovery',p.vitals116?'Illness '+p.vitals116.illness+' · injury '+p.vitals116.injury+' · chronic burden '+p.vitals116.chronic+' · impairment '+p.vitals116.impairment:'Awaiting first close'],
  ['Physical condition',p.vitals116?'Health '+p.vitals116.health+' · hunger '+p.vitals116.hunger+' · thirst '+p.vitals116.thirst+' · fatigue '+p.vitals116.fatigue+' · exposure '+p.vitals116.exposure:'Awaiting monthly review'],['Current housing arrears',money(a.rentDebt)],['Loan principal owed',money(a.loans114||0)],
  ['Identity',p.sex+' · '+p.origin+' · '+(p.alive?(p.inTown?'in town':'away'):'deceased')+' · age '+dateAge(p,p.deathDay||W.year+'-12-31')],
+ ['Historical co-parent',p.coParent134?who(p.coParent134.mother===p.id?p.coParent134.father:p.coParent134.mother)+' · '+p.coParent134.status+' at opening · '+p.coParent134.start+'–'+(p.coParent134.end||'ongoing'):'No recorded opening relationship'],
  ['Family background',parents133(p).map(k=>W.people.has(k)?who(k):node133(k).name+' · '+k).join(' / ')||'Parents unknown'],
  ['Childhood',p.origin==='BORN'?'Observed from birth':'Earlier childhood history incomplete'],
  ['Education',c?.education||'Unobserved'],
@@ -3670,7 +3757,7 @@ function show111(id){
  ['Social connections',(p.links111||[]).filter(e=>e.kind==='Partnership began').length+' partnerships observed · friendships unknown'],
  ['Life events',timeline.length+' dated entries below']
  ];
- record111data={version:'0.9.133',seed:CURRENT_SEED,year:W.year,id,name:p.name,facts,parents:parents133(p),children:p.kids111||[],partner,timeline};
+ record111data={version:'0.9.134',seed:CURRENT_SEED,year:W.year,id,name:p.name,facts,parents:parents133(p),children:p.kids111||[],partner,timeline};
  el111('record').innerHTML='<h2>'+p.name+' · '+id+'</h2>'+facts.map(([k,v])=>'<p><b>'+k+'</b><br>'+v+'</p>').join('')+(relatives.length?'<h3>Linked people</h3>'+relatives.map(link).join(''):'')+'<details open><summary>Personal history</summary>'+timeline.map(e=>'<p><b>'+e.day+'</b><br>'+e.description+'</p>').join('')+'</details><button class="btn" onclick="save111()">Export this person · JSON</button>'
 }
 function save111(){
