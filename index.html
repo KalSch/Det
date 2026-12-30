@@ -3,12 +3,12 @@
 #people111{overflow-wrap:anywhere}#people111 label{display:block;margin:14px 0}#people111 input,#people111 select,#people111 button{background:#253443;color:#fff;padding:10px;border:1px solid #546675;border-radius:9px;font:inherit;max-width:100%;min-height:44px}#people111 label>*{display:block;width:100%;margin-top:6px}#people111 p{line-height:1.45}#record111 b{color:#ebc477}#people111 button{cursor:pointer;margin:3px 0}#people111 summary{font-weight:bold;padding:12px 0}#count111{margin:9px 0}</style></head><body><div class="app"><div class="top"><h1>Life Engine</h1><div class="sub">Block 8 Prototype <b>0.9.146 — Convergence · Opening world</b></div><span class="badge">1920 · Opening audit</span></div>
 <section class="card" id="cw">
 <style>#cw{line-height:1.5}#cw .btn,#cw select{display:inline-block;background:#263644;color:white;border:1px solid #536479;padding:12px;border-radius:10px;margin:4px 2px;font:inherit;cursor:pointer}#cw .gold{background:#edc37c;color:#181818;font-weight:bold}#cw output{display:block;white-space:pre-line;padding:14px 0}#cw [hidden]{display:none}</style>
-<div style="color:#edc37c;letter-spacing:2px;font-size:12px">CONVERGENCE &nbsp; / &nbsp; 01</div>
+<div style="color:#edc37c;letter-spacing:2px;font-size:12px">CONVERGENCE · 146-B</div>
 <h2>Thursday, January 1, 1920</h2>
 <p>Inspect three opening worlds before the first shift. Each starts with families, existing firms and reconstructed employment. No day advances or money changes hands.</p>
-<button class="btn gold" id="make146">Create &amp; test 3 seeds</button>
-<label class="btn">Open Convergence ZIP<input hidden type="file" id="read146" accept=".zip,application/zip"></label>
-<output id="msg146" role="status">Save the ZIP to keep all three worlds. This page holds them in memory only.</output>
+<button class="btn gold" disabled id="make146">Create &amp; test 3 seeds</button>
+<label class="btn">Open Convergence ZIP<input disabled hidden type="file" id="read146" accept=".zip,application/zip"></label>
+<progress id="bar146" hidden max="5" value="0" style="width:100%;height:20px;accent-color:#edc37c"></progress><output id="msg146" role="status">Starting Convergence…</output>
 <div hidden id="results146"><select id="pick146" aria-label="World seed"></select><output id="info146"></output>
 <a class="btn gold" id="zip146">Save validation ZIP</a>
 <p class="muted">Open the saved ZIP here to verify the checkpoint. Employment outside the 48 firms stays separate. Vacant positions reflect estimated staffing needs. Opening balances and tenure are estimates.</p></div>
@@ -4785,7 +4785,7 @@ function browse111(reset=false){
  }
  const sky=W.personal113.weather118.slice(-62).filter(x=>x.location==='Town').at(-1);
  document.getElementById('sky118').textContent=sky?sky.date+' · Town · '+sky.precipitation+' · '+sky.lowC+' to '+sky.highC+' °C · Wind '+sky.windKmh+' km/h'+(sky.hazards?' · '+sky.hazards:''):'Run a trace to generate weather.';
- const live=[...W.index.alive].map(id=>W.people.get(id));el111('overview113').textContent=W.personal113.houses.length+' households and placements · '+live.filter(p=>p.home113?.role.startsWith('Homeless')).length+' without housing · '+live.filter(p=>p.home113?.intent==='Decline to apply').length+' declined to apply';
+ const live=[...W.index.alive].map(id=>W.people.get(id));document.getElementById('overview113').textContent=W.personal113.houses.length+' households and placements · '+live.filter(p=>p.home113?.role.startsWith('Homeless')).length+' without housing · '+live.filter(p=>p.home113?.intent==='Decline to apply').length+' declined to apply';
  const term=el111('find').value.trim().toLowerCase(),group=el111('group').value;
  list111=[...W.people.values()].filter(p=>{
  const jobs=p.career104?.employmentHistory110||[];
@@ -4962,10 +4962,10 @@ async function read(blob){
  if(data.format!==key||data.worlds.length!==3||data.worlds.some((w,i)=>w.seed!==seeds[i]||checks(w).some(r=>r.result!=='PASS')))throw Error('Incompatible opening records.');
  return data
 }
-async function pack(data,origin){
+async function pack(data,origin,step){
  const z=archive116(),raw=JSON.stringify(data),worlds=data.worlds,rows=worlds.flatMap(checks);
  await z.add('convergence.json',raw);
- const snapshot=await read(z.finish());
+ if(step)await step(4,"Reopening the checkpoint and preparing your ZIP…");const snapshot=await read(z.finish());
  for(const [i,w] of worlds.entries()){
  const same=JSON.stringify(snapshot.worlds[i])===JSON.stringify(w);
  if(!same)throw Error('Opening changed during export.');
@@ -4990,20 +4990,29 @@ async function run(file){
  if(busy||running){el('msg').textContent='Wait for the current test to finish.';return}
  busy=true;el('make').disabled=el('read').disabled=true;
  try{
- const data=file?await read(file):{format:key,worlds:[]};
+ const step=async(n,label)=>{
+ el('bar').hidden=false;el('bar').value=n;
+ el('make').textContent=file?'Opening ZIP…':'Testing…';
+ el('msg').textContent=label;
+ await new Promise(r=>setTimeout(r,90))
+};
+if(file)await step(0,'Reading saved checkpoint…');
+const data=file?await read(file):{format:key,worlds:[]};
  if(!file)for(const seed of seeds){
- el('msg').textContent='Opening seed '+seed+'…';await new Promise(r=>setTimeout(r,35));data.worlds.push(create(seed))
+ await step(data.worlds.length,'Creating world '+(data.worlds.length+1)+' of 3 · Seed '+seed+'…');data.worlds.push(create(seed))
  }
- el('msg').textContent='Checking records and reopening checkpoint…';
- const {blob,rows}=await pack(data,file?'reopened':'created'),next=URL.createObjectURL(blob);
+ await step(3,'Checking people, firms and agreements…');
+ const {blob,rows}=await pack(data,file?'reopened':'created',step),next=URL.createObjectURL(blob);
  if(url)URL.revokeObjectURL(url);url=next;current=data;
  el('pick').innerHTML=seeds.map((s,i)=>'<option value="'+i+'">Seed '+s+'</option>').join('');
  el('zip').href=url;el('zip').download='convergence-146-1920-01-01.zip';
  el('msg').textContent=(file?'Reopened':'Created')+' 3 worlds · '+rows.length+' checks passed';
- el('results').hidden=false;show()
- }catch(e){el('msg').textContent='Could not open this set. '+e.message+(current?' Previous results retained.':'')}
- finally{busy=false;el('make').disabled=el('read').disabled=false;el('read').value=''}
+ el('bar').value=5;el('results').hidden=false;show()
+ }catch(e){el('bar').hidden=true;el('msg').textContent='Could not open this set. '+e.message+(current?' Previous results retained.':'')}
+ finally{el('make').textContent='Create & test 3 seeds';busy=false;el('make').disabled=el('read').disabled=false;el('read').value=''}
 }
+el('make').disabled=el('read').disabled=false;
+el('msg').textContent='Ready · Save the ZIP to keep your worlds.';
 el('make').onclick=()=>run();el('read').onchange=e=>{if(e.target.files[0])run(e.target.files[0])};el('pick').onchange=show;
 return {create,checks,seeds,run,read,pack}
 })();
