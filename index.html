@@ -3,9 +3,9 @@
 #people111{overflow-wrap:anywhere}#people111 label{display:block;margin:14px 0}#people111 input,#people111 select,#people111 button{background:#253443;color:#fff;padding:10px;border:1px solid #546675;border-radius:9px;font:inherit;max-width:100%;min-height:44px}#people111 label>*{display:block;width:100%;margin-top:6px}#people111 p{line-height:1.45}#record111 b{color:#ebc477}#people111 button{cursor:pointer;margin:3px 0}#people111 summary{font-weight:bold;padding:12px 0}#count111{margin:9px 0}</style></head><body><div class="app"><div class="top"><h1>Life Engine</h1><div class="sub">Block 8 Prototype <b>0.9.156 — Convergence · Households and contracts</b></div><span class="badge">1920 · Weekly trial</span></div>
 <section class="card" id="cw">
 <style>#cw{line-height:1.5}#cw .btn,#cw select{display:inline-block;background:#263644;color:white;border:1px solid #536479;padding:12px;border-radius:10px;margin:4px 2px;font:inherit;cursor:pointer}#cw .gold{background:#edc37c;color:#181818;font-weight:bold}#cw output{display:block;white-space:pre-line;padding:14px 0}#cw [hidden]{display:none}</style>
-<div style="color:#edc37c;letter-spacing:2px;font-size:12px">CONVERGENCE · 0.9.157</div>
+<div style="color:#edc37c;letter-spacing:2px;font-size:12px">CONVERGENCE · 0.9.158</div>
 <h2>January 4–10, 1920</h2>
-<p>Open your 156 ZIP to audit reservations, advertising and household needs over the same week. A 157 ZIP verifies Sunday’s checkpoint.</p>
+<p>Open your 157 ZIP to trace demand, customer choices and replenishment over the same week. A 158 ZIP verifies Sunday’s checkpoint.</p>
 <button class="btn gold" disabled id="make146">Run 3 fresh worlds</button>
 <label class="btn">Open validation ZIP<input disabled hidden type="file" id="read146" accept=".zip,application/zip"></label>
 <progress id="bar146" hidden max="26" value="0" style="width:100%;height:20px;accent-color:#edc37c"></progress><output id="msg146" role="status">Starting Convergence…</output>
@@ -5301,7 +5301,11 @@ function carry(w,prev){
  function buy(g,route,cities){
  const {h,adults}=g;
  const pre=route==='Advance purchase';
- const offers=firms.filter(b=>cities.includes(b.city)&&b.food).sort((a,b)=>a.price-b.price||roll(h.id,a.firm)-roll(h.id,b.firm));
+ const score=b=>{
+ const memory=h.stores[b.firm],p=adults[0]?.p;
+ return b.price*(.65+(p?.traits.thrift||0))+.04*miles155(h.city,b.city)+2*(memory?.delay||0)-3*(memory?.trust??.5)-b.quality*(1+hash(w.seed,h.id,'taste')%4)-(h.favorite===b.firm?1.3:0)+.25*roll(h.id,b.firm)
+ };
+ const offers=firms.filter(b=>cities.includes(b.city)&&b.food).sort((a,b)=>(week?score(a)-score(b):a.price-b.price)||roll(h.id,a.firm)-roll(h.id,b.firm));
  if(!adults.length)log(h,'food',route,'',h.demand-h.remaining,0,'No adult buyer');
  for(const {x} of adults)for(const b of offers){
  const want=h.demand-h.remaining;if(want<=0)return;
@@ -5397,7 +5401,7 @@ function opening151(w,modern=true){
  return {...(modern?{strict:f.traits.discipline}:{}),firm:o.firm,hours:o.hours,rate:o.rate,price:o.price,cash:o.opening,remaining:o.stock,owed:0,food,site:stable('annex')<25?'Nearby warehouse':'On site',rawMax,finishedMax,raw:maker?Math.floor(rawMax*(.25+stable('inputs')/200)):0,equipment:maker?24+stable('line')%52:0,perHour:maker?10+stable('skill')%13:0,till:10+stable('counter')%15}
  })}
 }
-const format157='convergence-capacity-157';const format156='convergence-contracts-156';const format155='convergence-regional-155';
+const format158='convergence-demand-158';const format157='convergence-capacity-157';const format156='convergence-contracts-156';const format155='convergence-regional-155';
 function plus155(d,n){return new Date(Date.parse(d)+86400000*n).toISOString().slice(0,10)}
 // Approximate scenario distances, in miles. They are not a timetable.
 function miles155(x,y){
@@ -5844,13 +5848,16 @@ function market154(w,prev,date,roll,F,P,groups,orders,sales,by,oldF,workers){
  tasks+=300*b.adSold;
  const duties={setup:b.present?600*b.present:0,stocking:30*(b.inputs+b.received),maintenance:b.produced?900:0,assistance:60*(b.transactions||0),books:120*(b.bulkUnits>0)+60*(b.interest>0)};
  const allocation=team.map(a=>({person:a.person,firm:b.firm,role:a.role,seconds:a.worked*3600,checkout:a.used||0,operations:0,admin:0,idle:0,overtime:Math.max(0,a.worked-8)}));
+ const roleQueue={'manual and trades':['maintenance','stocking'],'commerce and services':['assistance','stocking'],'clerical and administration':['books'],'technical and professional':['maintenance','books'],agriculture:['stocking','setup']};
+ for(const r of allocation){r.specialty=0;r.duty=(roleQueue[r.role]||[]).join(' / ');
+ for(const k of roleQueue[r.role]||[]){const n=Math.min(r.seconds-r.checkout-r.specialty,duties[k]);duties[k]-=n;r[k]=n;r.specialty+=n}}
  let admin=Math.ceil(300*team.length+90*(b.transactions+b.units/5)+120*(b.inputs>0)+180*(b.companySpend>0));
  for(const r of allocation){
- const available=r.seconds-r.checkout;
+ const available=r.seconds-r.checkout-r.specialty;
  r.operations=Math.min(available,tasks);tasks-=r.operations;
  r.admin=Math.min(available-r.operations,admin);admin-=r.admin;
- r.idle=r.seconds-r.operations-r.checkout-r.admin;
- for(const k in duties){r[k]=Math.min(r.idle,duties[k]);r.idle-=r[k];duties[k]-=r[k]}
+ r.idle=r.seconds-r.operations-r.checkout-r.admin-r.specialty;
+ for(const k in duties){const n=Math.min(r.idle,duties[k]);r[k]=(r[k]||0)+n;r.idle-=n;duties[k]-=n}
  r.support=r.setup+r.stocking+r.maintenance+r.assistance+r.books;
  r.unclassified=r.idle;work.push(r)
  }
@@ -6030,6 +6037,11 @@ function simulate151(w,prev,modern=true){
  }
  b.wait+=wait;clock.set(x.person,arrival+wait+seconds)
  }}
+ if(week){
+ if(request>qty)seen.cause=result==='Abandoned'?'Wait':!b.hours?'Closed':basket<request?'Stock':'Service';
+ const m=h.stores[b.firm]??={trust:.5,delay:0,visits:0};
+ if(request){m.visits++;m.trust=.65*m.trust+.35*qty/request;m.delay=.65*m.delay+.35*wait/tolerance}
+ }
  tickets.push({intent,firm:b.firm,person:x.person,route,request,qty,arrival,wait,tolerance,base,each,seconds,cashier:qty?chosen.a.person:'',result});
  return {qty,result,request}
  }
@@ -6062,12 +6074,34 @@ function simulate151(w,prev,modern=true){
  if(week&&!b.food){b.rawLoss=0;b.loss=b.industry==='Publishing'?b.stock:0}
  b.raw-=b.rawLoss;b.remaining-=b.loss;
  b.forecast=Math.ceil(b.food?Math.max(b.capacity*(2.2+roll(b.firm,'outlook')), (o.observedSales||0)+.4*(o.unfilled||0)):0);
+ if(week&&b.food){
+ b.judgment=.15+.8*Math.min(1,w.be.businesses.find(f=>f.id===b.firm).traits.adaptability/100);
+ b.baseForecast=b.forecast;
+ b.previousSignal=o.signal??o.observedSales??0;
+ b.forecast=Math.ceil(b.forecast*(1-b.judgment)+b.judgment*Math.max(b.forecast*.65,b.previousSignal));
+ b.quality=(hash(w.seed,b.firm,'quality')%100)/100;
+ b.emergency=0;b.afternoonSpend=0;b.review='Closed';b.afternoonUnits=0;
+ }
  b.goal=Math.min(b.finishedMax,(b.prepare||0)+Math.ceil(b.forecast*(1.1+roll(b.firm,'buffer')*.45)));
  }
  function replenish(period){
  for(const b of firms.slice().sort((a,b)=>roll(a.firm,period)-roll(b.firm,period))){
  if(!b.food||!b.present)continue;
- const target=period==='Morning'?b.goal:Math.min(b.finishedMax,Math.max(0,b.goal-b.observedSales)+Math.ceil(b.unfilled*.45));
+ let target=period==='Morning'?b.goal:Math.min(b.finishedMax,Math.max(0,b.goal-b.observedSales)+Math.ceil(b.unfilled*.45));
+ const review=week&&period==='Afternoon',costBefore=b.cost,stockBefore=b.remaining;
+ if(review){
+ const missed=[...expressions.values()].filter(e=>e.firm===b.firm&&e.requested>e.sold);
+ const out=missed.filter(e=>e.cause==='Stock').reduce((n,e)=>n+e.requested-e.sold,0);
+ b.middayGap=out;b.normalTarget=target;
+ const need=Math.min(b.finishedMax,Math.ceil(out*b.judgment)+b.hold);
+ b.routeRoom=Math.floor(b.handling*(.15+.65*roll(b.city,'rush transport')));
+ b.estimatedGapRevenue=out*b.price;
+ const options=suppliers.filter(s=>s.city===b.city&&s.left&&b.handling&&(s.item==='raw'?b.produced<b.outputLimit:b.industry!=='Agriculture')).map(s=>s.price+(s.item==='raw'?1:0));
+ if(b.raw&&b.outputLimit>b.produced)options.push(1);
+ b.quote=options.length?Math.min(...options):null;
+ b.review=need<=Math.max(target,b.remaining)?'Within plan':!b.routeRoom&&!b.raw?'No transport':!options.length?'No feasible quote':b.quote>=b.price?'Margin':roll(b.firm,'expedite')>b.judgment?'Hold plan':'Expedite';
+ if(b.review==='Expedite'){b.emergency=Math.min(need-Math.max(target,b.remaining),b.routeRoom+Math.min(b.raw,b.outputLimit-b.produced));target=Math.max(target,b.remaining)+b.emergency}
+ }
  const goal=Math.min(b.outputLimit-b.produced,Math.max(0,target-b.remaining));
  if(goal>b.raw)order(b,'raw',goal-b.raw,period);
  const made=Math.min(b.raw,goal,b.finishedMax-b.remaining);
@@ -6076,6 +6110,7 @@ function simulate151(w,prev,modern=true){
  if(modern){
  b.available=b.remaining;
  if(period==='Afternoon'){
+ if(review){b.afternoonSpend=b.cost-costBefore;b.afternoonUnits=b.remaining-stockBefore;b.extraUnits=Math.max(0,b.remaining-Math.max(stockBefore,b.normalTarget));b.extraQuote=b.emergency*(b.quote||0)}
  const idleProduction=Math.max(0,b.workHours*3600-Math.ceil(b.produced*3600/b.perHour||0));
  b.flex=idleProduction+Math.floor(3600*b.handling/65);
  }
@@ -6103,6 +6138,7 @@ function simulate151(w,prev,modern=true){
  const saver=adults[0]?.p.traits.thrift||0;
  h.reserve=Math.min(h.storage-demand,Math.floor(demand*saver*(1+roll(id,'plan'))));
  h.intent=Math.max(0,demand+h.reserve-h.remaining);
+ if(week){const prior=oldH.get(id);h.stores=copy(prior.stores||{});h.favorite=prior.favorite||'';h.candidate=prior.candidate||'';h.streak=prior.streak||0}
  if(modern)h.slot=(groups.length+.5)/ordered.length;groups.push({members,h,adults});households.push(h)
  }
  for(const city of new Set(firms.map(b=>b.city))){
@@ -6115,7 +6151,11 @@ function simulate151(w,prev,modern=true){
  function buy(g,route,cities){
  const {h,adults}=g;
  const pre=route==='Advance purchase';
- const offers=firms.filter(b=>cities.includes(b.city)&&b.food).sort((a,b)=>a.price-b.price||roll(h.id,a.firm)-roll(h.id,b.firm));
+ const score=b=>{
+ const memory=h.stores[b.firm],p=adults[0]?.p;
+ return b.price*(.65+(p?.traits.thrift||0))+.04*miles155(h.city,b.city)+2*(memory?.delay||0)-3*(memory?.trust??.5)-b.quality*(1+hash(w.seed,h.id,'taste')%4)-(h.favorite===b.firm?1.3:0)+.25*roll(h.id,b.firm)
+ };
+ const offers=firms.filter(b=>cities.includes(b.city)&&b.food).sort((a,b)=>(week?score(a)-score(b):a.price-b.price)||roll(h.id,a.firm)-roll(h.id,b.firm));
  if(!adults.length)log(h,'food',route,'',h.demand-h.remaining,0,'No adult buyer');
  for(const {x} of adults)for(const b of offers){
  const want=h.demand+(route==='Reserve'?h.reserve:0)-h.remaining;if(want<=0)return;
@@ -6189,6 +6229,22 @@ function simulate151(w,prev,modern=true){
  const goal=g.h.demand;g.h.demand=0;buy(g,'Reserve',[g.h.city]);g.h.demand=goal
  }
  const demand=[];
+ if(week){
+ const visits=new Map();
+ for(const t of tickets){if(!visits.has(t.intent))visits.set(t.intent,[]);visits.get(t.intent).push(t)}
+ for(const h of households){
+ const count=new Map();h.priorFavorite=h.favorite;
+ for(const kind of ['meals','reserve'])for(const t of visits.get(h.id+'|'+kind)||[])if(t.qty)count.set(t.firm,(count.get(t.firm)||0)+t.qty);
+ h.chosen=[...count].sort((a,b)=>b[1]-a[1])[0]?.[0]||'';
+ h.choice='No purchase';
+ if(h.chosen){
+ if(!h.favorite){h.favorite=h.chosen;h.choice='First purchase'}
+ else if(h.favorite===h.chosen){h.choice='Returned';h.streak=0;h.candidate=''}
+ else{
+ h.streak=h.candidate===h.chosen?h.streak+1:1;h.candidate=h.chosen;h.choice='Alternative';
+ if(h.streak>=2+hash(w.seed,h.id,'loyalty')%3){h.choice='Switched';h.favorite=h.chosen;h.candidate='';h.streak=0}
+ }}
+ }}
  if(modern){
  for(const h of households){
  const need=Math.max(0,h.demand-h.pantry+h.spoiled);
@@ -6200,6 +6256,14 @@ function simulate151(w,prev,modern=true){
  const entries=[...expressions.values()].filter(e=>e.firm===b.firm);
  b.distinctRequests=entries.length;b.uniqueMisses=entries.filter(e=>e.requested>e.sold).length;
  b.unfilled=entries.reduce((n,e)=>n+e.requested-e.sold,0);
+ if(week&&b.food){
+ b.retailSold=b.observedSales;
+ for(const k of ['Stock','Wait','Service','Closed'])b['gap'+k]=entries.filter(e=>e.cause===k).reduce((n,e)=>n+e.requested-e.sold,0);
+ b.expressed=b.retailSold+b.unfilled;
+ const observation=b.retailSold+b.judgment*(b.gapStock+.8*b.gapWait+.65*b.gapService);
+ b.signal=Math.round(.4*b.previousSignal+.6*observation);
+ b.salesAtRisk=b.price*b.unfilled;
+ }
  b.available=b.remaining;
  }}
  for(const b of firms)b.expansionReview=b.food&&b.hours>0&&(modern?b.uniqueMisses:b.missed)>=3&&b.unfilled>b.capacity&&roll(b.firm,'invest')<.6;
@@ -6271,7 +6335,7 @@ async function read(blob,internal=false){
  if((~crc>>>0)!==v.getUint32(14,true))throw Error('Checkpoint checksum failed.');
  const data=JSON.parse(new TextDecoder().decode(bytes));
  if(internal)return data;
- if([format151,format152,format153,format154,format155,format156,format157].includes(data.format)){
+ if([format151,format152,format153,format154,format155,format156,format157,format158].includes(data.format)){
  if(data.worlds.length!==3||data.worlds.some((w,i)=>w.seed!==seeds[i]||[...checks(w),...verify151(w,data.format!==format151)].some(x=>x.result!=='PASS')))throw Error('151 verification failed');
  return data
  } if(![key,format148,format149,format150].includes(data.format)||data.worlds.length!==3||data.worlds.some((w,i)=>w.seed!==seeds[i]||(data.format===format148?JSON.stringify(w.close)!==JSON.stringify(advance(w,false)):[format149,format150].includes(data.format)?(data.format===format150&&verifyDays(w).some(r=>r.result!=="PASS")||!w.close||dailyChecks(w).some(r=>r.result!=="PASS")):!!w.close)||checks(w).some(r=>r.result!=='PASS')))throw Error('Incompatible opening records.');
@@ -6325,6 +6389,32 @@ async function pack(data,origin,step=async()=>{}){
  test('joint','Business collections and advances',F.every((b,i)=>b.contractCash===sum(d.payments.filter(t=>t.seller===b.firm),'cents')&&b.contractCost===sum(d.payments.filter(t=>t.buyer===b.firm),'cents')&&b.contractCash===b.companySales-sum(d.trades.filter(t=>!t.contract&&t.channel==='companySales'&&t.firm===b.firm),'cents')+(prev.firms[i].ar||0)-b.ar+b.advanceHeld-(prev.firms[i].advanceHeld||0)));
  test('business','Paid labor time',d.work.every(r=>r.seconds===r.admin+r.operations+r.checkout+r.idle+r.support&&r.idle>=0)&&sum(d.work,'seconds')===sum(A,'worked')*3600);
  test('life','Shared purchasing and credit',sum(P,'shared')===0&&d.intentions.every(r=>r.paid+r.fee<=r.cap+r.offer+r.credit)&&sum(P,'consumerDraw')===sum(d.personal,'draw'));
+ const path=new Map();
+ for(const t of d.tickets){if(!path.has(t.intent))path.set(t.intent,[]);path.get(t.intent).push(t)}
+ let recovered=0,retail=0;
+ const intents=new Map(d.demand.map(a=>[a.intent,a]));
+ for(const h of H){
+ push('store-choices',{home:h.id,prior:h.priorFavorite,chosen:h.chosen,choice:h.choice,favorite:h.favorite,streak:h.streak});
+ for(const kind of ['meals','reserve']){
+ const intent=h.id+'|'+kind,visits=path.get(intent)||[];
+ if(!visits.length)continue;
+ let gap=0,source='',captured=0;
+ for(const t of visits){
+ if(t.qty&&gap){const n=Math.min(t.qty,gap);if(source!==t.firm){captured+=n;push('alternatives',{intent,source,seller:t.firm,units:n})}gap-=n}
+ if(t.request>t.qty){source=t.firm;gap=t.request-t.qty}
+ }
+ const bought=sum(visits,'qty');retail+=bought;recovered+=captured;
+ push('food-paths',{intent,attempts:visits.length,goal:intents.get(intent).goal,requested:Math.max(...visits.map(t=>t.request)),bought,captured,unmetMeals:kind==='meals'?h.unmet:0,trace:visits.map(t=>t.firm+' '+t.result+' '+t.qty).join(' / ')})
+ }}
+ test('business','Emergency replenishment bounds',F.filter(b=>b.food&&b.present).every(b=>b.extraUnits>=0&&b.extraUnits<=b.emergency&&b.afternoonSpend>=0));
+ test('joint','Unique purchases and alternative sales',retail===sum(H,'bought')&&recovered<=retail&&new Set(d.demand.map(q=>q.intent)).size===d.demand.length);
+ test('business','Store demand components',F.filter(b=>b.food).every(b=>Number.isFinite(b.signal)&&b.gapStock+b.gapWait+b.gapService+b.gapClosed===b.unfilled));
+ test('life','Store memory',H.every(h=>!h.favorite||h.stores[h.favorite]?.visits>0));
+ for(const b of F.filter(b=>b.food)){
+ const row={firm:b.firm,city:b.city,previousProfit:prev.firms.find(o=>o.firm===b.firm).profit};
+ for(const k of 'judgment previousSignal baseForecast forecast goal middayGap review quote estimatedGapRevenue routeRoom normalTarget emergency extraQuote extraUnits afternoonSpend afternoonUnits produced outputLimit expressed retailSold gapStock gapWait gapService gapClosed salesAtRisk signal profit'.split(' '))row[k]=b[k];
+ push('forecast-review',row)
+ }
  test('business','Independent advertising inventory',F.every(b=>b.adSold<=b.adLimit&&b.adIncome===sum(d.events.filter(e=>e.seller===b.firm&&e.item==='Advertising run'),'earned')&&(!b.adSold||b.produced>0&&b.adSold+b.editorial<=b.layout)));
  test('joint','Order balances',d.deals.every(c=>c.filled>=0&&c.filled<=c.ordered&&c.filled===((prev.deals||[]).find(v=>v.id===c.id)?.filled||0)+sum(d.events.filter(e=>e.id===c.id),'delivered')));
  for(const h of H){
@@ -6397,7 +6487,7 @@ async function pack(data,origin,step=async()=>{}){
  (tables.baskets??=[]).push(...categories.values());
  const quotes=tables.intentions.filter(r=>r.seed===w.seed);
  const splitCount=quotes.filter(x=>x.shared>0).length;
- const activity={ads:sum(tables.firms.filter(x=>x.seed===w.seed),'adSold'),splitCount,revised:quotes.filter(x=>x.reconsidered).length,discounts:quotes.filter(x=>x.discount>0).length,paid:sum(week,'local'),bulk:sum(week,'bulk'),active:prev.deals.filter(c=>c.status==='Active').length};
+ const activity={switches:tables['store-choices'].filter(r=>r.seed===w.seed&&r.choice==='Switched').length,recovered:sum((tables.alternatives||[]).filter(r=>r.seed===w.seed),'units'),ads:sum(tables.firms.filter(x=>x.seed===w.seed),'adSold'),splitCount,revised:quotes.filter(x=>x.reconsidered).length,discounts:quotes.filter(x=>x.discount>0).length,paid:sum(week,'local'),bulk:sum(week,'bulk'),active:prev.deals.filter(c=>c.status==='Active').length};
  if(origin==='reopened'&&JSON.stringify(w.activity)!==JSON.stringify(activity))throw Error('Activity totals differ');
  w.activity=activity;
  if(initial+sum(week,'earned')!==sum(week,'paid')+sum(prev.firms,'owed'))throw Error('Week does not reconcile');
@@ -6410,7 +6500,7 @@ async function pack(data,origin,step=async()=>{}){
  await step(25,'Preparing consolidated reports…');
  for(const group of ['life','business','joint','continuity'])tables[group+'-checks']=rows.filter(x=>x.group===group);
  for(const [name,entries] of Object.entries(tables))await z.add(name+'.csv',{fields:[...new Set(entries.flatMap(Object.keys))],rows:entries});
- await z.add('README.txt','Convergence 157 | Baskets summarizes household-sales only. Household cash outflows exclude internal sharing from spending totals. Lumber represents generic durable inventory, not a dedicated sawmill. Seller score combines deadline, price relative to ask, advances and seeded discretion. Food counters run first with seller holds for existing orders. New same-day events compete for remaining stock. Nonfood sellers protect a retail share. Ads use layout slots and typesetting time in an issued edition. Each run uses space units, independent of copies sold. order-audit counts unique orders. Event gaps may repeat. Terminal gaps are expired or cancelled face values, never recognized earnings. Household net liquid position deducts tracked loans and arrears, excludes property. Labor duties are estimates and residual seconds are unclassified. Lumber is a standardized durable bundle, meals use portions. Outside event and police orders settle at handoff. Modeled firms use deposits, progress and two-day invoice terms. Goods delivered to firms are expensed on use. Deposits can be refundable and principal is excluded from revenue. Work seconds are model estimates. Load and backlog inform staffing. Household emergency credit is provisional and linked to a funded purchase. Regional trial. Approximate routes and estimated costs. Outside wages use the linked rate range for five workdays, paid Saturday. Housing tenure and opening mortgages are reconstructed scenario assumptions separate from legacy personal debt. Weekly rent and utilities leave the model. Payments to banks split principal and interest. Short-term business credit is conditional. Goods transfer at dispatch and travel in transit until due. Household routes are modeled, business orders settle same day. Local means household sales regardless of distance. Coverage lists all industries. The gap screen uses five nonfood industries. Local subscriptions run for seven days and are billed per filled issue. Credit is a conditional seven-day working-capital loan. The credit report is absent when no loan request occurs. Entry flags require at least five households and three days without a provider. No automatic openings. Jan 4–10 1920. All three seeds. Opening state through Jan 3 retained. end is Sunday Jan 11 before activity. Active agreements override the original roster. Reopening replays the week from the preserved Jan 4 checkpoint. Monetary amounts are cents. Weekly gross payroll covers linked jobs only. Final checks settle at separation, unpaid balances remain claims. Warnings, dismissal thresholds and quit rates are provisional. Weekend scheduling uses the prior Saturday rule on Sunday too. Repeated pressure may extend hours or add staffing. Needs are serving deficits, not clinical diagnoses. Recovery means the deficit returned to zero. Daily operating records are summarized. The original opening and most recent checkpoint remain in JSON.');
+ await z.add('README.txt','Convergence 158 | Food demand is counted once per household, city, day and purpose. Store opportunities overlap across sellers. Recovered units are bought from a different store after a shortfall. Sales at risk are upper bounds in cents. Emergency route room is an estimated inbound limit. Extra quote is a marginal estimate. Afternoon spend covers all restocking. A store gap uses the latest observed cause. Sales at closed outlets are excluded from local demand memory. Scores, memory decay and task times are provisional. | Baskets summarizes household-sales only. Household cash outflows exclude internal sharing from spending totals. Lumber represents generic durable inventory, not a dedicated sawmill. Seller score combines deadline, price relative to ask, advances and seeded discretion. Food counters run first with seller holds for existing orders. New same-day events compete for remaining stock. Nonfood sellers protect a retail share. Ads use layout slots and typesetting time in an issued edition. Each run uses space units, independent of copies sold. order-audit counts unique orders. Event gaps may repeat. Terminal gaps are expired or cancelled face values, never recognized earnings. Household net liquid position deducts tracked loans and arrears, excludes property. Labor duties are estimates and residual seconds are unclassified. Lumber is a standardized durable bundle, meals use portions. Outside event and police orders settle at handoff. Modeled firms use deposits, progress and two-day invoice terms. Goods delivered to firms are expensed on use. Deposits can be refundable and principal is excluded from revenue. Work seconds are model estimates. Load and backlog inform staffing. Household emergency credit is provisional and linked to a funded purchase. Regional trial. Approximate routes and estimated costs. Outside wages use the linked rate range for five workdays, paid Saturday. Housing tenure and opening mortgages are reconstructed scenario assumptions separate from legacy personal debt. Weekly rent and utilities leave the model. Payments to banks split principal and interest. Short-term business credit is conditional. Goods transfer at dispatch and travel in transit until due. Household routes are modeled, business orders settle same day. Local means household sales regardless of distance. Coverage lists all industries. The gap screen uses five nonfood industries. Local subscriptions run for seven days and are billed per filled issue. Credit is a conditional seven-day working-capital loan. The credit report is absent when no loan request occurs. Entry flags require at least five households and three days without a provider. No automatic openings. Jan 4–10 1920. All three seeds. Opening state through Jan 3 retained. end is Sunday Jan 11 before activity. Active agreements override the original roster. Reopening replays the week from the preserved Jan 4 checkpoint. Monetary amounts are cents. Weekly gross payroll covers linked jobs only. Final checks settle at separation, unpaid balances remain claims. Warnings, dismissal thresholds and quit rates are provisional. Weekend scheduling uses the prior Saturday rule on Sunday too. Repeated pressure may extend hours or add staffing. Needs are serving deficits, not clinical diagnoses. Recovery means the deficit returned to zero. Daily operating records are summarized. The original opening and most recent checkpoint remain in JSON.');
  return {blob:z.finish(),rows}
 }
 let current,url,busy=false;
@@ -6426,7 +6516,7 @@ function show(){
  el('firm').value=String(Math.max(0,d.firms.findIndex(b=>b.food&&b.city==='Omaha'&&b.hours)));inspect151();
  const t=w.week;
  const stats=w.activity;
- el('buyers').textContent='Household receipts $'+(stats.paid/100).toFixed(2)+'\n'+stats.revised+' purchases above initial budget · '+stats.discounts+' negotiated discounts · '+stats.splitCount+' shared purchases\n'+stats.active+' active agreements · $'+(t.at(-1).deposits/100).toFixed(2)+' in unused deposits\n'+stats.ads+' ad space units placed this week';
+ el('buyers').textContent='Household receipts $'+(stats.paid/100).toFixed(2)+'\n'+stats.revised+' purchases above initial budget · '+stats.discounts+' negotiated discounts · '+stats.splitCount+' shared purchases\n'+stats.active+' active agreements · $'+(t.at(-1).deposits/100).toFixed(2)+' in unused deposits\n'+stats.ads+' ad space units placed this week\n'+stats.switches+' food supplier changes · '+stats.recovered+' portions bought from alternatives';
 
  const dollars=n=>(n<0?'−$':'$')+(Math.abs(n)/100).toFixed(2);
  el('industry').textContent=[...new Set(w.summary.map(b=>b.industry))].map(k=>{const g=w.summary.filter(b=>b.industry===k);return k+' · '+g.filter(b=>b.profit>0).length+'/'+g.length+' profitable · '+dollars(sum(g,'profit'))}).join('\n');
@@ -6449,15 +6539,15 @@ const data=file?await read(file):{format:key,worlds:[]};
  if(!file)for(const seed of seeds){
  await step(data.worlds.length,'Creating world '+(data.worlds.length+1)+' of 3 · Seed '+seed+'…');data.worlds.push(create(seed))
  }
- const replay=data.format===format157;
- if(!replay&&![format152,format153,format154,format155,format156].includes(data.format))for(const [i,w] of data.worlds.entries()){
+ const replay=data.format===format158;
+ if(!replay&&![format152,format153,format154,format155,format156,format157].includes(data.format))for(const [i,w] of data.worlds.entries()){
  await step(i,'Preparing opening '+(i+1)+' of 3…');w.close=simulate151(w,opening151(w));w.friday=simulate151(w,w.close);w.saturday=simulate151(w,w.friday)
  }
- data.format=format157;
+ data.format=format158;
  const {blob,rows}=await pack(data,replay?'reopened':file?'advanced':'created',step),next=URL.createObjectURL(blob);
  if(url)URL.revokeObjectURL(url);url=next;current=data;
  el('pick').innerHTML=seeds.map((s,i)=>'<option value="'+i+'">Seed '+s+'</option>').join('');
- el('zip').href=url;el('zip').download='convergence-157-1920-01-11.zip';
+ el('zip').href=url;el('zip').download='convergence-158-1920-01-11.zip';
  el('msg').textContent=(replay?'Reopened':'Advanced')+' 3 worlds · '+rows.length+' checks passed';
  el('bar').value=26;el('results').hidden=false;show()
  }catch(e){el('bar').hidden=true;el('msg').textContent='Could not open this set. '+e.message+(current?' Previous results retained.':'')}
