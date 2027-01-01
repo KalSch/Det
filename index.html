@@ -1,11 +1,11 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Convergence 0.9.172 · Municipal Engine</title><style>
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Convergence 0.9.173 · Daily needs and recovery</title><style>
 :root{--bg:#11151a;--card:#1b222a;--line:#34404c;--text:#edf2f7;--muted:#9fb0c0;--accent:#d2a85a;--good:#79c58b;--bad:#e08080;--warn:#e3b866}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px system-ui,-apple-system,sans-serif}.app{max-width:1120px;margin:auto;padding:16px}.top{position:sticky;top:0;background:#11151aee;backdrop-filter:blur(10px);padding:10px 0;z-index:3}h1{font-size:23px;margin:0}h2{font-size:18px;margin:0 0 10px}.sub,.muted{color:var(--muted)}.badge{display:inline-block;border:1px solid var(--accent);color:var(--accent);padding:3px 8px;border-radius:999px;font-size:12px;margin-top:6px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}.stats{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}.stat{background:#141a20;border:1px solid var(--line);border-radius:10px;padding:10px}.stat small{display:block;color:var(--muted);font-size:11px}.stat b{font-size:18px}.buttons{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid #647382;background:#26313b;color:white;border-radius:10px;padding:11px 14px;font-weight:700}.btn.primary{background:#8b672d;border-color:#b88b42}.btn:disabled{opacity:.45}.bar{height:9px;background:#0c1014;border-radius:99px;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;background:var(--accent);width:0}.row{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #2d3741;padding:8px 0}.row:first-child{border-top:0}.row>span{flex:1;min-width:0}.row>b{margin-left:12px;white-space:nowrap}.pass{color:var(--good)}.bad{color:var(--bad)}.warn{color:var(--warn)}.tier{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.tier div{border:1px solid var(--line);border-radius:10px;padding:10px}table{width:100%;border-collapse:collapse}table th,table td{padding:8px;border-bottom:1px solid #2d3741;text-align:right;white-space:nowrap}table th:first-child,table td:first-child{text-align:left}.question{font-size:18px;font-weight:700;line-height:1.35}.log{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;max-height:300px;overflow:auto;background:#0c1014;border-radius:10px;padding:10px}.scroll{overflow:auto}.callout{border-left:3px solid var(--accent);padding-left:10px}.miniGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}@media(max-width:720px){.stats,.miniGrid{grid-template-columns:repeat(2,1fr)}.tier{grid-template-columns:repeat(2,1fr)}.row{display:block}}
 #people111{overflow-wrap:anywhere}#people111 label{display:block;margin:14px 0}#people111 input,#people111 select,#people111 button{background:#253443;color:#fff;padding:10px;border:1px solid #546675;border-radius:9px;font:inherit;max-width:100%;min-height:44px}#people111 label>*{display:block;width:100%;margin-top:6px}#people111 p{line-height:1.45}#record111 b{color:#ebc477}#people111 button{cursor:pointer;margin:3px 0}#people111 summary{font-weight:bold;padding:12px 0}#count111{margin:9px 0}</style></head><body><div class="app"><div class="top"><h1>Life Engine</h1><div class="sub">Block 8 Prototype <b>0.9.156 — Convergence · Households and contracts</b></div><span class="badge">1920 · Weekly trial</span></div>
 <section class="card" id="cw">
 <style>#cw{line-height:1.5}#cw .btn,#cw select{display:inline-block;background:#263644;color:white;border:1px solid #536479;padding:12px;border-radius:10px;margin:4px 2px;font:inherit;cursor:pointer}#cw .gold{background:#edc37c;color:#181818;font-weight:bold}#cw output{display:block;white-space:pre-line;padding:14px 0}#cw [hidden]{display:none}</style>
-<div style="color:#edc37c;letter-spacing:2px;font-size:12px">CONVERGENCE · 0.9.172</div>
-<h2 id="period146">Maintenance study · 1920</h2>
-<p>Open either v171 ZIP to advance seven days. Reopen v172 to verify. Shadow study only. Food and water stop separately at 100%. Save each branch separately.</p><div id="food171" class="card" style="white-space:pre-line">Food audit · Waiting for a checkpoint</div><p></p><style>
+<div style="color:#edc37c;letter-spacing:2px;font-size:12px">CONVERGENCE · 0.9.173</div>
+<h2 id="period146">Daily needs and recovery · 1920</h2>
+<p>Open a v172 ZIP to advance seven days. Reopen v173 to verify. Consumption is live. Health and mortality are projections. Food and water stop separately at 100%. Save each branch separately.</p><div id="food171" class="card" style="white-space:pre-line">Food audit · Waiting for a checkpoint</div><p></p><style>
 #cw .utility{padding:14px;margin:14px 0;background:#121c25;border:1px solid #394b5c;border-radius:12px}
 #cw .utility summary{color:#f0ca83;cursor:pointer;font-weight:650}
 #cw .utility label{display:block;color:#acbdcb;font-size:14px}
@@ -4952,7 +4952,7 @@ const MunicipalEngine=(()=>{
  if(maintained)plant.condition=Math.min(100,plant.condition+1);
  const factor=plant.condition/100*(provider&&!provider.operator?.8:1);
  const proposed=plan(pop,Math.max(0,(plant.planned.projected-.00001)/plant.planned.pop-1));
- const drinking=21*pop,cooking=48*pop,hygiene=48*5*pop,cleaning=48*3*pop,sanitation=48*5*pop;
+ const drinking=weather.goalTicks===undefined?21*pop:weather.goalTicks/8,cooking=48*pop,hygiene=48*5*pop,cleaning=48*3*pop,sanitation=48*5*pop;
  const sectors={commercial:0,industrial:0,agriculture:0};
  let shopW=0,shopWh=0;
  for(const b of local){
@@ -4976,7 +4976,7 @@ const MunicipalEngine=(()=>{
  const pipes=Math.floor(48*(plant.pipeGpd+level*pop)*factor*(weather.disruption?.35:weather.freeze?.88:1));
  const supply=Math.min(treatment,pipes);
  const wellLimit=Math.floor(48*(plant.wellGpd+level*pop)*factor*(weather.freeze?.85:1));
- const pumpDemand=Math.max(0,drinking*2-reservoir.left);
+ const pumpDemand=Math.ceil(Math.max(0,drinking*2-reservoir.left));
  const pump=Math.min(ground.left,wellLimit,Math.max(Math.floor(drinking*.4),pumpDemand));
  const ports=[['Tap',5*pop],['Public pump',Math.ceil(pop*1.5)+level*10],['Community well',Math.ceil(pop*.6)],['Workplace',Math.ceil(pop*.15)],['Vendor',Math.ceil(pop*.18)]];
  let room=supply,well=pump;
@@ -5260,7 +5260,7 @@ function advance(w,trial=true){
  }
  h.unmet=h.demand-h.consumed;
  if(h.unmet)log(h,'food','End of day','',h.unmet,0,'Options exhausted');
- if(h.water<h.demand)log(h,'water','End of day','',h.demand-h.water,0,'Options exhausted')
+ if(h.water<(h.waterDemand??h.demand))log(h,'water','End of day','',(h.waterDemand??h.demand)-h.water,0,'Options exhausted')
  }
  const previous=advance(w,false);
  const comparison=[previous,{people,firms,sales}].map((v,i)=>({version:i?'149':'148',noMeals:v.people.filter(x=>!x.meals).length,noWater:v.people.filter(x=>!x.water).length,meals:sum(v.people,'meals'),sales:sum(v.sales,'cents'),closed:v.firms.filter(b=>!b.hours).length}));
@@ -5474,7 +5474,7 @@ function carry(w,prev){
  }
  h.unmet=h.demand-h.consumed;
  if(h.unmet)log(h,'food','End of day','',h.unmet,0,'Options exhausted');
- if(h.water<h.demand)log(h,'water','End of day','',h.demand-h.water,0,'Options exhausted')
+ if(h.water<(h.waterDemand??h.demand))log(h,'water','End of day','',(h.waterDemand??h.demand)-h.water,0,'Options exhausted')
  }
  return {date:sat?'1920-01-04':'1920-01-03',processed:date,world:w.id,people,firms,workers,sales,applications,households,resources,attempts,reviews,hires}
 }
@@ -5536,7 +5536,69 @@ function trials172(){
  return rows
 }
 
-const format172='convergence-maintenance-172';const format171='convergence-food-171';const format170='convergence-municipal-170';const format169='convergence-public-169';const format168='convergence-ownership-168';const format167='convergence-circulation-167';const format166='convergence-terms-166';const format165='convergence-reserves-165';const format164='convergence-review-164';const format163='convergence-hours-163';const format162='convergence-accounts-162';const format161='convergence-work-161';const format160='convergence-shifts-160';const format159='convergence-hours-159';const format158='convergence-demand-158';const format157='convergence-capacity-157';const format156='convergence-contracts-156';const format155='convergence-regional-155';
+function air173(date,city,roll){
+ return Math.round(13-15*Math.cos((+date.slice(5,7)-1)*Math.PI/6)+16*(roll(city,'air173')-.5))
+}
+function plan173(homes,workers,date,seed,roll,debts){
+ const hours=new Map(),cityTicks=new Map(),temps=new Map();
+ for(const a of workers)if(a.worked)hours.set(a.person,(hours.get(a.person)||0)+a.worked);
+ for(const family of homes.values())for(const {p,x} of family){
+ const age=+date.slice(0,4)-Number(p.born.slice(0,4))-(date.slice(5)<p.born.slice(5)?1:0);
+ const size=age<6?.5:age<13?.7:age<18?.9:age>=65?.9:1;
+ const worked=(hours.get(x.person)||0)+(x.externalHours||0);
+ const temp=air173(date,x.city,roll);
+ temps.set(x.city,temp);
+ const k=Math.round(2100*size*(worked>8?1.2:1)),t=Math.round(168*(age<13?size:1)*(worked>8?1.25:1)*(1+Math.max(0,temp-25)*.015));
+ const prior=debts[x.person]||{f:0,w:0};
+ const seek=(v,cap,key)=>Math.min(v,Math.floor(cap*(roll(x.person,key)<.8?1:.5)));
+ x.plan173={age,worked,k,t,temp,food:k+seek(prior.f,k/3,'snack'),water:t+seek(prior.w,t/2,'sip')};
+ cityTicks.set(x.city,(cityTicks.get(x.city)||0)+x.plan173.water);
+ }
+ return {temps,cityTicks}
+}
+function consume173(g,oldP,roll,seed,debts){
+ const {h,members}=g;
+ function split(field,stock,unit,output){
+ const order=members.map(({p,x})=>({x,child:!adult(p),due:x.plan173[field],prior:debts[x.person]?.[field==='food'?'f':'w']||0}));
+ order.sort((a,b)=>Number(b.child)-Number(a.child)||b.prior-a.prior||roll(a.x.person,field)-roll(b.x.person,field));
+ for(const q of order)q.x[output]=0;
+ // Offer one share to each member before going back for more.
+ while(stock>0){
+ let given=0;
+ for(const q of order){
+ const amount=Math.min(stock,unit,q.due);
+ q.x[output]+=amount;q.due-=amount;stock-=amount;given+=amount;
+ }
+ if(!given)break
+ }
+ return stock
+ }
+ h.foodPart=split('food',h.foodStart+h.consumed*700,350,'kcal');
+ h.waterPart=split('water',h.waterStart+h.water*56,28,'ticks');
+ h.drankTicks=h.waterStart+h.water*56-h.waterPart;
+ for(const {x} of members){
+ const o=oldP.get(x.person),u=x.plan173;
+ function events(n,size,key){
+ const out=[];
+ while(n>0){
+ const take=Math.min(n,Math.max(1,Math.round(size*(.45+roll(x.person,key+out.length)*1.1))));
+ n-=take;out.push(take)
+ }
+ return out
+ }
+ const habit=hash(seed,x.person,'habit')%100;
+ const portions=habit<6?1:habit<25?2:habit<80?3:4+habit%3;
+ x.eating=events(x.kcal,u.k/(portions-.35),'eat');
+ x.sips=events(x.ticks,30,'sipSize');
+ x.meals=x.eating.length;x.water=x.sips.length;
+ x.drinkOz=+(x.ticks/3).toFixed(4);x.drinkGal=+(x.ticks/384).toFixed(5);
+ const prior=debts[x.person]||{f:0,w:0};
+ x.hunger=(prior.f+u.k-x.kcal)/700;x.thirst=(prior.w+u.t-x.ticks)/56;
+ x.shortDays=x.kcal<u.k?(o.shortDays||0)+1:0
+ }
+}
+
+const format173='convergence-intake-173';const format172='convergence-maintenance-172';const format171='convergence-food-171';const format170='convergence-municipal-170';const format169='convergence-public-169';const format168='convergence-ownership-168';const format167='convergence-circulation-167';const format166='convergence-terms-166';const format165='convergence-reserves-165';const format164='convergence-review-164';const format163='convergence-hours-163';const format162='convergence-accounts-162';const format161='convergence-work-161';const format160='convergence-shifts-160';const format159='convergence-hours-159';const format158='convergence-demand-158';const format157='convergence-capacity-157';const format156='convergence-contracts-156';const format155='convergence-regional-155';
 function plus155(d,n){return new Date(Date.parse(d)+86400000*n).toISOString().slice(0,10)}
 // Approximate scenario distances, in miles. They are not a timetable.
 function miles155(x,y){
@@ -6078,7 +6140,7 @@ function market154(w,prev,date,roll,F,P,groups,orders,sales,by,oldF,workers){
  const taxable=x.paid+x.outsidePay+x.rentalIncome+x.distributions;
  x.tax=Math.min(x.cash,Math.floor(taxable*.02));x.cash-=x.tax;council.tax+=x.tax
  }
- const shortage=sum(prev.households.filter(h=>h.city===city).map(h=>({n:Math.max(0,h.demand-(h.water??h.demand))})),'n');
+ const shortage=sum(prev.households.filter(h=>h.city===city).map(h=>({n:Math.max(0,(h.waterDemand??h.demand)-(h.water??h.demand))})),'n');
  const recent=[...(old?.shortHistory||[]),shortage].slice(-14);
  const lastPlant=prev.environment?.find(e=>e.city===city);
  const stressPlan=lastPlant?.report;
@@ -6120,7 +6182,7 @@ function market154(w,prev,date,roll,F,P,groups,orders,sales,by,oldF,workers){
  const cost=n*price;
  seller.cash+=cost;buyer.cash-=cost;seller.lateNet+=cost;buyer.lateNet-=cost;
  donor.h.remaining-=n;donor.h.given+=n;donor.h.peerOut+=n;h.received+=n;h.peerIn+=n;h.peerCost+=cost;h.consumed+=n;h.unmet-=n;
- for(let i=0;i<n;i++){
+ if(h.waterDemand===undefined)for(let i=0;i<n;i++){
  const x=g.members.filter(t=>t.x.meals<3).sort((a,b)=>Number(adult(a.p))-Number(adult(b.p))||a.x.meals-b.x.meals||b.x.hunger-a.x.hunger)[0].x;
  x.meals++;x.hunger=Math.max(0,priorP.get(x.person).hunger+3-x.meals-(x.meals===3?1:0));if(x.meals===3)x.shortDays=0
  }
@@ -6180,7 +6242,7 @@ function market154(w,prev,date,roll,F,P,groups,orders,sales,by,oldF,workers){
 
 }
 
-function simulate151(w,prev,modern=true){
+function simulate151(w,prev,modern=true,live=null){
  const date=prev.date,week=date>='1920-01-04',sun=new Date(date).getUTCDay()===0,sat=new Date(date).getUTCDay()===6,roll=(id,k)=>hash(w.seed,date,id,k)%10000/10000;
  const oldP=new Map(prev.people.map(p=>[p.person,p])),oldF=new Map(prev.firms.map(b=>[b.firm,b])),oldH=new Map(prev.households.map(h=>[h.id,h]));
  const workers=[],sales=[],applications=[],homes=new Map(),by=new Map(),reviews=[],hires=copy(prev.hires||[]);
@@ -6722,7 +6784,7 @@ function simulate151(w,prev,modern=true){
  const family=homes.get(JSON.stringify([p.home,p.location]))||[];
  const members=family.map(q=>oldP.get(q.p.person)),children=family.filter(q=>!adult(q.p)).length;
  const funds=sum(members,'cash')+sum(members,'savings');
- const shortage=members.some(q=>q.meals===0||q.water===0),low=members.some(q=>q.meals<3);
+ const shortage=members.some(q=>q.meals===0||q.water===0),low=members.some(q=>q.plan173?q.kcal<q.plan173.k:q.meals<3);
  const debt=(prev.foodNotes||[]).some(n=>n.balance&&members.some(q=>q.person===n.debtor))||members.some(q=>q.personalLoan?.balance);
  const scarce=funds<Math.max(1,members.length)*3*Math.min(25,...firms.filter(b=>b.food&&b.city===p.location).map(b=>b.price));
  const urgency=week?Math.min(1,(scarce?.32:0)+(shortage?.39:low?.17:0)+(debt?.09:0)+(scarce||low?Math.min(.2,children*.07):0)):0;
@@ -6831,7 +6893,7 @@ function simulate151(w,prev,modern=true){
  creditEvents.push({person:x.person,kind,creditor,amount,outcome:kind==='Advance'?'Early pay':'Draw'})
  }
  const attempts=[],resources=[],households=[],groups=[];
- const environment=[],waterLedger=[],municipal=week||w.strand==='Genesis';
+ const climate=live&&plan173(homes,workers,date,w.seed,roll,live);const environment=[],waterLedger=[],municipal=week||w.strand==='Genesis';
  if(municipal)for(const city of new Set(firms.map(b=>b.city))){
  const last=prev.environment?.find(r=>r.city===city),pop=people.filter(x=>x.city===city).length;
  const rain=roll(city,'rain'),dry=rain<.34?(last?.dry||0)+1:0;
@@ -6841,20 +6903,24 @@ function simulate151(w,prev,modern=true){
  const deficit=Math.max(0,history.length-history.reduce((n,k)=>n+k,0));
  const stress=Math.max(0,Math.min(100,(last?.stress||0)+(precipitation===2?-12:precipitation===1?-3:Math.min(8,deficit))));
  const weather={city,dry,freeze,disruption,rain:rain>.7,precipitation,history,stress,drought:stress>=60};
- const provider=prev.facilities?.find(f=>f.city===city);
+ if(live){weather.airC=climate.temps.get(city);weather.goalTicks=climate.cityTicks.get(city)||0}const provider=prev.facilities?.find(f=>f.city===city);
  const previous={...last,ports:(prev.resources||[]).filter(r=>r.city===city&&r.refill!==undefined)};
  const me=MunicipalEngine.step({city,date,pop,previous,weather,provider,random:k=>hash(w.seed,city,'historic',k)%10000/10000,local:firms.filter(b=>b.city===city),legacy:w.strand==='Legacy'});
  const {sources,...accounts}=me;
  Object.assign(weather,accounts);
- weather.priorShort=sum(prev.households.filter(h=>h.city===city).map(h=>({n:Math.max(0,h.demand-(h.water??h.demand))})),'n');
+ weather.priorShort=sum(prev.households.filter(h=>h.city===city).map(h=>({n:Math.max(0,(h.waterDemand??h.demand)-(h.water??h.demand))})),'n');
  weather.responders=firms.filter(b=>b.city===city&&b.food&&b.present&&weather.priorShort&&roll(b.firm,'emergencyWater')<.6).map(b=>b.firm);
  environment.push(weather);resources.push(...sources)
  }
  const ordered=[...homes.values()].sort((a,b)=>roll(a[0].x.person,'order')-roll(b[0].x.person,'order'));
  for(const members of ordered){
  const {home,city}=members[0].x,id=home+'@'+city;
- const pantry=oldH.get(id).remaining,demand=3*members.length;
+ const before=oldH.get(id),pantry=before.remaining;
+ const foodStart=before.foodPart||0,waterStart=before.waterPart||0;
+ const goal=key=>members.reduce((a,m)=>a+m.x.plan173[key],0);
+ const demand=live?Math.ceil(Math.max(0,goal('food')-foodStart)/700):3*members.length;
  const h={home,city,id,pantry,demand,intent:Math.max(0,demand-pantry),consumed:0,remaining:pantry,received:0,given:0,bought:0,prepared:0,water:0,unmet:0};
+ if(live)Object.assign(h,{foodStart,waterStart,waterGoal:goal('water'),waterDemand:Math.ceil(Math.max(0,goal('water')-waterStart)/56)});
  const adults=members.filter(m=>adult(m.p)).sort((a,b)=>b.x.cash-a.x.cash);
  h.storage=Math.max(pantry,demand*(2+hash(w.seed,id,'pantry')%4));
  h.spoiled=Math.floor(pantry*.1);h.remaining-=h.spoiled;
@@ -6995,9 +7061,9 @@ function simulate151(w,prev,modern=true){
  }
  const weather=environment.find(e=>e.city===h.city);
  const tap=roll(h.id,'tap')>.015&&(!weather.disruption||roll(h.id,'pipe')>.25);
- const target=h.demand+Math.min(h.jugs,Math.ceil(h.demand*(.35+(adults[0]?.p.traits.thrift||0))));
+ const target=(h.waterDemand??h.demand)+Math.min(h.jugs,Math.ceil((h.waterDemand??h.demand)*(.35+(adults[0]?.p.traits.thrift||0))));
  function collect(kind,allowed,limit,stage,merchant=null,payer=null){
- const r=resources.find(t=>t.city===h.city&&t.kind===kind),want=Math.max(0,(kind==='Tap'?target:h.demand)-h.waterStore);
+ const r=resources.find(t=>t.city===h.city&&t.kind===kind),want=Math.max(0,(kind==='Tap'?target:(h.waterDemand??h.demand))-h.waterStore);
  if(!want)return;
  const price=merchant?1+hash(w.seed,merchant.firm,'water')%2:0;
  const qty=allowed?Math.min(r.left,want,limit,price?Math.floor(payer.cash/price):want):0;
@@ -7013,7 +7079,7 @@ function simulate151(w,prev,modern=true){
  }
  collect('Tap',tap,target,'Morning');
  for(const stage of ['Morning','Afternoon','Evening']){
- if(h.waterStore>=h.demand)break;
+ if(h.waterStore>=(h.waterDemand??h.demand))break;
  for(const kind of ['Public pump','Community well']){
  collect(kind,roll(h.id,kind+stage)<(weather.freeze?.59:.82),h.jugs,stage)
  }
@@ -7021,25 +7087,25 @@ function simulate151(w,prev,modern=true){
  const workplace=members.filter(a=>a.x.action==='Attended'&&roll(a.x.person,'workWater')<.8).length;
  if(workplace)collect('Workplace',true,workplace*2,stage)
  }
- if(week&&stage==='Afternoon'&&h.waterStore<h.demand){
+ if(week&&stage==='Afternoon'&&h.waterStore<(h.waterDemand??h.demand)){
  const seller=firms.slice().sort((a,b)=>Number(weather.responders.includes(b.firm))-Number(weather.responders.includes(a.firm))).find(b=>b.city===h.city&&b.food&&desks.get(b.firm).some(l=>l.a.register-l.a.used>=60&&l.next+60<=l.end));
  const payer=adults.slice().sort((a,b)=>b.x.cash-a.x.cash)[0]?.x;
  if(seller&&payer){
  const amount=h.waterCost;collect('Vendor',true,h.jugs,stage,seller,payer);
  if(h.waterCost>amount){const lane=desks.get(seller.firm).find(l=>l.a.register-l.a.used>=60&&l.next+60<=l.end);lane.next+=60;lane.a.used+=60;seller.used+=60;seller.transactions++}
- }else waterLedger.push({home:h.id,city:h.city,kind:'Vendor',stage,want:h.demand-h.waterStore,qty:0,cents:0,result:seller?'No buyer':'No staffed vendor'})
+ }else waterLedger.push({home:h.id,city:h.city,kind:'Vendor',stage,want:(h.waterDemand??h.demand)-h.waterStore,qty:0,cents:0,result:seller?'No buyer':'No staffed vendor'})
  }
- if(stage==='Evening'&&h.waterStore<h.demand){
- const reserve=q=>q.h.served165?Math.floor(q.h.jugs*(q.adults[0]?.p.traits.thrift||0)*.5):q.h.demand;
+ if(stage==='Evening'&&h.waterStore<(h.waterDemand??h.demand)){
+ const reserve=q=>q.h.served165?Math.floor(q.h.jugs*(q.adults[0]?.p.traits.thrift||0)*.5):(q.h.waterDemand??q.h.demand);
  for(const q of groups.filter(q=>q.h.city===h.city&&q.h.id!==h.id&&q.h.waterStore>reserve(q)).sort((a,b)=>Number(related(g,b))-Number(related(g,a))||roll(h.id,a.h.id)-roll(h.id,b.h.id)).slice(0,6)){
  if(roll(h.id,q.h.id+'water')>(related(g,q)?.85:.54))continue;
- const n=Math.min(h.demand-h.waterStore,q.h.waterStore-reserve(q),h.jugs);
+ const n=Math.min((h.waterDemand??h.demand)-h.waterStore,q.h.waterStore-reserve(q),h.jugs);
  q.h.waterStore-=n;q.h.waterGiven+=n;h.waterStore+=n;h.waterShared+=n;
- waterLedger.push({home:h.id,city:h.city,kind:'Neighbor',stage,want:h.demand-h.waterStore+n,qty:n,cents:0,result:'Shared',seller:q.h.id});
- if(h.waterStore>=h.demand)break
+ waterLedger.push({home:h.id,city:h.city,kind:'Neighbor',stage,want:(h.waterDemand??h.demand)-h.waterStore+n,qty:n,cents:0,result:'Shared',seller:q.h.id});
+ if(h.waterStore>=(h.waterDemand??h.demand))break
  }}
  }
- h.water=Math.min(h.demand,h.waterStore);h.waterStore-=h.water;h.served165=true;
+ h.water=Math.min((h.waterDemand??h.demand),h.waterStore);h.waterStore-=h.water;h.served165=true;
  }else{
  h.water=roll(h.id,'tap')>.015?h.demand:0;
  log(h,'water','Tap',h.id,h.demand,h.water,h.water?'Available':'Unavailable');
@@ -7050,6 +7116,7 @@ function simulate151(w,prev,modern=true){
  r.left-=qty;h.water+=qty
  }
  }
+ if(live){h.consumed=Math.min(h.remaining,h.demand);h.remaining-=h.consumed}else{
  let water=h.water;
  const priority=!week?members:members.slice().sort((a,b)=>oldP.get(b.x.person).hunger-oldP.get(a.x.person).hunger||roll(a.x.person,'mealOrder')-roll(b.x.person,'mealOrder'));
  for(const group of [false,true])for(let i=0;i<3;i++)for(const {x,p} of priority){
@@ -7062,9 +7129,10 @@ function simulate151(w,prev,modern=true){
  x.hunger=Math.max(0,oldP.get(x.person).hunger+3-x.meals-(x.meals===3?1:0));x.thirst=Math.max(0,oldP.get(x.person).thirst+3-x.water-(x.water===3?1:0))
  }
  for(const {x} of members)x.shortDays=x.meals<3?(oldP.get(x.person).shortDays||0)+1:0;
+ }
  h.unmet=h.demand-h.consumed;
  if(h.unmet)log(h,'food','End of day','',h.unmet,0,'Options exhausted');
- if(h.water<h.demand)log(h,'water','End of day','',h.demand-h.water,0,'Options exhausted')
+ if(h.water<(h.waterDemand??h.demand))log(h,'water','End of day','',(h.waterDemand??h.demand)-h.water,0,'Options exhausted')
  }
  for(const g of groups)if(!g.h.unmet&&g.h.reserve>0){
  const goal=g.h.demand;g.h.demand=0;buy(g,'Reserve',[g.h.city]);g.h.demand=goal
@@ -7109,7 +7177,7 @@ function simulate151(w,prev,modern=true){
  }}
  for(const b of firms)b.expansionReview=b.food&&b.hours>0&&(modern?b.uniqueMisses:b.missed)>=3&&b.unfilled>b.capacity&&roll(b.firm,'invest')<.6;
  const state=week?market154(w,prev,date,roll,firms,people,groups,orders,sales,by,oldF,workers):municipal?{environment,waterLedger}:{};
- if(municipal)for(const x of people){x.drinkOz=+(x.water*56/3).toFixed(4);x.drinkGal=MunicipalEngine.gal(x.water*7)}
+ if(live)for(const g of groups)consume173(g,oldP,roll,w.seed,live);else if(municipal)for(const x of people){x.drinkOz=+(x.water*56/3).toFixed(4);x.drinkGal=MunicipalEngine.gal(x.water*7)}
  if(week){
  for(const b of firms){
  const prior=b.weekdayHistory[b.dow]||{};
@@ -7124,7 +7192,7 @@ function simulate151(w,prev,modern=true){
  x.employers=state.active.filter(a=>a.person===x.person).map(a=>a.firm);
  x.employer=x.employers[0]||p.external||null;
  x.status=x.employer?'employed':former.has(x.person)?'seeking work':p.status||'dependent';
- x.dryDays=x.water<3?(o.dryDays||0)+1:0;
+ x.dryDays=(x.plan173?x.ticks<x.plan173.t:x.water<3)?(o.dryDays||0)+1:0;
  x.noFood=x.meals?0:(o.noFood||0)+1;x.noWater=x.water?0:(o.noWater||0)+1;
  x.foodRecovery=!!(o.hunger&&x.hunger===0);x.waterRecovery=!!(o.thirst&&x.thirst===0)
  }
@@ -7208,7 +7276,7 @@ async function read(blob,internal=false){
  if((~crc>>>0)!==v.getUint32(14,true))throw Error('Checkpoint checksum failed.');
  const data=JSON.parse(new TextDecoder().decode(bytes));
  if(internal)return data;
- if([format151,format152,format153,format154,format155,format156,format157,format158,format159,format160,format161,format162,format163,format164,format165,format166,format167,format168,format169,format170,format171,format172].includes(data.format)){
+ if([format151,format152,format153,format154,format155,format156,format157,format158,format159,format160,format161,format162,format163,format164,format165,format166,format167,format168,format169,format170,format171,format172,format173].includes(data.format)){
  if(data.worlds.length!==3||data.worlds.some((w,i)=>w.seed!==seeds[i]||[...checks(w),...verify151(w,data.format!==format151)].some(x=>x.result!=='PASS')))throw Error('151 verification failed');
  return data
  } if(![key,format148,format149,format150].includes(data.format)||data.worlds.length!==3||data.worlds.some((w,i)=>w.seed!==seeds[i]||(data.format===format148?JSON.stringify(w.close)!==JSON.stringify(advance(w,false)):[format149,format150].includes(data.format)?(data.format===format150&&verifyDays(w).some(r=>r.result!=="PASS")||!w.close||dailyChecks(w).some(r=>r.result!=="PASS")):!!w.close)||checks(w).some(r=>r.result!=='PASS')))throw Error('Incompatible opening records.');
@@ -7240,11 +7308,11 @@ async function pack(data,origin,step=async()=>{}){
  for(let j=0;j<7;j++){
  const date=prev.date;
  await step(3+i*7+j,'World '+(i+1)+' of 3 · '+date+' · Running and verifying…');
- const d=simulate151(w,prev),P=d.people,F=d.firms,H=d.households,A=d.workers,S=d.sales,prior=new Map(prev.workers.map(x=>[x.agreement,x]));
+ const d=simulate151(w,prev,true,shadow172),P=d.people,F=d.firms,H=d.households,A=d.workers,S=d.sales,prior=new Map(prev.workers.map(x=>[x.agreement,x]));
  const push=(name,obj)=>(tables[name]??=[]).push({seed:w.seed,date,...obj});
  const test=(group,check,ok)=>{if(!ok)throw Error(w.seed+' '+date+' '+check);rows.push({seed:w.seed,date,group,check,result:'PASS'})};
  const raw=JSON.stringify(d);
- test('continuity','Daily replay',raw===JSON.stringify(simulate151(w,copy(prev))));
+ test('continuity','Daily replay',raw===JSON.stringify(simulate151(w,copy(prev),true,shadow172)));
  previousHash.push(hash(raw));
  test('life','Individual cash and pay',P.every((p,k)=>p.opening===prev.people[k].cash&&p.cash===p.opening+p.publicPay-p.tax+p.propertyNet+p.lateNet+p.distributions+p.rentalIncome+(p.taskNet||0)+p.foodNet+p.paid+p.shared+p.consumerDraw+p.outsidePay-p.spent-p.outflow-p.principal-p.loanInterest+p.withdrawn-p.saved&&p.cash>=0&&p.paid===sum(A.filter(a=>a.person===p.person),'paid')&&p.spent===sum(S.filter(s=>s.person===p.person),'cents')));
  for(const g of d.gigs)push('household-services',g);
@@ -7285,8 +7353,8 @@ async function pack(data,origin,step=async()=>{}){
  test('life','Absence attribution',A.filter(a=>!a.claimOnly).every(a=>!!a.absenceReason===(a.hours>0&&!a.worked)));
  test('joint','Food aid conservation',sum(H,'received')===sum(H,'given')+sum(d.attempts.filter(t=>t.route==='Soup kitchen'),'qty'));
  test('business','Internal cover trace',F.every(b=>b.roles.every(r=>r.reason!=='Internal cover'||r.usedInternal&&r.candidates>0)));
- test('life','Consecutive needs and recovery',P.every((p,k)=>p.noFood===(p.meals?0:prev.people[k].noFood+1)&&p.noWater===(p.water?0:prev.people[k].noWater+1)&&p.hunger===Math.max(0,prev.people[k].hunger+3-p.meals-(p.meals===3?1:0))&&p.thirst===Math.max(0,prev.people[k].thirst+3-p.water-(p.water===3?1:0))));
- test('life','Household continuity',H.every(h=>h.pantry===prev.households.find(x=>x.id===h.id).remaining&&h.remaining===h.pantry+h.received+h.bought-h.given-h.spoiled-h.consumed&&h.remaining>=0&&h.remaining<=h.storage)&&sum(H,'consumed')===sum(P,'meals')&&sum(H,'water')===sum(P,'water'));
+ test('life','Consecutive needs and recovery',P.every((p,k)=>p.noFood===(p.meals?0:prev.people[k].noFood+1)&&p.noWater===(p.water?0:prev.people[k].noWater+1)&&p.hunger===((shadow172[p.person]?.f||0)+p.plan173.k-p.kcal)/700&&p.thirst===((shadow172[p.person]?.w||0)+p.plan173.t-p.ticks)/56));
+ test('life','Household continuity',H.every(h=>h.pantry===prev.households.find(x=>x.id===h.id).remaining&&h.remaining===h.pantry+h.received+h.bought-h.given-h.spoiled-h.consumed&&h.remaining>=0&&h.remaining<=h.storage)&&sum(H,'consumed')*700+sum(H,'foodStart')===sum(P,'kcal')+sum(H,'foodPart')&&sum(H,'water')*56+sum(H,'waterStart')===sum(P,'ticks')+sum(H,'waterPart'));
  test('business','Raw and finished bins',F.every((b,k)=>b.rawStart===prev.firms[k].raw&&b.stock===prev.firms[k].remaining&&b.raw===b.rawStart+b.inputs-b.rawLoss-b.produced&&b.remaining===b.stock+b.produced+b.received-b.loss-b.observedSales&&b.remaining>=0&&b.remaining<=b.finishedMax&&b.raw>=0&&b.raw<=b.rawMax));
  test('business','Daily cash and claims',F.every((b,k)=>b.opening===prev.firms[k].cash&&b.cash===b.opening-b.distribution+b.foodNet+b.revenue-b.cost-b.paid-b.externalServices-b.companySpend+b.principal-b.lent+b.borrowed-b.repaid-b.interestCost+b.contractCash-b.contractCost-b.bulkIncome+b.bulkOutside+b.bulkExpense&&b.cash>=0&&b.owed===prev.firms[k].owed+b.earned-b.paid&&b.owed===sum(A.filter(a=>a.firm===b.firm),'balance')&&b.cost===sum(d.orders.filter(a=>a.firm===b.firm),'cents')));
  test('business','Policy and staffing',F.every((b,k)=>Number.isFinite(b.strict)&&b.strict===prev.firms[k].strict&&b.present<=b.scheduled&&b.used<=b.service)&&d.reviews.every(x=>Number.isFinite(x.chance)));
@@ -7308,19 +7376,21 @@ async function pack(data,origin,step=async()=>{}){
  test('life','Shared purchasing and credit',sum(P,'shared')===0&&d.intentions.every(r=>r.paid+r.fee<=r.cap+r.offer+r.credit)&&sum(P,'consumerDraw')===sum(d.personal,'draw'));
  const path=new Map();
  for(const t of d.tickets){if(!path.has(t.intent))path.set(t.intent,[]);path.get(t.intent).push(t)}
-   const shifts172=new Map();
- for(const a of A)if(a.worked)shifts172.set(a.person,(shifts172.get(a.person)||0)+a.worked);
  let balanced172=true;
  for(const p of P){
- const profile=profiles172.get(p.person),age=+date.slice(0,4)-Number(profile.born.slice(0,4))-(date.slice(5)<profile.born.slice(5)?1:0);
- const size=age<6?.5:age<13?.7:age<18?.9:age>=65?.9:1;
- const hours=shifts172.get(p.person)||0,stress=d.environment.find(e=>e.city===p.city)?.stress||0;
- const k=Math.round(2100*size*(hours>8?1.2:1)),t=Math.round(168*(age<13?size:1)*(hours>8?1.25:1)*(1+Math.min(.25,Math.max(0,stress)*.002)));
- const o=shadow172[p.person]??{f:0,w:0,hp:profile.health.health??100};
- const n=physiology172(o,k,t,p.meals*700,p.water*56);
- balanced172&&=n.food+n.foodLeft===p.meals*700&&n.water+n.waterLeft===p.water*56&&n.f>=0&&n.w>=0&&n.food<=k+o.f&&n.water<=t+o.w&&Number.isFinite(n.hp)&&(!o.hp?n.hp===0:true);
+ const {age,worked:hours,k,t,temp,food:goalFood,water:goalWater}=p.plan173;
+ const o=shadow172[p.person]??{f:0,w:0,hp:profiles172.get(p.person).health.health??100};
+ const n=physiology172({...o,hp:o.hp===0?1:o.hp},k,t,p.kcal,p.ticks);
+ if(!o.hp)n.hp=0;
+ balanced172&&=n.food===p.kcal&&n.water===p.ticks&&p.eating.reduce((a,b)=>a+b,0)===p.kcal&&p.sips.reduce((a,b)=>a+b,0)===p.ticks&&n.f>=0&&n.w>=0&&n.food<=goalFood&&n.water<=goalWater&&Number.isFinite(n.hp)&&(!o.hp?n.hp===0:true);
  shadow172[p.person]={f:n.f,w:n.w,hp:n.hp};
- push('maintenance',{person:p.person,home:p.home,city:p.city,age,hours,k,t,priorFood:o.f,priorWater:o.w,priorHealth:o.hp,...n})
+ push('maintenance',{person:p.person,home:p.home,city:p.city,age,hours,temp,k,t,goalFood,goalWater,priorFood:o.f,priorWater:o.w,priorHealth:o.hp,...n,eatingKcal:p.eating.join(' / '),sipsThirdOz:p.sips.join(' / ')})
+ }
+ for(const h of H){
+ const members=P.filter(p=>p.home===h.home&&p.city===h.city);
+ const food=sum(members,'kcal'),water=sum(members,'ticks');
+ balanced172&&=food+h.foodPart===h.foodStart+h.consumed*700&&water+h.waterPart===h.waterStart+h.water*56&&h.foodPart>=0&&h.foodPart<700&&h.waterPart>=0&&h.waterPart<56;
+ push('portion-ledger',{home:h.id,foodStart:h.foodStart,packsOpened:h.consumed,food,foodLeft:h.foodPart,waterStart:h.waterStart,portionsDrawn:h.water,water,waterLeft:h.waterPart,reservePurchased:sum(d.tickets.filter(t=>t.intent===h.id+'|reserve'),'qty'),full:members.every(p=>!p.hunger)})
  }
  test('life','Independent maintenance caps and portions conserved',balanced172);
 
@@ -7405,21 +7475,21 @@ async function pack(data,origin,step=async()=>{}){
  for(const e of d.environment){
  if(!j)push('asset-register',{strand:w.strand,city:e.city,...e.plant,planned:undefined,designPopulation:e.plant.planned.projected,fireReserveGal:e.plant.planned.fireReserve,initialDebt:'Unknown before records',recordedTreasury:prev.facilities?.find(t=>t.city===e.city)?.treasury??0,openProjectShifts:prev.facilities?.find(t=>t.city===e.city)?.project??0});
  const city=e.city,homes=H.filter(h=>h.city===city),sources=d.resources.filter(r=>r.city===city&&r.basin);
- push('municipal-demand',{...e.report,drankGal:MunicipalEngine.gal(sum(homes,'water')*7),unservedDrinkingGal:MunicipalEngine.gal((sum(homes,'demand')-sum(homes,'water'))*7),reservoirGal:MunicipalEngine.gal(e.reservoir.left),groundGal:MunicipalEngine.gal(e.ground.left)});
+ push('municipal-demand',{...e.report,drankGal:+(sum(homes,'drankTicks')/384).toFixed(5),unservedDrinkingGal:+((e.goalTicks-sum(homes,'drankTicks'))/384).toFixed(5),reservoirGal:MunicipalEngine.gal(e.reservoir.left),groundGal:MunicipalEngine.gal(e.ground.left)});
  push('environment',{...e,otherUsed:MunicipalEngine.gal(e.otherUsed),supply:MunicipalEngine.gal(e.supply),wellLimit:MunicipalEngine.gal(e.wellLimit),short:MunicipalEngine.gal(e.short),plant:undefined,report:undefined,history:e.history.join('/'),responders:e.responders.join('/'),ground:MunicipalEngine.gal(e.ground.left),reservoir:MunicipalEngine.gal(e.reservoir.left)});
  for(const basin of ['ground','reservoir'])push('reserves',{city,basin,unit:'US gal',...Object.fromEntries(Object.entries(e[basin]).map(([k,v])=>[k,MunicipalEngine.gal(v)]))});
- push('water-balance',{city,unit:'portions',requiredGal:MunicipalEngine.gal(sum(homes,'demand')*7),consumedGal:MunicipalEngine.gal(sum(homes,'water')*7),stress:e.stress,freeze:e.freeze,disruption:e.disruption,priorShort:e.priorShort,responders:e.responders.length,refill:sum(sources,'refill'),inNetwork:sum(sources,'left'),transfers:sum(homes,'waterShared'),stored:sum(homes,'waterStore'),required:sum(homes,'demand'),consumed:sum(homes,'water'),dry:P.filter(p=>p.city===city&&!p.water).length})
+ push('water-balance',{city,unit:'portions',requiredGal:e.report.drinkingGal,consumedGal:+(sum(homes,'drankTicks')/384).toFixed(5),stress:e.stress,freeze:e.freeze,disruption:e.disruption,priorShort:e.priorShort,responders:e.responders.length,refill:sum(sources,'refill'),inNetwork:sum(sources,'left'),transfers:sum(homes,'waterShared'),stored:sum(homes,'waterStore'),required:sum(homes,'demand'),consumed:sum(homes,'water'),dry:P.filter(p=>p.city===city&&!p.water).length})
  }
  test('life','Search decisions',d.applications.filter(a=>a.urgency!==undefined).every(a=>(a.draw<a.chance)===(a.action!=='Deferred')&&a.chance<=.97));
  test('environment','Basin conservation',d.environment.every(e=>['ground','reservoir'].every(k=>{
  const v=e[k],old=prev.environment?.find(t=>t.city===e.city);
  return v.left>=0&&v.start+v.recharge<=v.max&&v.start+v.recharge===v.used+v.left&&v.used===7*sum(d.resources.filter(r=>r.city===e.city&&r.basin===k),'refill')+(k==='ground'?0:e.otherUsed)&&(!old||v.start===old[k].left*(old.plant?1:7))})));
  test('environment','Finite treatment and extraction',d.environment.every(e=>e.ground.used<=e.wellLimit&&e.ground.used+e.reservoir.used<=e.supply&&e.report.energyWh===Math.round(1000*e.report.kWh)));
- test('environment','Physical units and installed network',d.environment.every(e=>e.plant.yearBuilt<1920&&e.report.drinkingGal===e.report.population*7/16&&e.report.otherShortGal>=0&&e.report.otherShortGal<=e.report.totalDemandGal&&e.report.condition<=100));
- test('life','Drinking conversion',P.every(p=>p.drinkGal===MunicipalEngine.gal(p.water*7)&&p.drinkOz===+(56*p.water/3).toFixed(4)));
+ test('environment','Physical units and installed network',d.environment.every(e=>e.plant.yearBuilt<1920&&e.report.drinkingGal===+(e.goalTicks/384).toFixed(5)&&e.report.otherShortGal>=0&&e.report.otherShortGal<=e.report.totalDemandGal&&e.report.condition<=100));
+ test('life','Drinking conversion',P.every(p=>p.drinkGal===+(p.ticks/384).toFixed(5)&&p.drinkOz===+(p.ticks/3).toFixed(4)));
  for(const e of d.resources.filter(e=>e.refill!==undefined))push('water-sources',{...e,unit:'portions',capacityGal:MunicipalEngine.gal(e.capacity*7),drawnGal:MunicipalEngine.gal(e.drawn*7)});
  for(const e of d.waterLedger)push('water-access',{...e,unit:'portions',gallons:MunicipalEngine.gal(e.qty*7)});
- for(const h of H)push('water-storage',{home:h.id,unit:'portions',drankGal:MunicipalEngine.gal(h.water*7),storedGal:MunicipalEngine.gal(h.waterStore*7),capacity:h.jugs,opening:h.openWater,drawn:h.waterIn,received:h.waterShared,given:h.waterGiven,cost:h.waterCost,consumed:h.water,closing:h.waterStore,short:h.demand-h.water});
+ for(const h of H)push('water-storage',{home:h.id,unit:'portions',drankGal:+(h.drankTicks/384).toFixed(5),storedGal:MunicipalEngine.gal(h.waterStore*7),capacity:h.jugs,opening:h.openWater,drawn:h.waterIn,received:h.waterShared,given:h.waterGiven,cost:h.waterCost,consumed:h.water,closing:h.waterStore,short:h.demand-h.water});
  test('joint','Water carried and conserved',H.every(h=>h.openWater===(prev.households.find(t=>t.id===h.id).waterStore||0)&&h.waterStore===h.openWater+h.waterIn+h.waterShared-h.waterGiven-h.water&&h.waterStore>=0&&h.waterStore<=h.jugs)&&sum(H,'waterGiven')===sum(H,'waterShared')&&sum(H,'waterCost')===sum(S.filter(s=>s.route==='Water'),'cents'));
  test('environment','Source continuity',d.resources.filter(r=>r.refill!==undefined).every(r=>r.left===r.opening+r.refill-r.drawn&&r.left>=0&&r.opening+r.refill<=r.capacity&&r.drawn===sum(d.waterLedger.filter(t=>t.kind===r.kind&&t.city===r.city),'qty')&&r.opening===(prev.resources?.find(q=>q.city===r.city&&q.kind===r.kind&&q.refill!==undefined)?.left??0)));
  test('business','Shift and minimum coverage',F.every(b=>sum(b.shifts,'min')===b.required&&sum(b.shifts,'present')===A.filter(a=>a.firm===b.firm&&a.worked).reduce((n,a)=>n+a.blocks,0)&&b.roles.every(r=>r.minimum*5>=r.days)&&b.shifts.every(q=>q.present<=q.min&&q.end<=b.hours&&q.end>q.start))&&A.every(a=>!a.worked||a.worked===a.endHour-a.startHour&&a.earned===a.worked*F.find(b=>b.firm===a.firm).rate+(a.topUp||0)));
@@ -7448,7 +7518,7 @@ async function pack(data,origin,step=async()=>{}){
  }
  const assets=d.housing.filter(x=>members.some(p=>p.person===x.owner)),foodDebt=sum(d.foodNotes.filter(n=>members.some(p=>p.person===n.debtor)),'balance');
  push('household-finances',{home:h.id,publicPay:sum(members,'publicPay'),tax:sum(members,'tax'),propertyValue:sum(assets,'value'),propertyEquity:sum(assets,'equity'),foodDebt,salesProceeds:sum(members,'saleIncome'),assetPurchases:sum(members,'purchaseAsset'),creditDraw:sum(members,'consumerDraw'),rentReceived:sum(members,'rentalIncome'),distributions:sum(members,'distributions'),taskIncome,taskCosts,cash,savings,principal,arrears,netLiquid:cash+savings-principal-arrears,mortgage:bill?.balance||0,income,housingPaid,afterHousing:income-housingPaid,purchases:sum(members,'spent')});
- for(const p of members)if(p.meals<3||p.water<3)push('individual-needs',{home:h.id,drinkOz:p.drinkOz,drinkGal:p.drinkGal,person:p.person,city:p.city,meals:p.meals,water:p.water,shortDays:p.shortDays,dryDays:p.dryDays,noFood:p.noFood,noWater:p.noWater,cash,pantry:h.remaining,attempts:d.attempts.filter(x=>x.home===h.home&&x.city===h.city).map(x=>x.route+' '+x.result).join(' / ')})
+ for(const p of members)if(p.hunger||p.thirst)push('individual-needs',{home:h.id,drinkOz:p.drinkOz,drinkGal:p.drinkGal,person:p.person,city:p.city,meals:p.meals,water:p.water,shortDays:p.shortDays,dryDays:p.dryDays,noFood:p.noFood,noWater:p.noWater,cash,pantry:h.remaining,attempts:d.attempts.filter(x=>x.home===h.home&&x.city===h.city).map(x=>x.route+' '+x.result).join(' / ')})
  }
  for(const key of ['work','bids','events','payments','deals','personal'])for(const row of d[key])push(key,row);
 
@@ -7528,7 +7598,7 @@ async function pack(data,origin,step=async()=>{}){
  push('residents',row);
  if(w.seed===19200101&&['NPC-000102','NPC-000066'].includes(p.person))push('omaha',row)
  }
- for(const h of H.filter(h=>h.unmet||h.water<h.demand))for(const r of d.attempts.filter(r=>r.home===h.home&&r.city===h.city))push('shortages',r);
+ for(const h of H.filter(h=>h.unmet||h.water<h.waterDemand))for(const r of d.attempts.filter(r=>r.home===h.home&&r.city===h.city))push('shortages',r);
  prev=d
  }
  for(const c of prev.deals){
@@ -7615,7 +7685,7 @@ async function pack(data,origin,step=async()=>{}){
  }
  await step(24,'Checking the Sunday checkpoint…');
  for(const w of data.worlds){
- const row={start:w.week[0].date,end:w.week.at(-1).date,build:172,population:w.end.people.length,profitable:w.summary.filter(r=>r.profit>0).length};
+ const row={start:w.week[0].date,end:w.week.at(-1).date,build:173,population:w.end.people.length,profitable:w.summary.filter(r=>r.profit>0).length};
  for(const k of 'local business external profit paid earned hires layoffs quits hungry dry'.split(' '))row[k]=sum(w.week,k);
  const month=[...(w.monthPast||[]),row];
  if(origin==='reopened'&&JSON.stringify(w.monthRows)!==JSON.stringify(month))throw Error('Month continuity');
@@ -7627,7 +7697,7 @@ async function pack(data,origin,step=async()=>{}){
  await step(25,'Preparing consolidated reports…');
  for(const group of ['life','business','joint','continuity','environment'])tables[group+'-checks']=rows.filter(x=>x.group===group);
  for(const [name,entries] of Object.entries(tables))await z.add(name+'.csv',{fields:[...new Set(entries.flatMap(Object.keys))],rows:entries});
- await z.add('README.txt','Convergence 172 | Shadow only. maintenance.csv and trials.csv use kcal for k, food and f (remaining food deficit), thirds of a fluid ounce for t, water and w (remaining water deficit). hp is projected. Leftovers are hypothetical, not inventory credits. Starts with zero deficits. Hours and weather stress are provisional proxies. | Food audit. Money in cents. Failed visits include retries and reserves. Never sum visits as lost sales. Food chronology carries previous counters and does not model health transitions. | Municipal Engine 0.1.0. Simulated assumptions, not historical records. Municipal-demand and reserves CSV use US gallons. Water access, storage, balance and source counts are portions of 7/48 US gallon (three total 56 US fl oz). Electricity estimates use watts and watt-hours, no billing. Other uses share remaining daily treatment capacity. Legacy volumes converted without adding stored water. | All cash in cents. New titles are seeded locally. Commercial sites are firm-owned. Equal partners split distributions. Retained results start at adoption. Legacy unpaid bills retain their unresolved destination. City accounts exclude service balances. Whole economy includes them. Utilities fund daily shifts and upgrades. Provisional municipal tax is 2% of paid employer wages, external pay, rental receipts and distributions, limited by cash. Values are model estimates. Prior acquisition prices and dates remain unknown. Only debt-free rental properties with current rent can be sold. Public projects require three funded construction shifts. Water throughput is limited by prior staffing and pump capacity. Repairs are provisional weekly events. No historical cash restored. Mortgage payments are separate bank transfers. Concentration uses liquid balances, not total wealth. Labor time in seconds. Prior operational and administrative work and unfinished books, stocking and maintenance draw on later paid time. Unserved demand is not a confirmed sale. | Hours are weekly. Guaranteed minimum pay prorated per active calendar day, subtracting scheduled hours including absences. Estimates do not guarantee shifts. Commute and care costs are decision estimates only. Household tasks take one hour and use existing cash. | Rainfall index and recharge are simulation assumptions. New basins start at 60% capacity with no invented rainfall history. Emergency work uses existing short-term vacancies. | Absence risks and employer willingness are provisional. Zero regular hours imply suspension unless permanently closed in authoritative records. Internal cover estimates use previous hours, willingness, skills and availability. | Weekly history. Hours by agreement use nominal mode as a planning baseline. No contractual guarantee inferred. Recruitment flags require review for timing and skills. Prior week totals for matched v161 runs come from verified exports. Cash advances pay earned wages early. Food accounts are interest-free in this trial. An unpaid debt remains collectible after default. | Earnings, anticipated collections and hiring costs are in cents. Weekly expected hours are modeled agreement targets. Estimated additional revenue is uncertain. Clock hours use local time. Extra hours retain the base rate. Training is modeled as supervised learning on shift. | Shift start and end are hours after opening. Weekly minimum uses up to two consecutive half shifts daily and five regular days per person. Relief and overtime depend on acceptance. Staffing needs are estimates. Water units are servings, opening household reserve is zero at migration. Source capacities, weather, prices and refill rates are provisional. | Sun through Sat posted hours persist. Regular review uses repeated results. Exceptions are temporary. Grocery and restaurant are schedule profiles using existing sellers. Fuel has a schedule profile only. Access balances are measured before shopping. Peer sales transfer pantry portions and cash within city. Gap estimates overlap and do not count as income. | Food demand is counted once per household, city, day and purpose. Store opportunities overlap across sellers. Recovered units are bought from a different store after a shortfall. Sales at risk are upper bounds in cents. Emergency route room is an estimated inbound limit. Extra quote is a marginal estimate. Afternoon spend covers all restocking. A store gap uses the latest observed cause. Sales at closed outlets are excluded from local demand memory. Scores, memory decay and task times are provisional. | Baskets summarizes household-sales only. Household cash outflows exclude internal sharing from spending totals. Lumber represents generic durable inventory, not a dedicated sawmill. Seller score combines deadline, price relative to ask, advances and seeded discretion. Food counters run first with seller holds for existing orders. New same-day events compete for remaining stock. Nonfood sellers protect a retail share. Ads use layout slots and typesetting time in an issued edition. Each run uses space units, independent of copies sold. order-audit counts unique orders. Event gaps may repeat. Terminal gaps are expired or cancelled face values, never recognized earnings. Household net liquid position deducts tracked loans and arrears, excludes property. Labor duties are estimates and residual seconds are unclassified. Lumber is a standardized durable bundle, meals use portions. Outside event and police orders settle at handoff. Modeled firms use deposits, progress and two-day invoice terms. Goods delivered to firms are expensed on use. Deposits can be refundable and principal is excluded from revenue. Work seconds are model estimates. Load and backlog inform staffing. Household emergency credit is provisional and linked to a funded purchase. Regional trial. Approximate routes and estimated costs. Outside wages use the linked rate range for five workdays, paid Saturday. Housing tenure and opening mortgages are reconstructed scenario assumptions separate from legacy personal debt. Weekly rent and utilities leave the model. Payments to banks split principal and interest. Short-term business credit is conditional. Goods transfer at dispatch and travel in transit until due. Household routes are modeled, business orders settle same day. Local means household sales regardless of distance. Coverage lists all industries. The gap screen uses five nonfood industries. Local subscriptions run for seven days and are billed per filled issue. Credit is a conditional seven-day working-capital loan. The credit report is absent when no loan request occurs. Entry flags require at least five households and three days without a provider. No automatic openings. Jan 4–10 1920. All three seeds. Opening state through Jan 3 retained. end is Sunday Jan 11 before activity. Active agreements override the original roster. Reopening replays the week from the preserved Jan 4 checkpoint. Monetary amounts are cents. Weekly gross payroll covers linked jobs only. Final checks settle at separation, unpaid balances remain claims. Warnings, dismissal thresholds and quit rates are provisional. Weekend scheduling uses the prior Saturday rule on Sunday too. Repeated pressure may extend hours or add staffing. Needs are serving deficits, not clinical diagnoses. Recovery means the deficit returned to zero. Daily operating records are summarized. The original opening and most recent checkpoint remain in JSON.');
+ await z.add('README.txt','Convergence 173 | Health only in shadow. Hunger and thirst expressed in 700 kcal and 56 third-ounce equivalents for downstream behavior. Eating and sip sequences are daily splits, not timestamps. Food sold in 700 kcal packs, water drawn in 56 thirds of an oz. Open portions carry forward separately. Deficits imported from 172. Temperature is synthetic.  maintenance.csv and trials.csv use kcal for k, food and f (remaining food deficit), thirds of a fluid ounce for t, water and w (remaining water deficit). hp is projected. Leftovers are hypothetical, not inventory credits. Hours and estimated temperature are provisional proxies. | Food audit. Money in cents. Failed visits include retries and reserves. Never sum visits as lost sales. Food chronology carries previous counters and does not model health transitions. | Municipal Engine 0.1.0. Simulated assumptions, not historical records. Municipal-demand and reserves CSV use US gallons. Water access, storage, balance and source counts are portions of 7/48 US gallon (three total 56 US fl oz). Electricity estimates use watts and watt-hours, no billing. Other uses share remaining daily treatment capacity. Legacy volumes converted without adding stored water. | All cash in cents. New titles are seeded locally. Commercial sites are firm-owned. Equal partners split distributions. Retained results start at adoption. Legacy unpaid bills retain their unresolved destination. City accounts exclude service balances. Whole economy includes them. Utilities fund daily shifts and upgrades. Provisional municipal tax is 2% of paid employer wages, external pay, rental receipts and distributions, limited by cash. Values are model estimates. Prior acquisition prices and dates remain unknown. Only debt-free rental properties with current rent can be sold. Public projects require three funded construction shifts. Water throughput is limited by prior staffing and pump capacity. Repairs are provisional weekly events. No historical cash restored. Mortgage payments are separate bank transfers. Concentration uses liquid balances, not total wealth. Labor time in seconds. Prior operational and administrative work and unfinished books, stocking and maintenance draw on later paid time. Unserved demand is not a confirmed sale. | Hours are weekly. Guaranteed minimum pay prorated per active calendar day, subtracting scheduled hours including absences. Estimates do not guarantee shifts. Commute and care costs are decision estimates only. Household tasks take one hour and use existing cash. | Rainfall index and recharge are simulation assumptions. New basins start at 60% capacity with no invented rainfall history. Emergency work uses existing short-term vacancies. | Absence risks and employer willingness are provisional. Zero regular hours imply suspension unless permanently closed in authoritative records. Internal cover estimates use previous hours, willingness, skills and availability. | Weekly history. Hours by agreement use nominal mode as a planning baseline. No contractual guarantee inferred. Recruitment flags require review for timing and skills. Prior week totals for matched v161 runs come from verified exports. Cash advances pay earned wages early. Food accounts are interest-free in this trial. An unpaid debt remains collectible after default. | Earnings, anticipated collections and hiring costs are in cents. Weekly expected hours are modeled agreement targets. Estimated additional revenue is uncertain. Clock hours use local time. Extra hours retain the base rate. Training is modeled as supervised learning on shift. | Shift start and end are hours after opening. Weekly minimum uses up to two consecutive half shifts daily and five regular days per person. Relief and overtime depend on acceptance. Staffing needs are estimates. Water units are servings, opening household reserve is zero at migration. Source capacities, weather, prices and refill rates are provisional. | Sun through Sat posted hours persist. Regular review uses repeated results. Exceptions are temporary. Grocery and restaurant are schedule profiles using existing sellers. Fuel has a schedule profile only. Access balances are measured before shopping. Peer sales transfer pantry portions and cash within city. Gap estimates overlap and do not count as income. | Food demand is counted once per household, city, day and purpose. Store opportunities overlap across sellers. Recovered units are bought from a different store after a shortfall. Sales at risk are upper bounds in cents. Emergency route room is an estimated inbound limit. Extra quote is a marginal estimate. Afternoon spend covers all restocking. A store gap uses the latest observed cause. Sales at closed outlets are excluded from local demand memory. Scores, memory decay and task times are provisional. | Baskets summarizes household-sales only. Household cash outflows exclude internal sharing from spending totals. Lumber represents generic durable inventory, not a dedicated sawmill. Seller score combines deadline, price relative to ask, advances and seeded discretion. Food counters run first with seller holds for existing orders. New same-day events compete for remaining stock. Nonfood sellers protect a retail share. Ads use layout slots and typesetting time in an issued edition. Each run uses space units, independent of copies sold. order-audit counts unique orders. Event gaps may repeat. Terminal gaps are expired or cancelled face values, never recognized earnings. Household net liquid position deducts tracked loans and arrears, excludes property. Labor duties are estimates and residual seconds are unclassified. Lumber is a standardized durable bundle, meals use portions. Outside event and police orders settle at handoff. Modeled firms use deposits, progress and two-day invoice terms. Goods delivered to firms are expensed on use. Deposits can be refundable and principal is excluded from revenue. Work seconds are model estimates. Load and backlog inform staffing. Household emergency credit is provisional and linked to a funded purchase. Regional trial. Approximate routes and estimated costs. Outside wages use the linked rate range for five workdays, paid Saturday. Housing tenure and opening mortgages are reconstructed scenario assumptions separate from legacy personal debt. Weekly rent and utilities leave the model. Payments to banks split principal and interest. Short-term business credit is conditional. Goods transfer at dispatch and travel in transit until due. Household routes are modeled, business orders settle same day. Local means household sales regardless of distance. Coverage lists all industries. The gap screen uses five nonfood industries. Local subscriptions run for seven days and are billed per filled issue. Credit is a conditional seven-day working-capital loan. The credit report is absent when no loan request occurs. Entry flags require at least five households and three days without a provider. No automatic openings. Jan 4–10 1920. All three seeds. Opening state through Jan 3 retained. end is Sunday Jan 11 before activity. Active agreements override the original roster. Reopening replays the week from the preserved Jan 4 checkpoint. Monetary amounts are cents. Weekly gross payroll covers linked jobs only. Final checks settle at separation, unpaid balances remain claims. Warnings, dismissal thresholds and quit rates are provisional. Weekend scheduling uses the prior Saturday rule on Sunday too. Repeated pressure may extend hours or add staffing. Needs are serving deficits, not clinical diagnoses. Recovery means the deficit returned to zero. Daily operating records are summarized. The original opening and most recent checkpoint remain in JSON.');
  return {blob:z.finish(),rows}
 }
 let current,url,busy=false;
@@ -7639,10 +7709,12 @@ el('firm').onchange=inspect151;
 function show(){
  const w=current.worlds[+el('pick').value||0];
  const d=w.end;
+ document.getElementById('food171').textContent='Seed '+w.seed+' · '+w.week[0].date+' to '+w.week.at(-1).date+'\n'+sum(w.week,'hungry')+' zero-meal person-days · '+d.people.filter(p=>p.noFood>=7).length+' residents ending at 7+ consecutive days\nLongest active streak '+Math.max(...d.people.map(p=>p.noFood))+' days · Health effects projected only';
  const study=Object.values(w.end172);
+ const counts=d.people.map(p=>p.meals).filter(Boolean);
+ document.getElementById('food171').textContent+='\nLast day · '+(counts.length?Math.min(...counts)+'–'+Math.max(...counts):'0')+' eating occasions among people who ate · '+d.people.filter(p=>p.meals>3).length+' ate more than three times';
  document.getElementById('food171').textContent+='\nProjected deficits · '+study.filter(p=>p.f>0).length+' nutrition · '+study.filter(p=>p.w>0).length+' hydration · '+study.filter(p=>!p.hp).length+' projected at zero health';
  el('town').innerHTML=d.environment.map(e=>'<option>'+e.city+'</option>').join('');
- document.getElementById('food171').textContent='Seed '+w.seed+' · '+w.week[0].date+' to '+w.week.at(-1).date+'\n'+sum(w.week,'hungry')+' zero-meal person-days · '+d.people.filter(p=>p.noFood>=7).length+' residents ending at 7+ consecutive days\nLongest active streak '+Math.max(...d.people.map(p=>p.noFood))+' days · Health transitions inactive in weekly simulation';
  el('town').value='Omaha';town170();
  el('firm').innerHTML=w.be.businesses.map((f,i)=>'<option value="'+i+'">'+String(i+1)+' · '+templates[w.seed].businesses[i].name+'</option>').join('');
  el('firm').value=String(Math.max(0,d.firms.findIndex(b=>b.food&&b.city==='Omaha'&&b.hours)));inspect151();
@@ -7671,13 +7743,13 @@ async function run(file,advance=false){
  await new Promise(r=>setTimeout(r,90))
 };
 if(file)await step(0,'Reading saved checkpoint…');
-if(advance&&(!current||current.worlds.some(w=>w.end.date>='1920-03-28')))throw Error('Open the January 11 checkpoint first');
- const data=advance?{format:format172,worlds:current.worlds.map(w=>({...w,monthPast:w.monthRows,bridge159:w.end,priorSummary:w.summary,priorHours:w.lastHours}))}:file?await read(file):{format:key,worlds:[]};
+if(advance&&!current)throw Error('Open a checkpoint first');
+ const data=advance?{format:format173,worlds:current.worlds.map(w=>({...w,monthPast:w.monthRows,bridge159:w.end,priorSummary:w.summary,priorHours:w.lastHours}))}:file?await read(file):{format:key,worlds:[]};
  if(!advance&&!file)for(const seed of seeds){
  await step(data.worlds.length,'Creating world '+(data.worlds.length+1)+' of 3 · Seed '+seed+'…');data.worlds.push({...create(seed),strand:'Genesis'})
  }
- const replay=!advance&&data.format===format172;
- if(!advance&&[format162,format163,format164,format165,format166,format167,format168,format169,format170,format171].includes(data.format))for(const w of data.worlds){
+ const replay=!advance&&data.format===format173;
+ if(!advance&&[format162,format163,format164,format165,format166,format167,format168,format169,format170,format171,format172].includes(data.format))for(const w of data.worlds){
  w.monthPast=w.monthRows;w.priorSummary=w.summary;w.priorHours=w.lastHours;w.bridge159=w.end
  }
  if(!advance&&data.format===format161)for(const w of data.worlds){
@@ -7700,16 +7772,15 @@ if(advance&&(!current||current.worlds.some(w=>w.end.date>='1920-03-28')))throw E
  if(start.date!=='1920-01-11')throw Error('January 11 opening required');
  w.bridge159=start
  }
- if(!advance&&!replay&&![format152,format153,format154,format155,format156,format157,format158,format159,format160,format161,format162,format163,format164,format165,format166,format167,format168,format169,format170,format171].includes(data.format))for(const [i,w] of data.worlds.entries()){
+ if(!advance&&!replay&&![format152,format153,format154,format155,format156,format157,format158,format159,format160,format161,format162,format163,format164,format165,format166,format167,format168,format169,format170,format171,format172].includes(data.format))for(const [i,w] of data.worlds.entries()){
  await step(i,'Preparing opening '+(i+1)+' of 3…');w.close=simulate151(w,opening151(w));w.friday=simulate151(w,w.close);w.saturday=simulate151(w,w.friday)
  }
- for(const w of data.worlds)w.strand??='Legacy';data.format=format172;
+ for(const w of data.worlds)w.strand??='Legacy';data.format=format173;
  const {blob,rows}=await pack(data,replay?'reopened':file?'advanced':'created',step),next=URL.createObjectURL(blob);
  if(url)URL.revokeObjectURL(url);url=next;current=data;
  el('pick').innerHTML=seeds.map((s,i)=>'<option value="'+i+'">Seed '+s+'</option>').join('');
- el('zip').href=url;el('zip').download='convergence-172-'+data.worlds[0].strand.toLowerCase()+'-'+data.worlds[0].end.date+'.zip';
- el('next').hidden=data.worlds[0].end.date>='1920-03-28';
- el('next').textContent=data.worlds[0].end.date==='1920-01-11'?'Run January 11–17':data.worlds[0].end.date==='1920-01-18'?'Run January 18–24':data.worlds[0].end.date==='1920-02-01'?'Run February 1–7':data.worlds[0].end.date==='1920-02-08'?'Run February 8–14':data.worlds[0].end.date==='1920-02-15'?'Run February 15–21':data.worlds[0].end.date==='1920-02-22'?'Run February 22–28':data.worlds[0].end.date==='1920-02-29'?'Run February 29 – March 6':data.worlds[0].end.date==='1920-03-07'?'Run March 7–13':data.worlds[0].end.date==='1920-03-14'?'Run March 14–20':data.worlds[0].end.date==='1920-03-21'?'Run March 21–27':'Run January 25–31';
+ el('zip').href=url;el('zip').download='convergence-173-'+data.worlds[0].strand.toLowerCase()+'-'+data.worlds[0].end.date+'.zip';
+ el('next').hidden=false;el('next').textContent='Advance seven days from '+data.worlds[0].end.date;
  el('period').textContent=data.worlds[0].strand+' · '+data.worlds[0].week[0].date+' to '+data.worlds[0].week.at(-1).date;
  el('msg').textContent=(replay?'Reopened':'Advanced')+' 3 worlds · '+rows.length+' checks passed';
  el('bar').value=26;el('results').hidden=false;show()
@@ -7730,9 +7801,9 @@ plan170();
 function town170(){
  const w=current.worlds[+el('pick').value||0],d=w.end;
  const e=d.environment.find(t=>t.city===el('town').value)||d.environment[0],v=e.report;
- const used=sum(d.people.filter(x=>x.city===e.city),'water');
+ const used=sum(d.people.filter(x=>x.city===e.city),'ticks');
  const measure=(k,value)=>'<div>'+k+'<strong>'+value+'</strong></div>';
- el('district').innerHTML=measure('Residents',v.population)+measure('Plant condition',v.condition+'%')+measure('Drinking target',v.drinkingGal.toFixed(2)+' gal')+measure('Drank',MunicipalEngine.gal(used*7).toFixed(2)+' gal')+measure('All uses requested',v.totalDemandGal.toFixed(1)+' gal')+measure('Other uses short',v.otherShortGal.toFixed(1)+' gal')+measure('Treatment limit',v.treatmentGpd.toFixed(0)+' gal/day')+measure('Pipe limit',v.distributionGpd.toFixed(0)+' gal/day')+measure('Peak demand',v.peakW+' W')+measure('Daily energy',v.kWh.toFixed(1)+' kWh');
+ el('district').innerHTML=measure('Residents',v.population)+measure('Plant condition',v.condition+'%')+measure('Drinking target',v.drinkingGal.toFixed(2)+' gal')+measure('Drank',(used/384).toFixed(2)+' gal')+measure('All uses requested',v.totalDemandGal.toFixed(1)+' gal')+measure('Other uses short',v.otherShortGal.toFixed(1)+' gal')+measure('Treatment limit',v.treatmentGpd.toFixed(0)+' gal/day')+measure('Pipe limit',v.distributionGpd.toFixed(0)+' gal/day')+measure('Peak demand',v.peakW+' W')+measure('Daily energy',v.kWh.toFixed(1)+' kWh');
  el('inherited').textContent=w.strand+' · '+d.processed+' · Modeled plant built '+v.yearBuilt+'\nReservoir '+MunicipalEngine.gal(e.reservoir.left).toFixed(1)+' gal · Groundwater '+MunicipalEngine.gal(e.ground.left).toFixed(1)+' gal'
 }
 el('town').onchange=town170;
